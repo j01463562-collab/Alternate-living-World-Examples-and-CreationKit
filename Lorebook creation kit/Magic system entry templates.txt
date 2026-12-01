@@ -1,0 +1,380 @@
+# Magic System Lorebook — Entry Templates & Worksheet
+### Copy-paste templates for every entry type. Fill in the blanks, delete the notes.
+
+Each section below shows: **(A)** the blank template and **(B)** a filled generic example so you can see what "done" looks like. The JSON wrapper is the same for all of them — only `content`, `key`, `name`, `insertion_order`, and `priority` change.
+
+---
+
+## The JSON Wrapper (used by every entry)
+
+```json
+{
+  "activationMode": "standard",
+  "case_sensitive": false,
+  "category": "____",
+  "constant": false,
+  "content": "____ (the entry text goes here) ____",
+  "enabled": true,
+  "groupWeight": 100,
+  "insertion_order": ____,
+  "key": ["____"],
+  "matchWholeWords": true,
+  "minMessages": 0,
+  "name": "____",
+  "priority": ____,
+  "probability": 100,
+  "selectiveLogic": 0
+}
+```
+
+**Insertion-order bands (reserve these ranges):**
+
+| Layer | Band | Category value |
+|---|---|---|
+| Core rules & framework | 0–999 | `general` |
+| Tier references | 1000–4999 | `general` |
+| School overviews + per-tier lists | 5000–14999 | `spells` |
+| Individual spell entries | 15000+ | `Spell` |
+
+---
+
+# LAYER 1 — CORE FILE ENTRIES
+
+## 1. Framework Entry (the one that loads most often — keep under ~600 words)
+
+### (A) Blank template
+```
+MAGIC FRAMEWORK — THE LAWS OF CASTING
+
+Magic in this world is ____ (name of the system). It originated
+____ (one sentence of origin/history). Roughly ____ spells/techniques
+exist across all traditions.
+
+PART ONE — THE SYSTEMS
+Every spell belongs to one of ____ systems:
+
+____ (SYSTEM 1 NAME)
+____ (2–3 sentences: what it covers, who uses it, its default vibe)
+
+____ (SYSTEM 2 NAME)
+____ 
+
+____ (SYSTEM 3 NAME)
+____ 
+
+PART TWO — THE TIER LADDER
+____ tiers of power exist, from ____ (lowest) to ____ (highest).
+[Compact table: Tier | Name | One-line meaning]
+
+PART THREE — THE LAWS
+* Casting requires ____ (chant / gesture / circle / tool / focus).
+* The resource is ____ (mana etc.); higher tiers cost ____ (linearly /
+  exponentially) more.
+* The same spell cast by a stronger caster produces ____ (a stronger /
+  identical) result.
+* Casting above your tier causes ____ (failure / backlash / collapse).
+* Known loopholes: ____ (rituals, group casting, relics — and their prices).
+```
+
+**Keys:** `magic, magic system, how magic works, spellcasting, mana`
+**Name:** `Magic Framework Core` · **insertion_order:** `100` · **priority:** `1`
+
+### (B) Filled example (generic setting)
+```
+MAGIC FRAMEWORK — THE LAWS OF CASTING
+
+Magic in this world is Rank Magic. It was codified from wild,
+untamed sorcery by the First Academy eight centuries ago. Roughly
+2,000 catalogued spells exist across all traditions.
+
+PART ONE — THE SYSTEMS
+Every spell belongs to one of three systems:
+
+ELEMENTAL — Offensive and environmental magic. Four schools: Flame,
+Tide, Stone, Gale. The default assumption when someone says "mage."
+
+VITAL — Healing, purification, and protection. Three schools:
+Mending, Cleansing, Warding. Temple-trained casters.
+
+ESOTERIC — Everything else. Summoning, illusion, mind-craft.
+Rare, distrusted, and licensed by the crown.
+
+PART TWO — THE TIER LADDER
+Seven ranks exist, from Novice to Sovereign.
+Novice | anyone with training | household utility
+Adept | 1 in 5,000 | professional grade
+...
+
+PART THREE — THE LAWS
+* Casting requires a spoken incantation; length scales with rank.
+* The resource is mana; each rank up costs roughly triple.
+* The same spell from a stronger caster produces a stronger result.
+* Casting above your rank fails and stuns the caster for hours.
+* Loophole: circle rituals let five casters boost one caster a
+  single rank higher, at risk of mana-burn to all five.
+```
+
+---
+
+## 2. Tier Reference Entry (one per tier)
+
+### (A) Blank template
+```
+TIER ____ — ____ (tier name)
+
+CAPABILITY: ____ (what effects are possible — scale, targets, examples)
+
+RARITY: ____ (concrete number — "1 in N," "a handful per nation,"
+"only ___ people alive." At high tiers, NAME them.)
+
+SOCIAL WEIGHT: ____ (how the world treats these casters — income,
+titles, fear, political value)
+
+EXAMPLE FEAT: ____ (one concrete thing a caster of this tier
+famously did or could do)
+```
+
+**Keys:** `____ tier magic, ____ rank` (your ladder's exact terms)
+**Name:** `Tier Ref: ____` · **insertion_order:** `1000 + (tier × 100)` · **priority:** `10 + tier`
+
+### (B) Filled example
+```
+TIER 5 — MASTER RANK
+
+CAPABILITY: Battlefield-scale effects. A single Master can break
+a cavalry charge, level a fortress gate, or shield a city block.
+
+RARITY: Perhaps a dozen alive across the continent. Three are
+publicly known: the Court Magus of Veldt, the Hermit of the
+Ashpeaks, and the Academy's First Chair.
+
+SOCIAL WEIGHT: Nations negotiate rather than command them. A
+Master's defection has ended wars.
+
+EXAMPLE FEAT: The First Chair held the Straits of Morrow against
+a fleet of forty ships — alone — for one night.
+```
+
+---
+
+## 3. Mechanics Entry (one per mechanic — cost, casting modes, enhancements…)
+
+### (A) Blank template
+```
+## ____ (Mechanic name)
+
+### ____ (sub-rule 1)
+____ (2–4 sentences, concrete numbers where possible)
+
+### ____ (sub-rule 2)
+____
+
+### Edge cases
+* What happens when ____: ____
+* What happens when ____: ____
+```
+
+**Keys:** the mechanic's natural search terms (`mana cost, casting cost, mana points` etc.)
+**Name:** the mechanic (`MP & Casting Mechanics`) · **insertion_order:** `200–900`
+
+---
+
+## 4. Master Index Entry (write this LAST, generated from your finished lists)
+
+### (A) Blank template
+```
+## Master Spell Index — Complete Reference
+
+### Tier 1
+* ____ (Spell) — ____ (one line)
+* ____ — ____
+
+### Tier 2
+* ____ — ____
+...
+```
+
+**Keys:** `all spells, spell list, complete spell list, spell index, what spells exist`
+**Name:** `Master Spell Index` · **insertion_order:** `50` · **priority:** `1`
+
+---
+
+# LAYER 2 — TRADITIONS FILE ENTRIES
+
+## 5. School Overview Entry (one per school)
+
+### (A) Blank template — follow this sentence formula exactly
+```
+**System:** ____ (parent system) (____ school name)
+
+The school of ____, ____, and ____. [IDENTITY — one evocative
+sentence about what this school fundamentally IS.]
+
+[CONTRAST] Where ____ (other school) does ____, ____ (this school)
+does ____.
+
+[PROGRESSION] At low tiers they ____; at middle tiers they ____;
+at high tiers they ____, and at the absolute pinnacle ____.
+
+[PHILOSOPHY] The purest ____ (practitioners) understand that ____.
+
+[CROSS-TRAINING] Cross-trains naturally with ____ for ____,
+and ____ for ____.
+```
+
+**Keys (two!):** `____ (school name)` AND `____ (school name) LV`
+**Name:** `[____ School] — Overview` · **insertion_order:** first slot of the school's band
+
+### (B) Filled example
+```
+**System:** Elemental (Gale)
+
+The school of wind, sky, and unseen motion. Gale mages command
+everything that moves through air — and everything air moves through.
+
+Where Flame mages announce themselves with light and roar, Gale
+mages arrive silent and leave nothing but weather.
+
+At low tiers they deflect arrows and carry whispers across a field;
+at middle tiers they walk on wind, pull the breath from a foe's
+lungs, and ride storms between cities; at high tiers they flatten
+forests, ground entire armies of fliers, and at the absolute
+pinnacle unmake a hurricane — or make one.
+
+The purest Gale mages understand that air is never absent; it is
+only waiting to be asked.
+
+Cross-trains naturally with Tide for storm-hybrid magic, and with
+Esoteric illusion work for sound-carried deceptions.
+```
+
+---
+
+## 6. Per-Tier Spell List Entry (one per tier per school)
+
+### (A) Blank template
+```
+## ____ (School) — Tier ____ (name/number)
+
+* ____ (Spell Name) — ____ (what it does); ____ (one clause on limits).
+* ____ — ____; ____.
+* ____ — ____; ____.
+(3–10 spells per entry)
+```
+
+**Key (ONE exact format, never vary it):** `____ (School) LV ____ (tier)`
+**Name:** `[____ School] LV ____ — ____ Tier` · **insertion_order:** school band, +100 per tier
+
+### (B) Filled example
+```
+## Gale — Tier 3
+
+* Razor Current — Invisible cutting wind in a 10-meter line; useless
+  against plate armor.
+* Updraft — Launches the caster or one ally 15 meters skyward;
+  landing is the caster's problem.
+* Stolen Breath — Empties a target's lungs for three seconds;
+  broken by any solid hit on the caster.
+* Whisper Gallery — Carries a conversation between two points up
+  to a kilometer apart; anyone crossing the line hears everything.
+```
+
+**Key:** `Gale LV 3`
+
+### (C) The Cascading Key Pattern (how a character's FULL spellbook loads at once)
+
+The simple version above uses one key per entry. The stronger pattern gives
+each tier entry its own key **plus every key above it**, so a single mention
+of a character's level pulls in their entire cumulative spell list:
+
+| Entry | Keys it carries |
+|---|---|
+| Gale — Tier 0 / Overview | `Gale LV 0, Gale LV 1, Gale LV 2, ... Gale LV 11` (ALL of them) |
+| Gale — Tier 1 | `Gale LV 1, Gale LV 2, ... Gale LV 11` |
+| Gale — Tier 5 | `Gale LV 5, Gale LV 6, ... Gale LV 11` |
+| Gale — Tier 11 | `Gale LV 11` only |
+
+**How it behaves:** a character sheet that says `Gale LV 7` triggers the
+overview + tiers 1 through 7 simultaneously (because each of those entries
+lists `LV 7` among its keys), while tiers 8–11 stay silent (their lowest
+key is above 7). One string on the character sheet = complete spellbook,
+capped exactly at their level. Higher-tier spells can never leak into
+context for a lower-tier character.
+
+**Rules for the cascade:**
+- Each entry's key list = its own tier **up through the maximum tier**. Write them out in full; no shortcuts.
+- The Tier-0/Overview entry carries every key (LV 0 through max), so the school's identity always loads alongside any spell list.
+- `matchWholeWords: true` is mandatory or `LV 1` will also match inside `LV 10` and `LV 11`.
+- Give lower tiers lower `priority`/`insertion_order` values so the list assembles in ascending order (overview first, then Tier 1, 2, 3…).
+- Cost warning: a max-tier character loads the whole school at once. Keep each tier entry lean (3–10 one-line spells) so the full cascade stays affordable.
+
+---
+
+# LAYER 3 — SPELL DICTIONARY ENTRIES
+
+## 7. Individual Spell Entry (only for spells that get NAMED in chat)
+
+### (A) Blank template
+```
+## ____ (Spell Name)
+**Tier:** ____
+**School:** ____ (System (School))
+
+____ [WHAT IT DOES — 2–3 sentences, concrete.]
+
+____ [WHAT IT LOOKS LIKE — 1 sentence of visible/audible detail
+the bot can narrate.]
+
+____ [SCALING — how a strong caster's version differs from a
+weak one's.]
+
+____ [HIERARCHY — "Weaker than ____ (higher spell), far weaker
+than ____. Countered by ____."]
+```
+
+**Keys:** the spell's exact name
+**Name:** `Spell: ____` · **insertion_order:** `15000+` · **category:** `Spell`
+
+### (B) Filled example
+```
+## Stolen Breath
+**Tier:** 3rd
+**School:** Elemental (Gale)
+
+Rips the air from a single target's lungs, silencing them and
+halting any incantation mid-word. Lasts three seconds — enough
+to interrupt, not enough to suffocate.
+
+The target's mouth works soundlessly; loose hair and clothing
+snap toward the caster as the air leaves.
+
+A Master-rank caster can hold it for ten seconds and affect
+three targets; a fresh Adept can barely finish it before it fades.
+
+Weaker than Vacuum Cell (Tier 5), far weaker than Dead Sky
+(Tier 7). Countered by any Warding-school breath charm, or by
+simply striking the caster — concentration breaks on impact.
+```
+
+---
+
+# QUICK-FILL WORKSHEET
+
+Fill this out first; every blank maps directly to a template above.
+
+```
+SETTING NAME: ____
+NUMBER OF TIERS: ____   TIER NAMES: ____, ____, ____, ____, ____, ____, ____
+SYSTEMS (3–4): ____ / ____ / ____ / ____
+SCHOOLS PER SYSTEM: ____________________________________________
+RESOURCE: ____          COST CURVE: linear / exponential
+CASTING REQUIREMENT: ____        CAN IT BE SKIPPED? BY WHOM? ____
+ABOVE-TIER ATTEMPT RESULT: ____
+LOOPHOLE(S) + PRICE: ____
+OUTLIER MECHANIC + PRICE: ____
+ORIGIN OF MAGIC (1 sentence): ____
+WHAT WAS LOST (1 sentence): ____
+TOP-TIER NAMED INDIVIDUALS (2–3): ____, ____, ____
+```
+
+**Build order reminder:** Framework → Tier Refs → School Overviews → Per-Tier Lists → Named Spells → Master Index (last, generated from the lists).

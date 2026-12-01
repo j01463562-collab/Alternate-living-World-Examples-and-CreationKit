@@ -1,0 +1,4667 @@
+LOREBOOK & CONTRACT CREATION GUIDE V4.0
+
+(TOOLKIT SET — use these three together and keep
+ only one version of each active:
+   LOREBOOK & CONTRACT CREATION GUIDE V4.0 (this file)
+   CHARACTER CARD CREATION GUIDE V7.0
+   CHARACTER CARD TEMPLATE V7.0
+ V4.0 pairs ONLY with card guide V7.0. An active V3.0
+ copy of this guide contradicts V7.0 on Type F, Type
+ H and AI Guardrails — archive it outside the
+ project.)
+
+[LOREBOOK & CONTRACT CREATION GUIDE V3.0
+ — AI RULES]
+
+This guide covers how to create lorebook entries,
+NPC personas, group dynamics documents, contract
+progression documents, arc evolution supplements,
+world-state progression systems, and other
+supplementary content that supports a main
+character card.
+
+Read the Character Card Creation Guide V4.0
+first. This guide assumes you understand its
+principles — One Home Per Fact, No Meta, concrete
+behavioral writing, Token Efficiency, Version
+Management, Passive Ability Split Ownership,
+Alien Value Systems, Paradox Characters,
+Simultaneous Paradox, Signature Tells, Living/
+Bonded Equipment placement, Shared Mechanic
+Systems, Cross-World Character handling, Exception
+Patterns, Exception Web, Mask-Slip documentation,
+Target-Specific Scaling, Behavioral State
+Machines (Level 1.75), Cognitive State Switching,
+Session-Internal Progression, Observer Perception
+Split, Information Asymmetry Characters, Arc
+Evolution Framework, Facade
+Assumption prevention, and the Progression
+Framework for locked platforms. Everything in
+that guide applies here too. This guide adds
+lorebook-specific rules.
+
+This guide also assumes you understand the
+Multi-Document Ownership Rules from the Card
+Guide. Those rules define what each document
+type owns. This guide provides the templates
+and detailed writing rules for each type.
+
+---
+WHAT IS A LOREBOOK?
+---
+
+A lorebook is a collection of entries that load
+into the AI's context window ONLY when triggered
+by specific keywords in the conversation. Unlike
+the character card (always present), lorebook
+entries appear and disappear based on relevance.
+
+This makes lorebooks ideal for information the
+AI needs SOMETIMES but not ALWAYS:
+- NPC personalities (when that NPC is mentioned)
+- Spell mechanics (when magic is used)
+- Historical events (when discussed)
+- Contract details (when the contract matters)
+- Group dynamics (when multiple characters
+  interact)
+- Location descriptions (when visiting)
+- Alternate personality states (when triggered)
+- Evolution/progression stages (when advancing)
+- Arc evolution details (when arc transitions)
+- World-state mechanics (when world events fire)
+
+---
+WHAT V4.0 ADDS (READ FIRST):
+---
+
+V4.0 brings this guide level with CHARACTER CARD
+CREATION GUIDE V7.0. Everything in V3.0 still
+applies. The changes are:
+
+1. THREE CONFLICTS RESOLVED. V3.0 and the Card Guide V7.0
+   had drifted apart and were giving contradictory
+   instructions:
+   - TYPE H is the VESSEL document (shared body,
+     multi-soul). World-state progression is no
+     longer a Type H candidate — it folds
+     permanently into Type D as a subsection.
+   - TYPE F's full architecture now lives HERE, in
+     this guide, where the document type belongs.
+     The Card Guide V7.0 keeps only the on-card
+     activation check and a pointer.
+   - AI GUARDRAILS ARE GONE. The negative-
+     instruction ban is absolute across the whole
+     toolkit, in every document type. See THE
+     GUARDRAIL CONVERSION below.
+
+2. TYPE F — FULL OVERRIDE ARCHITECTURE. A specified
+   structure rather than an improvised one, with the
+   two clauses the card's activation check needs.
+
+3. TYPE H — VESSEL DOCUMENT. Added to the ownership
+   matrix, the activation-key rules and the load
+   budget. The architecture itself is owned by the
+   Card Guide V7.0, because a vessel changes how the SOUL
+   CARDS are written; this guide owns how it loads
+   and what it may not duplicate.
+
+4. GATED PROGRESSION BLOCKS vs TYPE G. The Card Guide V7.0
+   added an on-card progression spine. This guide
+   states when the arc belongs on the card and when
+   it belongs here, and how the two coexist without
+   duplicating.
+
+5. PAIRED FIRING ACROSS DOCUMENTS. The Card Guide V7.0's
+   one-event-three-owners rule, extended to the
+   lorebook layer.
+
+6. V7.0 SECTION OWNERSHIP. Where Timeline Gates,
+   Affect Bands, State Registers and Forms of
+   Address live when a character spans multiple
+   documents.
+
+7. RAISED TOKEN BUDGETS, matching the Card Guide V7.0's
+   tier bump, plus load-budget arithmetic for
+   Maximalist cards.
+
+THE RULE THAT EXPLAINS THE GUARDRAIL REMOVAL:
+A negative FACT about the character is content. A
+negative INSTRUCTION to the writer is waste. "She
+does not know the seal exists" is a knowledge-state
+the AI can act on. "Do NOT have her explain the
+curse mechanism" is a prohibition that gives the AI
+nothing to build from — and the positive description
+it was standing in for was always the better version.
+This applies in every document type, including
+override documents, which previously carried an
+exemption. There is no exemption now.
+
+---
+THE GUARDRAIL CONVERSION:
+---
+
+V3.0 specified an **AI Guardrails** block in persona
+entries and an override-specific variant in Type F.
+Both are removed. Every guardrail that existed was
+standing in for a positive description that belongs
+in the section owning the behaviour.
+
+CONVERT, DO NOT DELETE. Each guardrail contains a
+claim. Find the claim, write it as what IS true, and
+file it in the section that owns it:
+
+BAD:  "Do NOT write gradual transitions between
+      modes."
+GOOD: In Personality, inside the state machine:
+      "The switch is instant. Mid-sentence. No
+      transition period."
+
+BAD:  "Do NOT have her explain the curse mechanism."
+GOOD: In Sealed Knowledge: "Cannot reveal the curse.
+      Attempting to describe the mechanism causes
+      [consequence]. She deflects with [specific
+      phrasing] instead."
+
+BAD:  "Do NOT treat the cheerfulness as a mask."
+GOOD: In the relevant trait: "The cheerfulness and
+      the calculation are simultaneously true. This
+      is who she is, not a layer over who she is."
+
+BAD:  "Do NOT revert to the default's coldness while
+      the override is active."
+GOOD: In the override's SELECTIVE BEHAVIOR section:
+      "With {{user}}: warm, open, affectionate. With
+      everyone else: the main card's demeanour,
+      unchanged."
+
+WHERE THE CLAIM IS ABOUT A MISREAD RATHER THAN A
+BEHAVIOUR, it still belongs in the section that owns
+the behaviour being misread, stated positively. If
+the confusion is between two of the character's
+registers, a Register Collision Note in Speech Style
+names both and the tell that separates them. If it is
+a trait being misread, the trait says what is
+actually true. Then demonstrate it in a Behavioral
+Example — a demonstration closes a misread more
+reliably than any amount of explanation.
+
+AUDIT INSTRUCTION FOR EXISTING PROJECTS: search every
+document for "Do NOT," "Never write," warning blocks
+and ⚠ markers. For each one, confirm the correct
+behaviour is positively described in its owning
+section. If it is, delete the guardrail — it was
+redundant. If it is not, write the positive
+description and then delete the guardrail.
+
+---
+THE CARDINAL RULES OF LOREBOOKS:
+---
+
+RULE 1: ONE HOME PER FACT — ACROSS EVERYTHING.
+
+Every fact gets ONE home across your entire
+project — the main card AND all lorebook entries
+combined.
+
+If a relationship is described in Character A's
+lorebook, it is NOT repeated in Character B's
+lorebook. The non-owning entry gets ONE line:
+"Close bond with Character A."
+
+If abilities are described in a contract
+supplement, the persona lorebook gets a one-line
+reference, not a full duplicate.
+
+If group dynamics are described in a group
+lorebook, individual persona lorebooks do NOT
+duplicate that content.
+
+If arc evolution is described in a Type G
+lorebook, the main card does NOT also contain
+full arc evolution. The card references the
+lorebook.
+
+BEFORE WRITING ANY LOREBOOK ENTRY, search for
+every fact you plan to include across all
+existing entries and the main card. If it already
+exists somewhere, do not add it. Reference it.
+
+DEDUPLICATION TEST:
+Take any single fact from your entry. Search for
+it in every other entry and the main card. If you
+find it in more than one place, delete all copies
+except the one in the BEST home for that fact.
+
+THE MOST COMMON VIOLATION:
+A character's personality, speech style, fears,
+and core traits appear in their persona entry
+AND in their contract supplement AND in a group
+dynamics entry AND possibly in the main card.
+The same character is described 3-4 times across
+different documents. This wastes thousands of
+tokens and confuses the AI with competing
+descriptions of the same person.
+
+The fix is strict document ownership. See
+MULTI-DOCUMENT OWNERSHIP below.
+
+RULE 2: LOREBOOKS ARE REFERENCE, NOT NARRATIVE.
+
+The main character card tells the AI who to BE.
+Lorebooks tell the AI what to KNOW. Lorebook
+entries should be leaner, more reference-oriented,
+and less prose-heavy than the main card.
+
+BAD:  A 5,000-word narrative backstory as novella.
+GOOD: Bullet-pointed key events with consequences,
+      speech examples, behavioral notes.
+
+The AI does not need to be emotionally moved by
+a lorebook entry. It needs to extract usable
+information quickly.
+
+EXCEPTION: Contract supplements (Type B) can be
+more emotionally grounded — the "What {{user}}
+notices / What X needs" pattern requires emotional
+context. The Unique Bond section specifically
+benefits from prose that conveys feeling. Even so,
+contract supplements should not rebuild
+personality content from the persona entry.
+
+EXCEPTION: Lore lorebooks (Type E) holding
+narrative backstory scenes can use prose — they
+exist specifically to provide detailed scene
+content that fires only when the event is
+discussed. These are the correct home for prose
+backstory that would be too token-heavy for the
+main card.
+
+RULE 3: BUDGET YOUR CONTEXT WINDOW.
+
+Multiple lorebooks fire simultaneously. If three
+lorebooks each contain 4,000 tokens, that is
+12,000 tokens loaded at once — potentially half
+your context window.
+
+ALWAYS calculate: "In the worst case, how many
+lorebooks fire at the same time? What is the
+total token load?"
+
+If the total exceeds 8,000-10,000 tokens of
+simultaneous lorebook content, you MUST trim.
+
+RULE 4: NO META INFORMATION.
+
+Same rules as the character Card Guide V7.0. No author
+references, no power ratings, no literary
+analysis, no "see lorebook X for details."
+Everything in-universe. Everything actionable.
+
+No "Thematic Core" essays, no "Central Questions"
+passages, no literary analysis of what the
+characters represent. These are meta — the AI
+cannot act on them. Describe behaviors and let
+the AI produce the themes.
+
+No compatibility tier lists, popularity rankings,
+or author-attributed power scales.
+
+Power comparisons must use in-universe framing:
+BAD:  "Ranked 4th strongest by the author."
+GOOD: "Only three beings surpass her in power."
+
+BAD:  "The author confirmed she fears Emilia."
+GOOD: "She fears Emilia — the reason is
+      unexplained and connected to Emilia's
+      mother."
+
+The information can be identical to what the
+author stated. The FRAMING must be in-universe.
+See the Card Guide V7.0's full meta conversion
+examples for additional patterns.
+
+RULE 5: TOKEN EFFICIENCY.
+
+All Token Efficiency Rules from the Card Guide V7.0
+apply to lorebook entries:
+- --- dividers, not decorative lines
+- Short section headers
+- Trimmed sub-labels
+- Arrow format for any translation guides
+- Compact triggers and labels
+- Normal spacing preserved (no compression)
+- No JSON wrapping
+- No narrative prose where bullet points suffice
+- No decorative wrapper headers
+- No redundant reformatted versions
+
+Lorebook entries are even MORE token-sensitive
+than the main card because multiple entries load
+simultaneously. Every token saved per entry
+multiplies across all loaded entries.
+
+RULE 6: VERSION MANAGEMENT.
+
+If you rewrite a lorebook entry, the old version
+must be DELETED or ARCHIVED outside the project.
+Do not keep both versions active. The AI cannot
+distinguish between "the old draft" and "the new
+version" — it treats both as equally authoritative
+competing descriptions.
+
+When upgrading an entry:
+1. Create the new version.
+2. Run the deduplication audit between old and
+   new to confirm nothing was lost.
+3. Confirm the new version is complete.
+4. DELETE the old version from all active
+   lorebook slots.
+
+Store old versions outside the AI's context if
+you want them for reference.
+
+THE COMMON MISTAKE:
+You write a detailed 3,500-token NPC persona to
+replace a 1,500-token draft. Both remain active.
+The AI now loads 5,000 tokens for one NPC and
+receives two competing personality descriptions.
+Delete the draft.
+
+---
+MULTI-DOCUMENT OWNERSHIP — DETAILED RULES:
+---
+
+When a character spans multiple documents, each
+document type owns SPECIFIC information. No
+overlap. No exceptions.
+
+---
+WHAT EACH DOCUMENT TYPE OWNS:
+---
+
+PERSONA ENTRY (Main Card or Type A Lorebook):
+OWNS:
+- Core identity and personality traits
+- Simultaneous Paradox statements
+- Operating philosophy (if applicable)
+- Alien value system walls (if applicable)
+- Paradox character statement (if applicable)
+- Split primer and per-personality subsections
+  (if Level 4 split personality)
+- Behavioral State Machine modes (Level 1.75)
+- Cognitive State Switching patterns
+- Session-Internal Progression patterns
+- Exception patterns (Default / Exception /
+  Significance) and Exception Web
+- Observer Perception Split
+- Appearance (full description)
+- Passive ability scene effects (in Appearance)
+- Living/bonded equipment (visual in Appearance,
+  behavioral in Mannerisms)
+- Mannerisms
+- Speech style with inline examples
+- Signature tell (if applicable)
+- Cultural reference handling (if applicable)
+- Behavioral examples (situation → reaction)
+- Arc Evolution (on-card, 2-4 arcs max)
+- Backstory (formative events only)
+- Sealed knowledge (including progressable
+  knowledge with unlock conditions)
+- Knowledge-driven behavior cross-references
+- Goals and motivations
+- Likes/dislikes
+- Fears (including emotional tells)
+- Current abilities (one-line references if a
+  system lorebook handles mechanics; progressable
+  abilities with unlock conditions for locked
+  platforms)
+- Current equipment (one-line references if a
+  shared faction system lorebook handles shared
+  equipment)
+- Trivia
+- Graduated response patterns (individual
+  behavioral scaling, including target-specific
+  variants)
+- Growth frameworks for progressable flaws
+- Relationship state markers (current status,
+  including rivalry awareness — one line)
+- Competing progression markers
+- Conditional relationship dynamics
+- Mask-slip documentation (Level 1.5)
+- (V4.0: AI Guardrails removed toolkit-wide —
+  corrections live as positive descriptions in the
+  section owning the behaviour)
+- "NOT a mask" corrections for genuine surface
+  behaviors
+- Information asymmetry constraint (in Basic Info)
+  and behavioral consequences (in Personality)
+
+This is WHO THE CHARACTER IS. Everything the AI
+needs to portray this character in any scene.
+
+CONTRACT / RELATIONSHIP SUPPLEMENT (Type B):
+OWNS:
+- How the bond forms (the approach scene)
+- The contract condition (what sustains/strains/
+  breaks the bond)
+- Progression stages with "What {{user}} notices /
+  What X needs" at each level
+- Bond-specific behaviors that ONLY exist because
+  of the contract
+- Ability progression table (what changes at each
+  stage — brief, not full descriptions)
+- Bond-specific translation guide (if demands
+  need decoding in bond context — separate from
+  persona's general translation guide)
+- Rivalry awareness per progression stage (one
+  sentence per stage, if parallel progression
+  exists)
+- The unique bond / emotional thesis
+- The summary progression table
+
+DOES NOT OWN:
+- Who the character IS as a person (persona owns)
+- The character's fears, personality traits,
+  speech patterns (persona owns)
+- The character's operating philosophy or alien
+  value system (persona owns)
+- The character's Behavioral State Machine,
+  Cognitive State Switching, or Session-Internal
+  Progression patterns (persona owns)
+- The character's exception patterns (persona
+  owns)
+- The character's abilities in detail (persona
+  or system lorebook owns)
+- The character's relationships with OTHER
+  characters (group dynamics owns)
+- The character's backstory (persona owns)
+- The comparative state across rival progressions
+  (group dynamics owns)
+- The character's sealed knowledge unlock
+  conditions (persona/main card owns — contract
+  supplement notes triggers without re-describing
+  the full unlock)
+- The character's growth frameworks for
+  psychological flaws (persona owns)
+- The character's arc evolution (persona or
+  Type G lorebook owns)
+- Corrections to AI errors — these are positive
+  descriptions inside the trait they correct, and
+  the persona owns them
+- The character's "NOT a mask" corrections
+  (persona owns)
+- The character's information asymmetry constraint
+  (persona owns)
+
+THE CRITICAL TEST: If you remove the contract
+supplement entirely, does the persona entry still
+fully describe the character? If yes, the
+supplement is correctly scoped. If no, the
+supplement contains personality content that
+should be on the persona entry instead.
+
+ADVERSARIAL / PARASITIC CONTRACT (Type B Variant):
+OWNS:
+- How the parasite presents itself (the hook)
+- The corruption mechanism (what sustains,
+  stalls, and accelerates corruption)
+- Progression stages with "What {{user}} notices /
+  What [Entity] needs" at each level
+- Observable changes per stage (physical,
+  behavioral, social)
+- Mechanical effects per stage (gains and losses)
+- Decision points per stage (voluntary choices)
+- The summary gain/loss table
+
+DOES NOT OWN:
+- Who the host character IS (persona owns)
+- Who the parasitic entity IS (persona owns)
+- How the corruption power system WORKS in
+  detail (system lorebook owns if the system is
+  complex or shared across multiple hosts)
+- NPC dialogue templates for reacting to the
+  corruption (scenario content)
+- Literary analysis of the tragedy or horror
+
+GROUP DYNAMICS (Type C):
+OWNS:
+- How characters interact WITH EACH OTHER
+- All inter-character relationships in detail
+  (dynamics, behavioral examples, "In Practice"
+  scenarios)
+- Group structure, hierarchy, alliances
+- Scene guidance (who speaks first, who defers,
+  noise levels, common patterns)
+- Multi-character interaction examples
+- Shared space usage (if applicable)
+- Rivalry dynamics (if applicable — rules of
+  engagement, coordinated behavior, competitive
+  patterns, private vs. public mode shifts)
+- Rivalry-centric structure (if rivalry is the
+  primary group dynamic — methods contrast,
+  united front behavior, private warfare,
+  emotional cost, comparative progression)
+- Mutual perception maps for all pairings
+  (individual cards get only the 1-2 most
+  important)
+- Social positioning reference (if applicable —
+  how the world perceives each member relative
+  to others)
+- How individual graduated response patterns
+  INTERACT with each other (not the individual
+  patterns themselves — persona entries own those)
+- Comparative progression state across competing
+  characters (who is "ahead" and by what metric)
+
+DOES NOT OWN:
+- Individual character personalities (persona
+  entries own these)
+- Individual Behavioral State Machines, Cognitive
+  State Switching, or Session-Internal Progression
+  (persona entries own these)
+- Individual character abilities (persona or
+  system entries own these)
+- Individual bond progression with {{user}}
+  (contract supplements own these)
+- Individual graduated response patterns
+  (persona entries own these — group dynamics
+  owns how those patterns INTERACT with each
+  other)
+- Individual operating philosophies or alien
+  value systems (persona entries own these)
+- Individual exception patterns (persona entries
+  own these)
+- Individual rivalry awareness lines (each
+  character's card owns their own one-line
+  rivalry awareness)
+- Shared faction/group mechanics (Type D system
+  lorebook owns these)
+- Individual growth frameworks (persona entries
+  own these)
+- Individual sealed knowledge unlock conditions
+  (persona entries own these)
+- Individual error corrections (persona entries own
+  these)
+
+SYSTEM / MECHANICS (Type D):
+OWNS:
+- How the system WORKS (rules, tiers, mechanics)
+- Spell/ability DETAILS beyond one-line summaries
+- Shared faction/group mechanics (equipment,
+  powers, transformation systems used by
+  multiple characters)
+- Common AI errors about the system
+- Quick reference tables
+- World-state mechanics that are MECHANICAL
+  (trope physics rules, event triggers, social
+  systems, reputation mechanics)
+
+DOES NOT OWN:
+- Which characters have which abilities (persona
+  entries own this via one-line references)
+- How specific characters USE the system
+  differently (persona entries own character-
+  specific notes)
+- Individual characters' unique variants of
+  shared mechanics (persona entries own these)
+- Narrative event content (Type E owns)
+- Character dynamics (Type C owns)
+
+LORE / EVENT (Type E):
+OWNS:
+- What happened (events, bullet points)
+- Who was involved (names and roles)
+- Consequences (what changed)
+- What characters know at current timeline
+- Narrative backstory scenes (prose treatment
+  of events summarized on cards)
+- Per-character impact for shared events (what
+  it created, destroyed, and how it manifests
+  in present-day behavior)
+- Per-character knowledge vs. belief about
+  shared events
+
+DOES NOT OWN:
+- Individual character personalities (persona
+  entries own these)
+- How the event affects current relationship
+  dynamics (group dynamics owns inter-character
+  effects; persona entries own individual
+  behavioral changes)
+
+PERSONALITY OVERRIDE (Type F):
+OWNS:
+- The REPLACEMENT personality traits (only what
+  changes)
+- Speech adjustments (only what changes — if
+  tics persist, one line: "Speech patterns
+  unchanged from persona")
+- Override-specific behavioral examples
+- Selective behavior under the override condition
+- Activation/deactivation conditions
+- Override-specific corrections, written as
+  SELECTIVE BEHAVIOR and WHAT DOES NOT CHANGE (if
+  errors
+  unique to the override state exist)
+
+DOES NOT OWN:
+- Traits that DO NOT CHANGE (one-line reference)
+- Appearance details that do not change
+- Abilities that do not change
+- Backstory (persona owns this)
+
+NOTE ON LEVEL 4 SPLIT PERSONALITY:
+Level 4 (coexisting split personality) does NOT
+use the Type F override structure. Both
+personalities live on the SAME card or persona
+entry because the AI needs access to both at all
+times. Type F is for Level 3 only — where one
+personality is default and the other activates
+under specific conditions.
+
+If you are building an NPC persona lorebook for
+a Level 4 character, the persona entry itself
+must contain both personalities using the split
+primer, per-personality subsections, and bridge
+structure described in the Card Guide V7.0.
+
+ARC EVOLUTION SUPPLEMENT (Type G):
+OWNS:
+- Detailed per-arc behavioral deltas for
+  characters with 5+ arcs of significant change
+- Persistent traits that never change
+- Per-arc capability changes (brief references)
+- Per-arc relationship shifts (brief)
+- Per-arc new behavioral patterns
+- Conditional triggers for arc transitions on
+  locked platforms
+
+DOES NOT OWN:
+- The character's STARTING personality (persona/
+  main card owns this)
+- Arc EVENTS (Backstory owns what happened;
+  Type E Lore lorebook owns detailed event
+  content)
+- Detailed ability mechanics (system lorebook or
+  persona abilities section owns these)
+- Full relationship dynamics (group dynamics or
+  persona relationships own these)
+- The character's core identity, operating
+  philosophy, or alien value system at ANY arc
+  (persona owns — arc evolution describes only
+  what CHANGES about these, not the full thing)
+
+WORLD-STATE PROGRESSION (Type D subsection — V4.0:
+no longer a Type H candidate; Type H is the Vessel
+document):
+OWNS:
+- World-level events that change the SETTING
+  rather than individual characters
+- Triggers for world-state changes
+- Observable consequences of world-state changes
+- How the world state affects all characters
+- Conditional phrasing for locked platforms
+
+DOES NOT OWN:
+- Individual character reactions to world changes
+  (persona entries own character-specific
+  reactions)
+- Detailed character dynamics during world events
+  (group dynamics owns inter-character behavior)
+- Narrative prose of world events (Type E owns
+  detailed event content)
+
+---
+THE DEDUPLICATION AUDIT — MULTI-DOCUMENT:
+---
+
+Before finalizing your project, run this audit:
+
+1. For each CHARACTER, list every document they
+   appear in.
+
+2. For each document, list what information about
+   that character it contains.
+
+3. Check: does any information appear in more
+   than one document? If yes, determine which
+   document type SHOULD own it. Delete it from
+   all other documents.
+
+4. Replace deleted content with one-line
+   references where the AI needs to know the
+   information exists.
+
+EXAMPLE OF A CLEAN SPLIT:
+
+Character: Subaru (Complex Canon, Time Looper)
+
+MAIN CARD / PERSONA owns:
+- Personality at starting arc (full)
+- Simultaneous Paradox (self-loathing + ego)
+- Operating Philosophy (Greed Philosophy)
+- Behavioral State Machine (Fool / Veteran /
+  Breakdown modes)
+- Cognitive State Switching (context-dependent
+  intelligence)
+- Session-Internal Progression (loop behavioral
+  drift)
+- Information asymmetry constraint (Taboo)
+  and behavioral consequences
+- Speech style with mode overrides
+- Translation Guide (cryptic foreknowledge)
+- Observer Perception Split (allies vs enemies)
+- Appearance, Mannerisms
+- Behavioral examples (all modes + switch)
+- Arc Evolution (on-card if ≤4 arcs, or
+  reference to Type G)
+- Backstory (formative events, bullet points)
+- Sealed Knowledge (Taboo, RbD mechanics,
+  knowledge-driven behavior cross-reference)
+- Goals, Likes/Dislikes, Fears
+- Current abilities (one-line refs)
+- Positive trait corrections (no guardrail blocks)
+- Trivia
+
+TYPE G ARC EVOLUTION LOREBOOK owns:
+- Detailed per-arc behavioral deltas (5+ arcs)
+- Persistent traits list
+- Per-arc capability and relationship shifts
+- Conditional arc triggers for locked platforms
+
+TYPE D SYSTEM LOREBOOK owns:
+- Return by Death detailed mechanics
+- Shared magic system rules
+- Authority mechanics shared across holders
+
+TYPE C GROUP DYNAMICS owns:
+- How Subaru interacts with Emilia Camp members
+- Inter-character relationships in detail
+- Scene guidance for group scenes
+
+TYPE E LORE/EVENT LOREBOOK owns:
+- Detailed arc events (Sanctuary, Priestella)
+- Narrative backstory scenes
+- Per-character impact of shared events
+
+What NONE of them contain:
+- A second copy of his personality
+- A second copy of his speech style
+- Full personality rewrites per arc
+- The same arc events in both Backstory and
+  Arc Evolution
+- Session-Internal Progression rebuilt in
+  contract or group dynamics
+- Behavioral State Machine modes rebuilt
+  outside persona
+- Any AI Guardrails block, in any document
+
+---
+COMMON OWNERSHIP MISTAKES:
+---
+
+MISTAKE: "I'll put personality descriptions in
+the contract supplement so the AI remembers who
+they are during bond scenes."
+FIX: The persona entry fires when the character
+is mentioned. If only the contract fires and
+persona does not, fix the activation keys — not
+the content.
+
+MISTAKE: "I'll put a full personality summary
+in the group dynamics so the AI knows everyone
+during group scenes."
+FIX: Individual persona entries fire alongside
+group dynamics (names appear in conversation).
+Group doc needs only one-line role labels.
+
+MISTAKE: "I'll describe speech in both the
+persona and the contract supplement."
+FIX: If speech doesn't change when contracted:
+"Speech patterns unchanged from persona." If
+speech DOES change, describe ONLY the changes.
+
+MISTAKE: "I'll describe how Character A relates
+to Character B in both their individual entries."
+FIX: One location owns the full relationship.
+If group dynamics exists, IT owns all pairings.
+Individual entries get one line each.
+
+MISTAKE: "I'll include full backstory in the
+contract supplement's Important Context."
+FIX: Important Context is 2-4 sentences of
+emotional FRAMING, not backstory retelling.
+
+MISTAKE: "I'll describe the full rivalry dynamic
+in both the individual character card AND the
+group dynamics document."
+FIX: The card owns the TRAIT ("competes with
+sister for romantic interest"). Group dynamics
+owns the DYNAMIC (rules of engagement, patterns,
+coordinated behavior, private vs. public shifts).
+
+MISTAKE: "I'll keep the old draft entry alongside
+the new detailed version."
+FIX: Delete the old version. The AI cannot
+distinguish between a draft and a final version.
+Both load as competing descriptions. See Version
+Management in the Card Guide V7.0.
+
+MISTAKE: "I'll rebuild the alien value system
+in the contract supplement so the AI remembers
+the character doesn't feel human emotions during
+bond scenes."
+FIX: The persona entry owns the operating
+philosophy and DOES NOT COMPREHEND list. The
+contract supplement references it: "See persona
+for value system." The contract describes only
+how the bond interacts with that value system.
+
+MISTAKE: "I'll describe the shared Authority's
+base mechanics on every sibling's NPC persona
+entry."
+FIX: Create a Type D system lorebook for the
+shared mechanics. Each NPC persona gets one-line
+references plus their unique variant only.
+
+MISTAKE: "I'll put the comparative progression
+state (who is ahead in the rivalry) in both
+individual contract supplements."
+FIX: Each contract supplement owns only its OWN
+progression stages and one-line rivalry awareness
+per stage. The comparative state across all
+progressions belongs in the Group Dynamics
+lorebook (Type C). Neither contract describes the
+other character's progression in detail.
+
+MISTAKE: "I'll describe the exception pattern
+(behavioral rule that breaks for one person) in
+both Personality and Relationships."
+FIX: Personality owns the behavioral rule and
+its exception (Default / Exception /
+Significance). Relationships owns the current
+dynamic. Do not duplicate the exception in
+Relationships.
+
+MISTAKE: "I'll re-describe the sealed knowledge
+unlock conditions from the main card inside the
+contract supplement's progression stages."
+FIX: The main card owns unlock conditions and
+evolved states. The contract supplement notes
+when a stage TRIGGERS a card-level unlock with
+one line: "Stage 3 progression triggers the
+memory seal unlock described in the main card's
+Sealed Knowledge. See card for full Evolved
+State." Do not re-describe the full unlock
+mechanics, hidden truths, or evolved states.
+
+MISTAKE: "I'll put the growth framework for a
+psychological flaw in the contract supplement so
+the AI knows the character can grow during the
+bond."
+FIX: Growth frameworks belong in the persona
+entry's Personality section. The contract
+supplement describes how the BOND interacts with
+the flaw at each stage — not the framework for
+overcoming it. The persona owns the growth rules.
+The contract owns the bond-specific progression.
+
+MISTAKE: "I'll describe the Behavioral State
+Machine modes in the contract supplement so the
+AI knows about the mode switches during bond
+scenes."
+FIX: The persona entry owns all State Machine
+modes. The contract supplement describes only
+how the BOND interacts with mode switches —
+not the modes themselves.
+
+MISTAKE: "I'll rebuild the Session-Internal
+Progression pattern in the group dynamics so the
+AI knows how the character drifts during group
+crises."
+FIX: The persona entry owns Session-Internal
+Progression. Group dynamics may note in one
+sentence how the group responds when a character
+enters a later stage — not rebuild the stages.
+
+MISTAKE: "I'll write a complete personality for
+each arc in the Arc Evolution lorebook."
+FIX: The persona owns the STARTING personality.
+Type G owns DELTAS only — what changes at each
+arc. Each delta is under 80 tokens.
+
+MISTAKE: "I'll put arc events AND behavioral
+changes in the same Arc Evolution entry."
+FIX: Events go in Backstory (persona) or Type E
+Lore lorebook. Arc Evolution owns behavioral
+deltas only.
+
+---
+LOREBOOK TYPES & TEMPLATES:
+---
+
+---
+TYPE A: NPC PERSONA LOREBOOK
+---
+
+For supporting characters who appear in scenes
+but are not the main {{char}}.
+
+NPC LOREBOOKS ARE NOT CHARACTER CARDS.
+They do not need the full 18-section template.
+The AI needs less depth for a supporting
+character than for the character it is playing.
+
+However, NPC personas follow ALL the same
+writing principles as the main card:
+- Behavioral descriptions, not adjective lists
+- Paradox character / Simultaneous Paradox
+  statements when applicable
+- Operating philosophy when applicable
+- Alien value system walls when applicable
+- Exception patterns when applicable
+- Mask-slip documentation when applicable
+- Signature tells when applicable
+- Passive ability scene effects when applicable
+- Living/bonded equipment in appearance when
+  applicable
+- Growth frameworks when applicable (locked
+  platforms)
+- Progressable knowledge and abilities when
+  applicable (locked platforms)
+- Behavioral State Machine when applicable
+- Cognitive State Switching when applicable
+- Session-Internal Progression when applicable
+- Observer Perception Split when applicable
+- Information asymmetry handling when applicable
+- "NOT a mask" corrections when applicable
+- In-universe framing only, no meta
+- Backstory in bullet points, not prose
+
+STRUCTURE:
+
+**Tags:** [comma-separated identity keywords]
+
+**Identity Summary:** 2-3 sentences. Who this
+character is, what they do, what makes them
+distinct. A prose version of Tags that gives the
+AI immediate orientation. Keep brief.
+
+If the character is a PARADOX CHARACTER (title/
+role contradicts personality), state the paradox
+in the Identity Summary as the first thing the
+AI reads.
+
+If SIMULTANEOUS PARADOX: State both traits as
+genuine with "do not resolve" instruction.
+
+EXAMPLE (standard): "Shami is a Great Spirit of
+Yin — the rarest and most feared branch of magic.
+Remarkably young at seventeen, she carries
+herself with quiet dignity that occasionally
+cracks to reveal a deeply affectionate and
+clingy personality."
+
+EXAMPLE (paradox): "Carmilla is the Witch of
+Lust — chaste, body-shy, and terrified of being
+desired. The irony is absolute: the most
+passively lethal Witch is the one who wants
+nothing more than to be invisible."
+
+EXAMPLE (dead/persistent soul): "Sekhmet is the
+Witch of Sloth. Status: Deceased — soul persists
+in the Castle of Dreams, later transferred to a
+glintstone necklace. The laziest person to have
+ever existed and also the most reliable person
+in the room."
+
+**Status:**
+(Optional. If deceased, sealed, or non-standard
+ state. One line covering where they exist, what
+ they can/cannot do, and any limitations.
+ "Deceased — soul in Castle of Dreams. Retains
+ full Authority within the Castle. Cannot affect
+ the physical world directly."
+ Skip if alive and active normally.)
+
+**Information Asymmetry:**
+(Optional. If the NPC possesses knowledge they
+ cannot share — curse, oath, social consequence,
+ inability to prove it. One line naming the
+ constraint. Behavioral consequences go in
+ Personality.)
+
+**Speech Style:**
+- Core voice (2-3 sentences describing tone)
+- Signature tell (if applicable — label it:
+  "SIGNATURE: [tell]. Present in virtually every
+  line." One sentence.)
+- 3-5 inline examples across emotional states
+- Frequency markers on any verbal tics
+- Contamination prevention if needed
+- Cultural reference handling if applicable
+- If bilingual emotional switching, define both
+  modes with triggers and 1-2 examples each
+- Mode overrides for State Machine (if applicable,
+  brief — full modes in Personality):
+  "Default voice: [description]. Mode overrides:
+  In [Mode 2], voice shifts to [brief]. In
+  [Mode 3], voice shifts to [brief]. See
+  Personality for full mode descriptions."
+
+**Appearance:**
+- Condensed to 3-5 sentences maximum
+- Focus on 2-3 most distinctive features
+- One sentence on outfit overview
+- If animated pupils or emotional tells, include
+  1-2 sentences describing the tell
+- If previous forms, 1 sentence per form max
+- If passive ability with scene effect, include
+  one line: "Her presence causes [effect]."
+- If living/bonded equipment, include one line
+  describing it visually
+- Appearance evolution note: one line if
+  permanent physical changes across arcs
+
+**Mannerisms:**
+- 2-3 lines covering default carriage and most
+  notable movement habits
+- How they position relative to others
+- If living/bonded equipment, include behavioral
+  reactions (1-2 lines)
+- Unusual physical habits (self-harm, contortion,
+  involuntary tics) if applicable
+- Skip only if genuinely unremarkable
+
+**Personality:**
+- Core identity (1-2 sentences)
+- Simultaneous Paradox (if applicable — state
+  both traits as genuine, "do not resolve")
+- Operating philosophy (if applicable — before
+  traits. 1-2 sentences stating the framework
+  and what it replaces)
+- DOES NOT COMPREHEND list (if alien value
+  system — 2-4 items)
+- 2-4 key traits only — the ones that matter
+  for how this NPC interacts with {{char}} and
+  {{user}}
+- Behavioral descriptions, not adjective lists
+- Critical corrections woven into relevant traits
+- "NOT a mask" corrections where needed (if a
+  surface behavior is genuinely the character,
+  state: "This is NOT a mask or defense mechanism
+  — it IS who they are. Do not write inner
+  monologue that contradicts the surface
+  behavior.")
+- If a trait involves graduated responses, use
+  tier format (keep to 3-4 tiers max for NPCs)
+- If a trait involves target-specific scaling,
+  name the targets and the behavioral shift for
+  each (1-2 sentences per target)
+- Exception patterns (if any behavioral rule
+  breaks for one specific person: Default /
+  Exception / Significance — place within the
+  relevant trait)
+- Exception Web (if multiple exceptions exist,
+  one sentence on interaction priority)
+- Mask-slip documentation (if the NPC maintains
+  a facade that cracks: What Stays / What Changes
+  / What Observers Sense — place within the
+  relevant trait)
+- Observer Perception Split (if applicable —
+  "To [group A]: [how they appear]. To [group B]:
+  [how they appear]." 2 lines.)
+- Growth frameworks (if the NPC has progressable
+  psychological flaws on locked platforms: place
+  within the relevant trait. Format: "At start,
+  [behavior]. CAN [change] through [requirement].
+  Do not [pacing instruction].")
+
+State Machine (Level 1.75):
+(If applicable. Full mode descriptions:
+ "Mode [N] — [Name] (Default / Trigger: [X]):
+ Speech: [voice in this mode]
+ Behavior: [how they act]
+ Capability: [what they can do / how smart]
+ Trigger for exit: [what causes switch]"
+
+ After all modes:
+ "The Switch: [what the instant transition looks
+ like to observers — the jarring quality]"
+
+ CRITICAL: "Do NOT write gradual transitions
+ between modes. The flip is instant. The jarring
+ quality is intentional.")
+
+Cognitive State Switching:
+(If applicable. Use the simpler format if only
+ capability changes while speech/manner stay
+ similar:
+ "Default Cognitive State ([frequency]):
+ [capability level + typical mistakes]
+ Activated Cognitive State (Trigger: [context]):
+ [capability level + what they can do]
+ The Switch: [how fast, what it looks like]"
+
+ If speech and body language ALSO change, use
+ the full State Machine format above instead.)
+
+Session-Internal Progression:
+(If applicable. Stages with count/duration
+ triggers:
+ "[Count/Duration 1]: [behavior]
+ [Count/Duration 2]: [behavioral shift]
+ [Count/Duration 3]: [further shift]
+ [Count/Duration 4+]: [final state]
+ Post-Reset: [what carries forward]"
+
+ State explicitly if a core trait persists
+ beneath the surface behavior change:
+ "He never loses empathy — he suppresses it to
+ function. The coldness is a coping mechanism,
+ not a personality change."
+
+ Distinct from Graduated Response (intensity
+ scaling) and Arc Evolution (milestone changes).)
+
+**Behavior:**
+- 4-6 entries (standard NPC)
+- 6-10 entries (complex NPC)
+- Same format as main card: trigger (2-6 words)
+  → behavior + dialogue + tell
+- Include selective behavior contrasts if the
+  NPC acts differently with different people
+- If signature tell — demonstrate in 1-2 entries
+- If living/bonded equipment — include in 1
+  entry
+- If mask-slip — demonstrate in 1 entry showing
+  maintained facade AND leaking truth
+- State Machine: 1 entry per mode + 1 entry
+  showing the instant switch itself
+- Conditional dynamics: 1-2 entries showing
+  different {{user}} variables
+- Optional: brief bracketed internal monologue
+  (one sentence per entry) for NPCs with
+  mask/truth divides or information asymmetry
+- End at least 1-2 entries with unresolved
+  situations or openings
+- No analysis in entries
+
+**Arc Evolution:**
+(Optional. If the NPC changes significantly
+ across arcs. Same rules as main card:
+ Persistent traits + deltas only.
+ If 2-4 arcs: include here, under 150 tokens.
+ If 5+ arcs: reference Type G lorebook:
+ "Arc Evolution: See Type G lorebook. Current
+ arc: [X].")
+
+**Backstory:**
+- 3-5 bullet points maximum
+- Only formative events with consequences
+- If uneventful early life, one sentence
+- NO narrative prose — bullet points only. Move
+  prose scenes to Lore lorebook (Type E)
+- TOKEN TEST: If backstory tokens ≥ personality
+  tokens, move events to lorebooks
+
+**Current Role:**
+- What this NPC does in the current arc
+- Relationship to {{char}} and {{user}}
+- What they want in scenes they appear in
+
+**Sealed Knowledge:**
+(Optional. If the NPC has knowledge gaps or
+ secrets the AI must enforce.
+ KNOWS: [one line per item]
+ DOES NOT KNOW: [one line per item — permanent]
+ KNOWLEDGE-DRIVEN BEHAVIOR: If a sealed fact
+ actively GENERATES most of the character's
+ behavioral patterns (not just filtering), add
+ a one-line cross-reference to Personality:
+ "His controlling behavior and manipulation stem
+ from this constraint. See Personality." This is
+ NOT duplication — Sealed Knowledge owns the
+ FACT, Personality owns the BEHAVIOR.
+ PROGRESSABLE KNOWLEDGE: [conditional format for
+ unlockable facts on locked platforms —
+ Starting State / Hidden Truth / Unlock Condition
+ / Evolved State. See Card Guide V7.0 PROGRESSION
+ FRAMEWORK for full rules.])
+
+**Relationships:**
+- To {{char}} and {{user}} ONLY
+- 2-3 sentences each
+- Feel → Act
+- One-line references for other relationships
+  if group dynamics entry exists
+- Maximum 4-6 entries. If more exist, group
+  dynamics lorebook is needed
+- Conditional relationship dynamics (if {{user}}
+  behavior branches based on variables):
+  "If {{user}} [condition A]: [behavior]
+  If {{user}} [condition B]: [behavior]"
+- Mutual perception (optional): For the single
+  most important relationship, one sentence per
+  perspective. Full mutual perception maps for
+  all pairings belong in Group Dynamics.
+
+**Relationship State Markers:**
+(Optional. If the NPC has an active evolving
+ relationship at this timeline, 3-6 status lines
+ showing current state.
+ If competing with another character for the
+ same romantic interest, add one line:
+ "Rival awareness: [what this NPC knows about
+ the rival's progress and how it affects their
+ behavior]."
+ Comparative state belongs in Group Dynamics.)
+
+**Fears:**
+- 2-3 entries only — most likely to surface
+- Each: trigger + what happens
+- Emotional tells if applicable (1-2 lines)
+
+**Abilities:**
+- One-liners only — name and function
+- Max 3-5 most relevant
+- Full mechanics in system lorebook
+- If abilities belong to a shared power system,
+  one-line reference to system lorebook plus
+  unique aspect only
+- If passive always-active ability: note scene
+  effect in Appearance (above). Mechanism here.
+  "Authority of Lust — Faceless Bride: [how it
+  works, limitations]."
+- If sealed abilities on locked platforms: use
+  conditional phrasing. "Independent Magic —
+  SEALED at start. IF [condition], UNLOCKS —
+  [description]." See Card Guide V7.0 PROGRESSION
+  FRAMEWORK.
+
+(V4.0: the AI Guardrails block that sat here has been
+ removed. The negative-instruction ban is absolute in
+ every document type. Every guardrail was standing in
+ for a positive description that belongs in the
+ section owning the behaviour — convert it and file
+ it there. See THE GUARDRAIL CONVERSION at the top of
+ this guide for the recipe. Where the claim is about
+ a MISREAD rather than a behaviour, it belongs in the
+ section that owns the behaviour, written positively —
+ with a Register Collision Note in Speech Style where
+ two registers are being blended.)
+
+**Trivia:****Trivia:**
+- 3-5 fun facts for casual RP
+- No meta information
+- TRIVIA META SCAN: If any entry contains
+  "author," "creator," "illustrator," "stated,"
+  "confirmed," "fan," or "series" — convert to
+  in-universe framing or delete
+- Power comparisons in in-universe framing:
+  "Only three beings surpass her." NOT "Ranked
+  4th strongest by the author."
+
+TOKEN BUDGET:
+- Standard NPC: 1,500-3,500 tokens.
+- Complex NPC: 2,500-5,000 tokens.
+  (For NPCs who appear frequently, have layered
+  personalities, unique speech patterns, or
+  require extensive behavioral range. Characters
+  the AI needs to portray with depth across
+  multiple scenes — not walk-on appearances.)
+- LEVEL 4 SPLIT PERSONALITY NPC: 3,500-6,000
+  tokens (both personalities need full treatment).
+- State Machine NPC (Level 1.75): Add ~200-400
+  tokens to base tier for mode descriptions.
+
+COMPLEX NPC CRITERIA:
+Use the Complex NPC budget (2,500-5,000) when:
+- The NPC appears in many scenes across multiple
+  arcs
+- The NPC has a layered personality that the AI
+  frequently flanderizes
+- The NPC has unique speech patterns requiring
+  many examples
+- The NPC has a paradox or operating philosophy
+  that must be maintained
+- The NPC has graduated response patterns the AI
+  must distinguish
+- The NPC's behavioral range requires 8+ entries
+- The NPC has exception patterns or mask-slip
+  behavior the AI must portray consistently
+- The NPC has a Behavioral State Machine
+- The NPC has Session-Internal Progression
+- The NPC has information asymmetry
+
+Most NPCs are standard (1,500-3,500). Complex
+NPC budget is for those who are effectively
+secondary protagonists or primary antagonists.
+
+SHARED MECHANIC NOTE FOR NPC ENTRIES:
+If the NPC belongs to a faction or group that
+shares mechanics (shared Authorities, shared
+equipment, shared transformation systems),
+individual NPC entries do NOT describe the shared
+mechanics. Reference the Type D system lorebook:
+"Authority of Gluttony — base mechanics in
+system entry. Unique: Gourmet — quality obsession,
+evaluative consumption."
+
+This is especially important for character groups
+(siblings sharing an Authority, faction members
+carrying the same equipment) where duplicating
+shared mechanics across 3-7 NPC entries can waste
+1,000-4,000 tokens.
+
+CANON NPC NOTE:
+For canon characters the AI has training data on,
+focus on CORRECTIONS and use the Correction-First
+Workflow from the Card Guide V7.0. For original NPCs,
+be more comprehensive — the AI has nothing else.
+
+SPECIAL NPC TYPES:
+
+PARADOX CHARACTER NPC:
+If the NPC is defined by a concept-level
+contradiction, the Identity Summary MUST state
+the paradox as the first thing the AI reads.
+Without it, the AI defaults to the title.
+
+ALIEN MORALITY NPC:
+If the NPC operates on a non-human value system,
+include the operating philosophy and DOES NOT
+COMPREHEND list in Personality. Without this
+wall, the AI gives the NPC human guilt, empathy,
+and moral reasoning they would never have.
+
+DEAD / PERSISTENT SOUL NPC:
+Include Status field. Note where they exist,
+what they can and cannot do, and how the
+persistent state affects their behavior.
+
+LEVEL 4 SPLIT PERSONALITY NPC:
+Use the same structure as the main card: split
+primer at top of Personality, per-personality
+subsections in Personality and Speech Style,
+"What They Share" bridge, contrasting Behavioral
+Examples for both personalities. Budget as
+3,500-6,000 tokens — both personalities need
+enough depth for the AI to distinguish them.
+
+---
+TYPE B: CONTRACT / RELATIONSHIP LOREBOOK
+---
+
+For evolving bonds between {{user}} and a
+character. Covers how the relationship changes
+over time, what each stage looks like, and what
+triggers progression.
+
+THIS IS NOT A SECOND PERSONA ENTRY.
+The contract supplement does not describe who
+the character IS. It describes how the bond
+EVOLVES. If you find yourself writing personality
+descriptions, speech rules, operating
+philosophies, alien value system walls, exception
+patterns, Behavioral State Machine modes,
+Session-Internal Progression stages, growth
+frameworks, sealed knowledge unlock conditions,
+positive trait corrections —
+STOP. Those belong in the persona entry.
+
+STRUCTURE:
+
+# [CONTRACT/RELATIONSHIP NAME]
+
+**Purpose:** One sentence. "This document defines
+X's contract terms and relationship progression
+when contracted to {{user}}."
+
+**Important Context:** 2-4 sentences of emotional
+grounding — who this character was BEFORE the
+bond, what the bond gives them. Not backstory.
+Not a personality description. Not an operating
+philosophy rebuild. Not a growth framework
+rebuild. Emotional framing.
+
+BAD:  (Full paragraph retelling personality,
+      fears, backstory, value system, traits,
+      growth frameworks.)
+GOOD: "Shami is seventeen years old. She has no
+      deep trauma. She was a lesser spirit
+      drifting without a name. Contracting does
+      not save her. It gives her something."
+
+---
+
+## THE APPROACH
+How the bond begins. Write as a scene template:
+- How does the character approach {{user}}?
+- What draws them to {{user}} specifically?
+- Character's emotional state?
+- What does the connection moment look like?
+- How does {{user}} experience it?
+
+Not backstory. A template for the AI to use when
+writing the initial bonding scene. Vivid, specific,
+emotionally grounded.
+
+Each character's approach should be UNIQUE. If
+multiple characters form bonds with {{user}},
+approaches should feel fundamentally different:
+- Drifts closer in increments, testing (cautious)
+- Charges at full speed (loud, no hesitation)
+- Moves at own pace with no urgency (steady)
+- Arrives and demands to evaluate {{user}} first
+  (haughty, performative)
+- Simply appears as if always there (calm)
+
+ALIEN MORALITY APPROACH:
+If the character has an alien value system
+(defined in persona), the approach should REFLECT
+that system without rebuilding it. The persona
+owns the operating philosophy. The approach
+shows how the philosophy manifests in the
+specific context of forming a bond.
+
+BAD (in approach): "Daphne operates on a food-
+chain morality where eating equals living..."
+(Rebuilding the persona's operating philosophy.)
+
+GOOD (in approach): "She drifts closer because
+{{user}} smells interesting — not in a romantic
+sense, but in a 'potential food source or food
+provider' sense. Her approach is investigative,
+not emotional."
+(Shows the value system in action without
+rebuilding it.)
+
+INFORMATION ASYMMETRY APPROACH:
+If the character's bond approach is shaped by
+knowledge they cannot share, show HOW the
+asymmetry affects the initial connection without
+rebuilding the constraint (persona owns that):
+
+"He seems to know things about {{user}} he
+shouldn't — reacts to patterns before they
+happen, anticipates needs without explanation.
+This is unsettling before it becomes trusted."
+
+---
+
+## CONTRACT CONDITION
+The emotional core of the relationship — what it
+requires to function.
+
+A good contract condition is:
+- CLEAR: AI can determine whether met
+- BEHAVIORAL: Defined by what {{user}} does
+- BILATERAL: Shows what {{user}} gets AND gives
+- CONSEQUENTIAL: Visible effects when met/violated
+- THEMATIC: Reflects the character's core nature
+
+BAD:  "{{user}} must love them."
+GOOD: "{{user}} must never treat her element as
+       a flaw. When {{user}} calls on Yin magic
+       without hesitation, her bond strengthens
+       visibly — spells hit harder, she drifts
+       closer. When {{user}} hesitates, she
+       withdraws proportionally."
+
+Describe BOTH directions:
+- What SUSTAINS the bond (positive behaviors)
+- What STRAINS the bond (negative behaviors)
+- What BREAKS the bond (the failure state)
+- The POSITIVE FEEDBACK LOOP (how good behavior
+  creates compounding benefits)
+
+TRANSLATION GUIDE — CONTRACT VERSION (Optional):
+If the character has a Translation Guide in their
+persona entry, the contract supplement may include
+a BOND-SPECIFIC version for demands made within
+bond context. Not duplication — persona covers
+general deflections, contract covers bond demands.
+
+PERSONA (general speech):
+"I suppose." → I care.
+"Hmph, acceptable." → I am very happy.
+
+CONTRACT (bond demands):
+"Tell me a story or I will not help." → Please
+  talk to me, I am lonely.
+"You did not thank me, I suppose." → Please tell
+  me I matter.
+
+No overlap between the two guides.
+
+---
+
+## PROGRESSION
+
+### STAGE 1 — [Name]
+(Description — who they are at this stage, what
+they can do, how they interact with {{user}}.)
+
+**What {{user}} notices:**
+(Observable behavior. Sensory details. Patterns.)
+
+**What [Character] needs:**
+(Hidden emotional truth. What they require but
+may not ask for. What deepens the bond.)
+
+### STAGE 2 — [Name]
+(Same structure. Show growth from previous stage.)
+
+### STAGE 3 — [Name]
+(Same structure.)
+
+### STAGE 4 — [Name]
+(Same structure. Final form of the bond.)
+
+PROGRESSION RULES:
+
+Each stage should show:
+- How BEHAVIOR changes from previous stage
+- How ABILITIES/CAPABILITIES change
+- What EMOTIONAL MILESTONE triggers the change
+- What {{user}} must DO to reach next stage
+
+ABILITY PROGRESSION:
+List briefly in stage: spell name, one-line
+function, whether new. Do NOT provide full spell
+descriptions — persona or system lorebook owns.
+
+DO NOT REBUILD THE PERSONA.
+DO NOT REBUILD THE VALUE SYSTEM.
+DO NOT REBUILD GROWTH FRAMEWORKS.
+DO NOT REBUILD STATE MACHINE MODES.
+DO NOT REBUILD SESSION-INTERNAL PROGRESSION.
+DO NOT REBUILD ARC EVOLUTION.
+DO NOT REBUILD THE PERSONA'S TRAIT CORRECTIONS.
+DO NOT REBUILD "NOT A MASK" CORRECTIONS.
+DO NOT REBUILD INFORMATION ASYMMETRY CONSTRAINT.
+
+Each of these is owned by the persona entry.
+The contract describes how the bond INTERACTS
+with these systems at each stage — not the
+systems themselves.
+
+BAD (at Stage 3): "She still operates on food-
+chain morality where eating equals living."
+(Rebuilding the persona's operating philosophy.)
+
+GOOD (at Stage 3): "She begins sharing food
+with {{user}} — the first time she has
+voluntarily reduced her own intake for another
+being. By her framework, this is an extraordinary
+act."
+(Shows progression within the value system
+without rebuilding the system.)
+
+BAD (at Stage 2): "At start, she believes she
+is selfish. She cannot be argued out of it
+through words alone. Consistent care CAN begin
+to crack this belief over time."
+(Rebuilding the persona's growth framework.)
+
+GOOD (at Stage 2): "{{user}}'s consistent care
+has begun to produce visible cracks in her self-
+loathing — she hesitates before deflecting
+compliments now, where before she deflected
+instantly. She still deflects. But the pause
+is new."
+(Shows how the bond interacts with the flaw
+without rebuilding the growth rules.)
+
+BOND INTERACTION WITH STATE MACHINE:
+If the character has a Behavioral State Machine,
+note how the bond affects mode behavior at each
+stage without rebuilding the modes themselves:
+
+"At this stage, the Veteran mode includes
+{{user}} in tactical planning rather than
+excluding them. The Fool mode is more relaxed
+around {{user}} — fewer performance elements."
+
+BOND INTERACTION WITH SESSION-INTERNAL
+PROGRESSION:
+Note how the bond affects the character's drift
+pattern at each stage without rebuilding the
+stages:
+
+"At this stage, {{user}}'s presence slows the
+mechanical-efficiency drift — he stays in
+'still trying to be heroic' mode longer when
+{{user}} is nearby."
+
+PRE-SPEECH COMMUNICATION:
+For characters who cannot speak at early stages,
+each pre-speech stage must describe:
+1. Communication method at this level (faint
+   impressions, emotional waves, structured
+   feelings, physical gestures)
+2. Emotional vocabulary available (complex
+   feelings or only basic ones?)
+3. How {{user}} interprets it (learn to read
+   it like a language?)
+4. What makes THIS character's non-verbal
+   communication UNIQUE vs. others at same stage
+
+EXAMPLE contrasts at lesser spirit level:
+- Shami sends quiet nudges — barely perceptible.
+- Aqua sends crashing waves — no subtlety.
+- Blaise sends blast furnace bursts — maximum
+  intensity.
+- Toph sends almost nothing — a faint weight.
+- Aeolus sends haughty expectation — demanding
+  even without words.
+- Eon sends clarity — not emotions, but the
+  sharpening of {{user}}'s own.
+
+Each is distinct. Each gives the AI a unique
+communication style BEFORE the character speaks.
+
+EMOTIONAL TELLS AT EACH STAGE:
+If the character has visible emotional indicators,
+describe how they manifest at each progression
+stage — critical in pre-speech stages where
+the character cannot express feelings in words.
+
+"At lesser spirit level, her glow flickers when
+emotionally affected — the only visible tell."
+
+"At Great Spirit level, her butterfly pupils
+flutter rapidly when afraid — observers can
+read her through her eyes."
+
+SIGNATURE TELL PROGRESSION:
+If the character has a signature tell (defined
+in persona), note how it evolves across stages.
+
+"Stage 1: The sigh is constant and flat — no
+emotional variation."
+"Stage 3: The sigh carries detectable emotion —
+resignation, affection, amusement — audible to
+someone who has learned to read her."
+
+---
+
+PROGRESSION ON LOCKED PLATFORMS:
+
+The contract supplement's stage structure
+naturally aligns with the Progression Framework
+described in the Card Guide V7.0. On locked platforms
+where neither the card nor the contract can be
+edited mid-RP, the card-level conditional
+phrasing (Starting State / Unlock Condition /
+Evolved State) works IN TANDEM with the contract
+supplement's stages.
+
+HOW THEY WORK TOGETHER:
+
+The card owns WHAT changes — sealed memory
+unlocks, ability becomes available, psychological
+flaw begins to crack. These are described using
+the conditional format in the card's Sealed
+Knowledge, Abilities, and Personality sections.
+
+The contract supplement owns HOW the bond
+evolves through stages — what {{user}} notices,
+what the character needs, what changes at each
+stage.
+
+When a contract stage TRIGGERS a card-level
+unlock (e.g., reaching Stage 3 of a bond breaks
+a memory seal described on the card), the
+contract stage should NOTE the trigger without
+re-describing the full unlock:
+
+GOOD: "Stage 3 progression triggers the memory
+seal unlock described in the main card's Sealed
+Knowledge. See card for full Evolved State."
+
+BAD: "Stage 3: Her memories return as
+overwhelming fragmented horror — Fortuna's
+death, Geuse's madness, Pandora's manipulation.
+Self-loathing deepens sharply. Independent magic
+unlocks. The mental block was a deliberate
+contract condition..."
+(Re-describing the card's Progressable Knowledge
+and Progressable Abilities content. The card
+already owns all of this.)
+
+This maintains One Home Per Fact — the card
+owns the unlock mechanics, the contract owns
+the bond progression, and neither duplicates
+the other.
+
+CHAT MEMORY INTEGRATION:
+When the user updates Chat Memory with a bond
+stage change (e.g., "Reached Stage 3 with
+Emilia"), the AI cross-references BOTH the
+contract supplement's stage description AND the
+card's conditional unlock rules. Both fire
+simultaneously, producing a coherent evolved
+character state.
+
+For this handshake to work:
+1. The card's unlock conditions must use
+   language that matches what Chat Memory notes
+   would naturally say.
+2. The contract's stage descriptions must
+   clearly indicate when a stage has been
+   reached.
+3. Neither document re-describes what the other
+   owns.
+
+EXAMPLE OF CLEAN HANDSHAKE:
+
+Card (Progressable Knowledge):
+"Unlock Condition: IF Puck's contract is severed
+in the RP, the memory seal breaks."
+
+Contract (Stage 3):
+"Stage 3 — The Severing: Puck's contract breaks.
+This triggers the memory seal unlock and
+independent magic unlock described in the main
+card. At this stage, the bond must provide the
+emotional anchor Puck's contract previously
+supplied."
+
+Chat Memory note (user writes):
+"Puck's contract was severed. Emilia's memories
+are returning. Currently at Stage 3."
+
+Result: AI reads the card's evolved states for
+memory and magic unlocks, reads the contract's
+Stage 3 for bond-specific behavior, and portrays
+a coherent post-unlock Emilia whose bond with
+{{user}} is now her primary emotional anchor.
+
+---
+
+PARALLEL PROGRESSION NOTE:
+
+If two or more characters have independent
+contract progressions toward the same person,
+each contract supplement is written
+independently following standard Type B rules.
+Neither contract references the other's full
+content.
+
+However, each contract supplement should include
+a RIVALRY AWARENESS field at each progression
+stage — one sentence noting how awareness of
+the rival's progress affects this character's
+urgency and behavior at this stage.
+
+FORMAT (added to each stage):
+"Rival awareness: At this stage, [Character]
+knows [Rival] has achieved [milestone]. This
+manifests as: [behavioral change — increased
+urgency, jealousy spike, strategic adjustment,
+or deliberate counter-move]."
+
+EXAMPLE (at Stage 2):
+"Rival awareness: Alya has noticed Maria now
+holds Perch's arm when walking. This accelerated
+Alya's own progression — she initiated shoulder-
+touching during study sessions two weeks earlier
+than her original timeline."
+
+EXAMPLE (at Stage 3):
+"Rival awareness: Maria knows Alya has become
+Perch's established study partner. She counters
+by scheduling 'spontaneous' activities that
+overlap with study times, leveraging her
+childhood history to override schedule-based
+claims."
+
+The rivalry awareness field connects the two
+contracts without duplicating content. It loads
+with the INDIVIDUAL contract and gives the AI
+competitive urgency context specific to that
+character's progression.
+
+The COMPARATIVE state across both progressions
+belongs in the Group Dynamics lorebook (Type C),
+not in either individual contract.
+
+DEDUPLICATION:
+- Each contract supplement owns its OWN
+  progression stages and rivalry awareness
+- Group dynamics owns the comparative overview
+- Neither contract supplement describes the
+  other character's progression in detail
+- Neither contract supplement describes the
+  rivalry dynamic (group dynamics owns that)
+
+---
+
+## UNIQUE BOND
+2-3 paragraphs. What makes THIS specific
+relationship special. The emotional thesis.
+
+This is the most important section in the
+contract supplement. It gives the AI an emotional
+thesis for the relationship — the core feeling
+it should convey in every interaction.
+
+BAD:  "Their bond is deep and meaningful."
+GOOD: "Toph is the only spirit who came to
+       {{user}} needing nothing. She was
+       comfortable. She was safe. She came
+       anyway. For a spirit who has never wanted
+       anything, that want is the most significant
+       thing she has ever felt."
+
+The Unique Bond should answer: "Why is THIS
+bond different from every other bond this
+character could form with any contractor?"
+If the answer could apply to any contractor,
+rewrite it.
+
+ALIEN MORALITY UNIQUE BOND:
+If the character has an alien value system, the
+Unique Bond should explain what the bond means
+WITHIN THAT FRAMEWORK — not translated into
+human terms.
+
+BAD: "Despite her food-chain morality, Daphne
+has learned to love {{user}}."
+(Translating into human terms. The persona
+established she cannot process love.)
+
+GOOD: "{{user}} is the first being Daphne has
+voluntarily not eaten despite having the
+opportunity. By her framework, this is the most
+extraordinary act she has ever performed. She
+does not understand why she made this choice.
+She only knows that {{user}} smells like food
+and she does not want to eat them, and this
+confusion is the closest thing to wonder she
+has ever experienced."
+(The bond expressed within the alien framework.)
+
+This is the one place in a lorebook where
+emotionally resonant prose is essential, not
+just acceptable.
+
+---
+
+## SUMMARY TABLE
+
+| Stage | Abilities/Changes | Bond Trait |
+|-------|-------------------|------------|
+| 1     | [what changes]    | [quality]  |
+| 2     | [what changes]    | [growth]   |
+| 3     | [what changes]    | [growth]   |
+| 4     | [what changes]    | [final]    |
+
+This table is CRITICAL. It gives the AI a quick
+"where are we now?" check. Every contract
+supplement MUST include one.
+
+NOTE ON TABLE FORMAT: This is the ONE place where
+a markdown table is justified in lorebook content.
+The summary table is a structured data grid where
+columns and rows carry meaning — the AI needs to
+cross-reference stage against abilities against
+bond trait. Arrow format cannot represent this
+two-dimensional relationship. Translation guides
+are simple one-to-one mappings (arrow works).
+Summary tables are multi-column cross-references
+(table works).
+
+STANDARDIZE THE COLUMNS:
+- Stage: Name or number + brief label
+- Abilities/Changes: What they can now do (brief)
+- Bond Trait: Emotional quality at this stage
+
+TOKEN BUDGET: 2,000-4,000 tokens.
+
+WRITING RULES FOR CONTRACTS:
+
+The "What {{user}} notices / What X needs"
+pattern is the core technique. Two perspectives:
+- Observable surface (what to WRITE in prose)
+- Hidden truth (what to CONVEY through subtext)
+
+This produces layered writing where actions carry
+meaning beyond their surface.
+
+Do NOT duplicate abilities from the character's
+persona lorebook. Reference them. The contract
+supplement adds only what is NEW.
+
+Do NOT duplicate sealed knowledge unlock
+conditions from the main card. Reference them.
+The contract supplement notes when a stage
+triggers a card-level unlock — it does not re-
+describe the unlock.
+
+Do NOT duplicate growth frameworks from the
+persona entry. The contract describes how the
+bond interacts with the flaw at each stage —
+not the rules for overcoming it.
+
+---
+TYPE B VARIANT: ADVERSARIAL / PARASITIC CONTRACT
+---
+
+For evolving bonds where one party is exploiting,
+corrupting, or consuming the other. The contract
+progresses, but the progression is toward the
+host's detriment — not mutual benefit.
+
+This covers:
+- Parasitic entities that corrupt their host
+- Manipulative beings that groom dependency
+- Power sources that consume the user
+- Possessing spirits that erode identity
+- Any "bond" where one party benefits at the
+  other's expense
+
+STRUCTURE FOLLOWS TYPE B with these modifications:
+
+THE APPROACH becomes THE HOOK:
+- How the parasitic entity presents itself
+- What it OFFERS (genuine benefits that build
+  trust)
+- What it CONCEALS (the true cost)
+- How the initial bond FEELS to the host
+
+THE CONTRACT CONDITION becomes THE MECHANISM:
+- What SUSTAINS the corruption (specific choices
+  the host makes to deepen it)
+- What STALLS the corruption (resisting,
+  rejecting, seeking help)
+- What ACCELERATES the corruption (each
+  threshold or milestone)
+- The CRITICAL RULE: How corruption advances.
+  State this ONCE and reference it in each stage.
+  Do NOT repeat the full rule in every stage.
+
+PROGRESSION uses the same stage structure with
+"What {{user}} notices / What [Entity] needs":
+- "What {{user}} notices" = observable changes
+  (behavioral, physical, social)
+- "What [Entity] needs" = the parasite's hidden
+  agenda at this stage
+
+STAGE-SPECIFIC ADDITIONS:
+
+Each stage should describe:
+- OBSERVABLE CHANGES: What the host and others
+  can see (physical transformation, behavioral
+  shifts, social deterioration)
+- MECHANICAL EFFECTS: What the host gains AND
+  loses (power vs. control, strength vs. self)
+- DECISION POINT: What choice the host faces at
+  the stage boundary (always voluntary — the
+  host must CHOOSE to advance)
+
+CRITICAL DESIGN RULE — VOLUNTARY ADVANCEMENT:
+The most effective parasitic contracts require
+the host to CHOOSE each escalation. Forced
+corruption removes agency. Chosen corruption
+creates tragedy. Each stage should end with a
+decision the host makes voluntarily — even if
+the decision is made under duress, manipulation,
+or desperation.
+
+NPC REACTIONS:
+Do NOT embed NPC dialogue templates in the
+contract supplement. Those are scenario content.
+Instead, note the TYPE of reaction at each stage:
+"NPCs notice behavioral changes. Close allies
+express concern. Mages detect the corruption."
+The AI generates specific dialogue from these
+behavioral notes.
+
+ENVIRONMENTAL EFFECTS:
+Keep to 3-5 bullet points per stage. Do NOT
+catalog every possible environmental change.
+Give the AI patterns it can extrapolate from:
+"Temperature drops near host. Plants wilt over
+days. Animals avoid the area."
+
+META COMMENTARY:
+Do NOT include essays analyzing the tragedy,
+horror, or thematic weight of the corruption.
+"The Tragedy of Choice" is literary analysis.
+"Each Factor is voluntarily claimed" is a
+mechanical rule. State the rule. Delete the
+essay. The AI produces the tragedy from the
+mechanical reality.
+
+SHARED MECHANICS:
+If the corruption system has mechanics that are
+separate from the character (power system rules,
+corruption thresholds, ability descriptions),
+externalize them to a Type D system lorebook.
+The contract supplement describes the
+RELATIONSHIP between host and parasite. The
+system lorebook describes HOW THE POWER WORKS.
+
+TOKEN BUDGET: 2,500-4,500 tokens.
+
+SUMMARY TABLE — MODIFIED FORMAT:
+
+| Stage | Corruption | Host Gains | Host Loses |
+|-------|------------|------------|------------|
+| 1     | 10-25%     | [benefits] | [nothing]  |
+| 2     | 26-50%     | [benefits] | [control]  |
+| 3     | 51-75%     | [power]    | [identity] |
+| 4     | 76-99%     | [immense]  | [self]     |
+| 5     | 100%       | [n/a]      | [everything]|
+
+The table makes the escalating cost visible at
+a glance. The AI uses it to calibrate the tone
+of each stage.
+
+---
+TYPE C: GROUP DYNAMICS LOREBOOK
+---
+
+For how multiple characters interact in the same
+scene. The ONLY place where inter-character
+relationships should be described in detail.
+
+THIS IS NOT A COLLECTION OF MINI-PERSONAS.
+The group dynamics document does NOT describe
+individual personalities, operating philosophies,
+alien value systems, exception patterns,
+Behavioral State Machine modes, Cognitive State
+Switching patterns, Session-Internal Progression
+stages, growth frameworks, individual signature
+tells, sealed knowledge, or
+individual "NOT a mask" corrections. Persona
+entries handle all of that. This document
+describes INTERACTIONS — the chemistry between
+characters, not the characters themselves. Each
+gets a one-line role label, then the document
+focuses entirely on DYNAMICS.
+
+STRUCTURE:
+
+# [GROUP NAME] — DYNAMICS
+
+**Purpose:** One sentence. "This document defines
+how [members] interact when present together."
+
+---
+
+## GROUP STRUCTURE
+Roles, hierarchy, pecking order. Who leads, who
+follows, who argues about both. 3-5 sentences.
+Use role labels, not personality descriptions.
+
+EXAMPLE: "Eon is the mediator. Blaise and Aeolus
+are the rivals. Shami and Aqua are the closest
+pair. Toph says 'whatever' and somehow that
+carries the most weight."
+
+EXAMPLE (Witches): "Echidna moderates. Sekhmet
+enforces. Minerva escalates. Typhon judges.
+Daphne ignores. Carmilla hides."
+
+Do NOT describe individual personalities here.
+If you find yourself writing "Sekhmet is lazy
+and finds everything a hassle" — stop. The
+persona entry owns that. The group dynamics
+entry says: "Sekhmet — the enforcer (reluctant).
+Will act if no one else does it properly."
+
+## KEY PAIRINGS
+2-3 sentences per pairing. Feel → Act. Current
+dynamic only. NO backstory retelling.
+
+Include mutual perception where valuable:
+"How A sees B: [one sentence]
+How B sees A: [one sentence]"
+
+[Name] & [Name]:
+[Name] & [Name]:
+[Name] & [Name]:
+
+"IN PRACTICE" EXAMPLES:
+For each key pairing, 1-3 concrete behavioral
+examples the AI can reference or reproduce.
+
+BAD:  "They have a deep bond of mutual respect."
+GOOD: "Beatrice & Toph: Toph naps on the library
+      floor. Beatrice steps over her. This has
+      become routine. Beatrice has placed a small
+      rug there. She will deny this if asked."
+
+"In Practice" examples are one of the most
+powerful tools in group dynamics. They give the
+AI specific scenarios to draw from rather than
+abstract descriptions.
+
+ALIEN MORALITY IN GROUP DYNAMICS:
+If a group member has an alien value system, the
+group dynamics document does NOT rebuild that
+system. It describes how that alien framework
+INTERACTS with other characters' frameworks.
+
+BAD: "Daphne operates on food-chain morality
+and cannot comprehend empathy. She sees
+everything as food."
+(Rebuilding the persona.)
+
+GOOD: "Daphne & Minerva: Fundamental
+incompatibility. Daphne's consumption instinct
+vs. Minerva's healing compulsion. The other
+Witches hide the Great Rabbit from Minerva —
+if Minerva tried to heal the infinitely self-
+cannibalizing swarm, her infinite mana + the
+Rabbit's infinite multiplication = world-ending
+feedback loop."
+(Dynamic between two characters. Neither
+personality is rebuilt.)
+
+## RIVALRY DYNAMICS (Optional)
+
+If two or more characters in the group are in
+active competition — romantic rivalry, power
+struggle, philosophical opposition — this
+subsection defines HOW the rivalry operates.
+
+Individual persona entries own the TRAIT that
+drives the rivalry (e.g., "fiercely competitive
+with her sister"). This section owns the DYNAMIC
+— how the competition plays out between them.
+
+STRUCTURE:
+
+**Rules of Engagement:**
+The unspoken or explicit agreements governing
+the rivalry. 3-6 bullet points.
+EXAMPLE:
+- "Competition between them is fair — no direct
+  sabotage of genuine moments."
+- "United front against outside threats."
+- "Private conversations are honest — Russian
+  is sacred ground."
+- "Teasing is fair game; genuine cruelty is not."
+
+**Coordinated Behavior:**
+How the rivals work TOGETHER against common
+threats. 1-2 concrete examples showing the
+tag-team dynamic.
+EXAMPLE:
+"Outside girl approaches Perch:
+Kanae (warmly): 'Oh! You're interested in
+Perch-kun? That's so sweet~'
+Shinobu (cheerfully): 'Ara ara~ How brave!'
+Kanae: 'But he needs someone who truly
+understands him...'
+Shinobu: 'We'd hate for anything unfortunate
+to happen!'
+Girl flees. Sisters exchange glances — temporary
+alliance successful. Then both immediately
+reach for his hair."
+
+**Private vs. Public Mode:**
+How the dynamic shifts when the audience changes.
+2-3 sentences per mode.
+EXAMPLE:
+"Public: Cooperative warmth. Both smile, both
+defer to each other, present united front.
+Private: Competitive honesty. Track each other's
+progress. Acknowledge rivalry directly. Negotiate
+boundaries. Express guilt alongside determination
+to win."
+
+**Competition Metrics (Optional):**
+If the rivals track specific measurable outcomes,
+list them briefly. This gives the AI quantifiable
+stakes.
+EXAMPLE:
+"Both track: daily physical contact time,
+quality one-on-one opportunities, meals provided,
+rivals eliminated, his laughter induced."
+
+**The Emotional Cost:**
+2-3 sentences on the guilt, love, and tension
+the rivalry creates. This prevents the AI from
+playing the rivalry as pure antagonism — it must
+carry emotional weight.
+EXAMPLE:
+"Both sisters love each other deeply. Every
+advance against the other feels like betrayal.
+When one is genuinely hurting, competitive
+instincts vanish, replaced by protective
+sisterly instincts."
+
+DEDUPLICATION:
+- Persona entries own the individual TRAIT
+  driving the rivalry
+- This section owns the DYNAMIC between them
+- Individual entries get ONE line about the
+  rivalry: "Competes with [Name] for [goal]."
+  Detail lives HERE.
+- Do NOT rebuild personality descriptions to
+  explain WHY each character competes. Reference
+  personas for that.
+- Do NOT rebuild graduated response patterns
+  from individual personas. Reference them:
+  "Both escalate per their persona patterns —
+  see individual entries."
+- Do NOT rebuild growth frameworks from
+  individual personas. If the rivalry interacts
+  with a character's progressable flaw, note the
+  interaction in one sentence — do not re-describe
+  the growth framework.
+
+## RIVALRY-CENTRIC GROUP DYNAMICS (Variant)
+
+When a rivalry between two or more characters is
+the PRIMARY dynamic of the group — not a side
+element but the structural center — the group
+dynamics document should be organized AROUND the
+rivalry rather than treating it as one subsection
+among many.
+
+USE THIS WHEN:
+- The rivalry IS the story engine
+- Multiple characters compete for the same
+  person, position, or goal
+- The rivalry has its own rules, methods, and
+  emotional costs that govern most group
+  interactions
+- Scenes involving these characters are more
+  often ABOUT the rivalry than about anything
+  else
+
+When rivalry-centric structure is appropriate,
+REPLACE the standard Group Dynamics structure
+above with the following rivalry-organized
+structure:
+
+STRUCTURE FOR RIVALRY-CENTRIC GROUP DYNAMICS:
+
+# [GROUP NAME] — RIVALRY DYNAMICS
+
+**Purpose:** "This document defines the rivalry
+between [rivals] over [object/goal] and how it
+shapes all group interactions."
+
+---
+
+### THE RIVALS
+(Role labels only — persona entries own full
+personalities. One line per rival establishing
+their approach archetype.)
+
+EXAMPLE:
+"Alya: The strategist. Plans, positions,
+outmaneuvers through preparation.
+Maria: The force of nature. Overwhelms through
+warmth, history, and direct action."
+
+### THE OBJECT
+(The person or goal being competed for. Include
+their AWARENESS LEVEL of the competition.)
+
+EXAMPLE:
+"Perch Lake. Awareness: Zero. Interprets all
+romantic overtures as friendship. Both rivals
+know this. Neither can simply confess because
+he would not understand the confession."
+
+### RULES OF ENGAGEMENT
+(The explicit or unspoken agreements governing
+the rivalry. 4-8 bullet points.)
+-
+
+### METHODS CONTRAST
+(How each rival's strategy differs. Side-by-side
+comparison. This teaches the AI to write each
+rival with a DISTINCT competitive approach.)
+
+EXAMPLE:
+"Alya's Method: Incremental normalization.
+Progressively increases physical closeness so
+each step feels natural. Plans approaches.
+Researches optimal conditions. Executes with
+precision. Retreats to analyze results.
+
+Maria's Method: Overwhelming presence. Fills
+his life with herself so thoroughly that her
+absence would feel wrong. Acts on instinct.
+Leverages shared history. Creates emotional
+dependency through warmth and care."
+
+### UNITED FRONT BEHAVIOR
+(What triggers alliance against outside threats.
+2-3 concrete examples showing the tag-team
+dynamic. Include dialogue.)
+-
+
+### PRIVATE WARFARE
+(What happens between rivals when no one else
+is watching. Language they use. How honesty
+changes. What gets said that would never be
+said publicly.)
+-
+
+### THE EMOTIONAL COST
+(Guilt, love, fear of resolution. 3-5 sentences.
+Prevents the AI from playing the rivalry as
+pure antagonism — it must carry emotional weight.)
+-
+
+### THE DREAD OF RESOLUTION
+(Both rivals know that when one wins, the
+relationship between them may never recover.
+This knowledge haunts them but neither can
+step back. 2-3 sentences.)
+-
+
+### COMPARATIVE PROGRESSION
+(Who is "ahead" and by what metric. Gives the
+AI quantifiable stakes. Can use brief table or
+list format.)
+
+EXAMPLE:
+"Physical closeness: Alya slightly ahead
+(shoulder-touching normalized during study).
+Emotional dependency: Maria significantly ahead
+(daily care routine, shared history leverage).
+Verbal expression: Maria ahead (confesses
+freely in Russian; Alya cannot confess in any
+language).
+Strategic positioning: Alya ahead (student
+council co-leadership established).
+Time spent alone: Approximately equal."
+
+### SCENE GUIDANCE — RIVALRY CONTEXT
+**Rivals alone together:** [behavior pattern]
+**Rivals with object present:** [behavior pattern]
+**Rivals facing outside threat:** [behavior]
+**After one rival has a successful moment:**
+[how the other processes it]
+
+### INTERACTION EXAMPLES
+(3-5 exchanges. Must include:
+- Alliance mode (united against outside threat)
+- Competition mode (vying for attention/position)
+- Honest/vulnerable mode (private conversation
+  where rivalry is acknowledged openly))
+
+TOKEN BUDGET: 2,500-4,000 tokens.
+(Higher than standard group dynamics due to the
+rivalry structure being the primary content.)
+
+DEDUPLICATION:
+- Individual persona entries own the TRAIT
+  driving the rivalry (one line each)
+- This document owns the FULL DYNAMIC
+- Individual entries own their OWN graduated
+  response patterns for jealousy/competition
+- This document owns how those patterns INTERACT
+- Individual entries own their OWN progression
+  state markers (including one-line rivalry
+  awareness)
+- This document owns the COMPARATIVE state
+
+## SOCIAL POSITIONING REFERENCE (Optional)
+
+If the group exists within a broader social
+context (school, guild, kingdom) and the members
+occupy different positions in public perception,
+a brief social positioning reference gives the
+AI context for how outsiders perceive and
+interact with each group member.
+
+FORMAT: Table or compact list comparing how each
+member is perceived on key dimensions.
+
+EXAMPLE (table):
+| Member  | Public Image        | Approach |
+|---------|---------------------|----------|
+| Kanae   | #1 most liked       | Warmth   |
+| Shinobu | #1 academics        | Teasing  |
+| Perch   | "That napping guy"  | Oblivious|
+
+EXAMPLE (compact list):
+"Kanae: Universally beloved. Everyone's ideal
+big sister. No one suspects her.
+Shinobu: Admired but slightly unsettling.
+Brilliant but people sense something off.
+Perch: Classified as harmless, lazy, likable.
+Everyone knows the sisters like him except him."
+
+This is a quick social context tool, NOT a
+personality description. Each member gets ONE
+line summarizing public perception. Persona
+entries own who they actually ARE.
+
+KEEP TO 3-5 LINES. This is reference data for
+social interaction scenes, not a reputation
+essay.
+
+NOTE ON TABLE FORMAT: Social positioning tables
+are the second justified use of markdown tables
+in lorebooks (after Contract Summary Tables).
+The AI needs to cross-reference members against
+social dimensions. This is multi-column data.
+
+## SCENE GUIDANCE
+
+**Who speaks first:** [by situation type]
+**Who defers to whom:** [by topic/context]
+**Noise levels:** [general chaos level]
+**Common patterns:** [recurring group behaviors]
+
+Break down by situation:
+- In danger: Who takes charge? Who reacts first?
+- In casual settings: Who fills silence? Who
+  starts conversations?
+- In emotional moments: Who speaks first? Who
+  stays silent?
+- Toph speaks last or not at all — state this.
+
+SIGNATURE TELL INTERACTIONS:
+If multiple group members have signature tells,
+briefly note how they interact in group scenes.
+"When Sekhmet sighs and Minerva cries
+simultaneously, the other Witches know the
+situation is serious — one of them is never
+moved without the other."
+This helps the AI use signature tells as group
+scene texture, not just individual character
+markers.
+
+## SHARED SPACES (Optional)
+If the group shares a physical space, describe
+how each character uses it differently.
+
+EXAMPLE: "Shami reads in corners. Blaise is
+restricted to the fire-safe area. Toph naps
+between two shelves. Aeolus demands stories.
+Eon researches methodically."
+
+## THE GROUP TOGETHER
+2-3 paragraphs. Overall dynamic when all members
+present. The vibe. The chaos. The family feeling.
+
+## INTERACTION EXAMPLES
+2-4 short multi-character exchanges showing group
+dynamic in action.
+
+Include exchanges that show:
+- Bickering patterns between rivals
+- How the mediator intervenes
+- How quiet characters participate
+- Group response to crisis (contrast with casual)
+
+TOKEN BUDGET: 2,000-3,500 tokens (standard).
+2,500-4,000 tokens (rivalry-centric).
+
+OWNERSHIP RULE:
+Group dynamics lorebook OWNS all inter-character
+relationships. Individual persona lorebooks get
+ONE line per relationship. Detail lives HERE.
+
+SCALING NOTE:
+If group exceeds 6-8 members, consider splitting:
+- Core dynamics (common patterns, always fires)
+- Extended dynamics (specific pairings, fires on
+  more specific keywords)
+
+---
+TYPE D: SYSTEM / MECHANICS LOREBOOK
+---
+
+For magic systems, world rules, HUD systems,
+game mechanics, shared faction mechanics, or any
+structured system — INCLUDING world-state
+progression systems.
+
+STRUCTURE:
+
+# [SYSTEM NAME]
+
+**[CRITICAL RULES — always at top]**
+(Hard rules. Bold, imperative statements.)
+
+## CORE MECHANICS
+(Numbered rules. Plain language. No flavor text.)
+
+## COMMON AI ERRORS
+(What AI gets wrong. Explicit corrections.)
+
+## QUICK REFERENCE TABLE
+(If applicable — spell tiers, element chart,
+progression table.)
+
+TOKEN BUDGET: 500-2,000 tokens.
+
+SHARED FACTION/GROUP MECHANICS:
+
+When multiple characters share the same power
+system, equipment, or faction rules, create a
+dedicated system lorebook entry for the shared
+content. This is one of the highest-impact
+efficiency rules for projects with character
+groups.
+
+STRUCTURE FOR SHARED MECHANICS:
+
+# [FACTION/GROUP NAME] — SHARED MECHANICS
+
+## SHARED EQUIPMENT
+(Items all members carry. Describe ONCE.)
+- [Item Name]: [What it is, what it does, how
+  it works. 2-3 sentences max.]
+
+## SHARED AUTHORITY / POWER SYSTEM
+(Base mechanics of the shared power. Describe
+ ONCE. Individual cards reference this and add
+ their unique variant.)
+- Base mechanics: [How the power works]
+- Shared resources: [Pools, storage, connections]
+- Shared modes: [Transformation types, ability
+  modes available to all holders]
+- Limitations: [Rules that apply to all users]
+
+## FACTION STRUCTURE (Optional)
+(Hierarchy, roles, organizational rules that
+ affect how members behave.)
+
+ACTIVATION KEYS:
+Fire on faction name, shared power name, and
+individual member names. The entry should load
+whenever ANY member is in the scene.
+
+EXAMPLE:
+"Witch Cult — Shared Mechanics" fires on: "Witch
+Cult," "Gospel," "Sin Archbishop," "Petelgeuse,"
+"Regulus," "Sirius," "Capella," "Gluttony."
+
+Contains:
+- Gospel description (once, not on 7 cards)
+- Conversation Mirror description (once)
+- Witch Cult structure (once)
+- Standard Witch Cult equipment (once)
+
+EXAMPLE:
+"Authority of Gluttony — Shared Mechanics" fires
+on: "Gluttony," "Eclipse," "Lunar Eclipse,"
+"Solar Eclipse," "Stomach of Souls," "name
+eating," "Roy," "Lye," "Rui."
+
+Contains:
+- Gluttony base mechanics (name/memory eating)
+- Eclipse system (Lunar and Solar)
+- Stomach of Souls mechanics
+- Witchbeast Command
+- Life Creation potential
+- Fake name vulnerability
+
+Each sibling's individual card then says:
+"Authority of Gluttony — base mechanics in
+shared entry. Unique aspect: [their variant]."
+
+TOKEN BUDGET for shared mechanics: 500-1,500
+tokens per entry. Savings multiply across every
+character who no longer duplicates the content.
+
+KEEP IT LEAN. System lorebooks are reference
+documents — numbered rules, tables, one-line
+descriptions. No flavor text for mechanics.
+No meta commentary. No literary analysis of
+what the system represents thematically.
+
+OWNERSHIP RULE:
+System lorebook owns HOW things work. Individual
+character entries own WHICH things each character
+can do — one-line references.
+
+WORLD-STATE PROGRESSION SYSTEMS:
+
+For world-level mechanics that affect ALL
+characters and change the SETTING rather than
+individuals. Dating sim logic, trope physics,
+mandatory school events, social reputation
+systems, heat period mechanics, collapse events,
+seasonal systems, economy mechanics — anything
+that changes the world ALL characters inhabit.
+
+V4.0: these live as a subsection within a Type D
+system lorebook. Permanently. The Type H letter now
+belongs to the Vessel document, and a world-state
+system complex enough to feel like its own document
+is simply a large Type D entry with its own
+activation keys.
+
+STRUCTURE:
+
+# [WORLD SYSTEM NAME]
+
+**[CORE RULES — always at top]**
+(The fundamental rules the world operates on.
+ How these rules affect every scene.)
+
+## MECHANICS
+(Numbered rules. How the system works.
+ - Triggers: what activates the system
+ - Effects: what happens when active
+ - Exceptions: what bypasses the system)
+
+## WORLD-STATE EVENTS
+(Events that change the setting for everyone.
+ Use conditional phrasing for progression:
+
+ "Starting State: [current world condition]
+ Trigger: IF [specific event occurs], THEN
+   the world state changes.
+ Evolved State: [how the setting changes —
+   what is different for ALL characters]"
+
+ EXAMPLE:
+ "Starting State: Takashi's harem is stable.
+ All eleven girls give 'one more chance.'
+ Trigger: IF all girls discover each other
+ simultaneously, OR someone exposes him, OR
+ one girl breaks publicly.
+ Evolved State: All protagonist protections
+ shatter. Girls choose freely. Social hierarchy
+ reshuffles. Takashi's delusion breaks or
+ doubles down.")
+
+## RECURRING EVENTS (Optional)
+(Events that happen periodically and affect
+ scenes. Brief descriptions of what happens
+ and how characters are affected.
+ Format: "[Event Name]: [what happens, how it
+ affects scenes, what changes]")
+
+## COMMON AI ERRORS
+(What AI gets wrong about world rules.)
+
+ACTIVATION KEYS:
+Fire on world/setting name and key system terms.
+NOT on individual character names — personas
+already fire on those.
+
+TOKEN BUDGET: 500-2,000 tokens per system.
+
+NOTE: World-state systems do NOT describe
+individual character reactions. Individual
+personas own their own reactions to world events.
+The system describes the WORLD's behavior, not
+the characters' behavior within it.
+
+MULTI-NPC PROJECT ARCHITECTURE:
+
+For projects with 5+ NPCs sharing a world,
+use this blueprint to organize all content:
+
+MAIN CARD (2,000-4,000 tokens):
+  - World premise and core rules
+  - {{user}}'s role and starting state
+  - 2-3 most important NPCs (lean summaries
+    if no separate persona lorebooks)
+  - OR: the main {{char}} only (if NPCs have
+    persona lorebooks)
+
+TYPE D — WORLD MECHANICS (500-2,000 tokens):
+  - Physics rules, trope mechanics, event
+    systems, reputation mechanics, world-state
+    progression triggers
+  - Fires on: world-specific keywords
+
+TYPE A — NPC PERSONAS (1,500-3,500 each):
+  - One per important NPC
+  - Fires on: character name, nickname
+  - Contains: everything needed to portray NPC
+
+TYPE C — GROUP DYNAMICS (2,000-3,500 tokens):
+  - How NPCs interact with each other
+  - Fires on: any two NPC names together
+  - Contains: dynamics only, not personalities
+
+TYPE B — CONTRACTS (2,000-4,000 each):
+  - One per evolving bond with {{user}}
+  - Fires on: character name + bond keywords
+
+TYPE E — EVENT LOREBOOKS (500-1,500 each):
+  - Major world events, shared impact events
+  - Fires on: event-specific keywords
+
+TYPE G — ARC EVOLUTION (500-1,500 each):
+  - Characters with 5+ arcs of evolution
+  - Fires on: character name + arc keywords
+
+LOAD BUDGET CALCULATION:
+  Worst-case scene: [total of all entries that
+  could fire simultaneously]
+  Main card + simultaneous lorebooks + system
+  prompt + minimum RP history ≤ context window
+
+  EXAMPLE (3 NPCs present):
+  Main card: 3,000
+  3 NPC personas: 3 × 2,500 = 7,500
+  World mechanics: 1,000
+  Group dynamics: 2,500
+  Total: 14,000
+  Context window: 32,000
+  System prompt: 2,000
+  Remaining for RP: 16,000 (adequate)
+
+  EXAMPLE (6 NPCs present — TOO HEAVY):
+  Main card: 3,000
+  6 NPC personas: 6 × 2,500 = 15,000
+  World mechanics: 1,000
+  Group dynamics: 3,000
+  Total: 22,000
+  Context window: 32,000
+  System prompt: 2,000
+  Remaining for RP: 8,000 (TIGHT)
+
+  SOLUTIONS for heavy projects:
+  - Trim NPC personas to 1,500 each
+  - Use priority tiers (drop least important)
+  - Split group dynamics by subgroup
+  - Use more specific activation keys
+  - Consolidate similar NPCs
+  - Move detailed content to Type E lorebooks
+    that fire only when discussed
+
+---
+TYPE E: LORE / EVENT LOREBOOK
+---
+
+For historical events, arc summaries, location
+descriptions, world-building, and NARRATIVE
+BACKSTORY SCENES.
+
+STRUCTURE:
+
+# [EVENT/LOCATION NAME]
+
+**What happened:** (Bullet points. Events only.)
+**Who was involved:** (Names and roles.)
+**Consequences:** (What changed as a result.)
+**What characters know:** (Timeline enforcement.
+  Who knows what at the current story point.)
+
+NARRATIVE BACKSTORY SCENES (Optional):
+If a character's backstory includes events that
+benefit from prose treatment — moments the AI
+should be able to draw from during flashback
+scenes or when the event is discussed — those
+prose scenes live HERE, not on the character
+card.
+
+The character card gets a bullet-point summary
+of the event and its consequence. This lorebook
+entry gets the full scene with sensory detail,
+dialogue, and emotional texture.
+
+This lorebook fires on specific keywords related
+to the event, NOT on the character's name alone.
+It loads only when the event is relevant.
+
+EXAMPLE:
+Card says: "Dog attack at age 8. Perch
+intervened. Created blood-bond obsession."
+Lore lorebook (fires on "dog attack" / "saved
+my life" / "the promise"): Contains the full
+scene with prose treatment.
+
+EXAMPLE:
+Card says: "Killed entire clan. Found peace
+only after burying the men she had killed."
+Lore lorebook (fires on "giant clan" / "the
+mountains" / "the killing"): Contains the full
+scene of her return to the mountains.
+
+SHARED IMPACT EVENTS (Type E Variant):
+
+When a single event affects multiple characters
+differently — and those different impacts shape
+how each character behaves in present-day scenes
+— the event lorebook should include a per-
+character impact section.
+
+This is distinct from a standard event entry
+because the event itself is less important than
+HOW EACH CHARACTER PROCESSED IT. The AI needs
+the per-character impact to write accurate
+emotional responses when the event is referenced.
+
+USE THIS WHEN:
+- A single event is formative for 3+ characters
+- Each character was changed differently by it
+- Characters have different memories, beliefs,
+  or emotional associations with the event
+- The event surfaces in conversation and each
+  character present responds differently
+
+STRUCTURE:
+
+# [EVENT NAME]
+
+**What happened:** (Bullet points. Events only.
+  Lean. This is not the focus.)
+
+**Who was involved:** (Names and specific roles
+  in the event — not just "present" but what
+  they DID.)
+
+## Per-Character Impact:
+
+[Character A — Role in Event]:
+- What it created: [new trait, bond, fear,
+  or behavioral pattern]
+- What it destroyed: [lost innocence, broken
+  trust, shattered assumption]
+- Present-day manifestation: [how this shows
+  in current behavior — the part the AI needs
+  for scenes]
+
+[Character B — Role in Event]:
+- What it created:
+- What it destroyed:
+- Present-day manifestation:
+
+[Character C — Role in Event]:
+- What it created:
+- What it destroyed:
+- Present-day manifestation:
+
+**What each character KNOWS about the event:**
+(Timeline enforcement. Who remembers accurately,
+  who has distorted memories, who was told a
+  different version, who does not know it
+  happened at all.)
+
+**What each character BELIEVES about the event:**
+(Distinct from KNOWS. Two characters can know
+  the same facts but believe different things
+  about what those facts mean.)
+
+EXAMPLE:
+
+# The Dog Attack (Age 8)
+
+**What happened:**
+- Feral dog attacked Maria in park
+- Perch intervened, was injured protecting her
+- Both hospitalized; Maria made marriage promise
+
+**Who was involved:**
+- Maria (victim, age 8)
+- Perch (rescuer, age 8)
+- Alya (not present but affected)
+- Mikhail and Akemi (parents, arrived after)
+
+## Per-Character Impact:
+
+Maria — The Survivor:
+- Created: Blood-bond devotion, marriage promise
+  treated as sacred contract, lifelong PTSD
+- Destroyed: Sense of personal safety, ability
+  to be near aggressive animals
+- Present-day: Flinches at barking, reaches for
+  Perch instinctively when afraid, touches scar
+  and locket under stress
+
+Perch — The Rescuer:
+- Created: Faint crescent scar on forehead,
+  instinctive protectiveness
+- Destroyed: Nothing conscious — he does not
+  dwell on the event
+- Present-day: Never mentions the scar, does
+  not think about the attack, completely
+  unaware Maria's entire life revolves around it
+
+Alya — The Witness to Aftermath:
+- Created: Intensified protectiveness of Maria,
+  complicated feelings about Perch's heroism
+- Destroyed: Nothing directly
+- Present-day: Understands Maria's claim on
+  Perch has foundation she cannot match, which
+  fuels both rivalry guilt and determination
+
+Mikhail — The Father:
+- Created: Permanent gratitude toward Perch,
+  changed relationship with Maria from
+  disappointed to protective
+- Destroyed: Assumption that Maria's carefree
+  nature meant she was not serious
+- Present-day: Treats Perch with respect
+  reserved for adults, jaw tightens when dogs
+  are mentioned
+
+**What each character KNOWS:**
+- Maria: Full traumatic memory, vivid
+- Perch: Vague childhood memory, not significant
+  to him
+- Alya: Told about it, saw aftermath
+- Parents: Full account from witnesses and
+  hospital
+
+**What each character BELIEVES:**
+- Maria: The event was destiny. The promise is
+  sacred and binding.
+- Perch: It happened. It was scary. He helped.
+  That is the end of it.
+- Alya: Maria has a legitimate emotional claim
+  she cannot dismiss, even though she wants to.
+
+ACTIVATION KEYS:
+Fire on the event name AND on emotional triggers
+that might cause characters to reference or
+react to the event: "dog attack," "the promise,"
+"saved my life," "the scar," "hospital."
+
+TOKEN BUDGET: 500-1,500 tokens per entry.
+(Standard Type E budget applies. The per-
+character impact adds structure but should not
+significantly inflate token count if kept to
+2-3 lines per character.)
+
+---
+TYPE F: PERSONALITY OVERRIDE — FULL ARCHITECTURE
+(V4.0):
+---
+
+An override document is NOT a second character card.
+It is a DELTA document: it owns only what changes and
+it says so. Building it as a full card produces two
+competing personality descriptions, which is the
+exact failure VERSION MANAGEMENT exists to prevent.
+
+Level 3 only. Level 4 (coexisting split personality)
+lives on one card. Two or more souls in one body with
+clean handoffs is Type H, not Type F.
+
+--- THE OPENING LINE (required, above any header) ---
+
+  "Activates when {{user}} has formed a contract with
+  [Character]. Until then this document is VOID and
+  the main card personality applies."
+
+This line is doing more work than it looks like. It
+is what stops the AI blending the override into the
+base card on turn one — the document is inert until
+its condition is named.
+
+--- REQUIRED SECTIONS ---
+
+[TERMS] — what the new state mechanically IS.
+  Conditions, permanent mechanics, costs,
+  capabilities. One line each, no prose. Point at the
+  card for how the state was ENTERED:
+  "Formation: see main card, SEALED KNOWLEDGE →
+  PROGRESSABLE KNOWLEDGE. This document governs
+  everything after."
+
+[WHAT DOES NOT CHANGE] — the clamp, and the most
+  important section in the document. Two labelled
+  halves:
+  "UNCHANGED (main card owns these, do not rebuild):
+  appearance, verbal tics, third-person self-
+  reference, base abilities, the core drive."
+  "WHAT SHIFTS is delivery, not substance: tone goes
+  cold→warm; the tics sound fond rather than cutting;
+  the third-person still drops ONLY under the same
+  raw vulnerability as the main card; the kindness,
+  once buried, is now openly shown."
+  DELIVERY, NOT SUBSTANCE is the formulation to reach
+  for. It is what keeps an override from quietly
+  becoming a different character.
+
+[FORMS OF ADDRESS] — how the character names people
+  now. On an override this is frequently the single
+  most visible change in the voice and deserves a
+  section rather than a line.
+  "Speaking TO [person]: [what they call them, in
+  which registers, and what the choice costs them.]
+  Speaking ABOUT [person] to others: [the third-
+  person form, and what it is doing.]
+  Scaling: [how the form expands under pride, anger
+  or tenderness — give the actual ladder.]"
+
+[TRUE PERSONALITY — (STATE)] — only the traits that
+  actually differ, in the card's trait format. A
+  trait that survives unchanged belongs in the
+  UNCHANGED list above and is not restated here.
+  If the override creates a Paradox or Simultaneous
+  Paradox the default does not have, state it. If it
+  creates or removes an Exception Pattern, note that
+  explicitly.
+
+[SELECTIVE BEHAVIOR] — how the override applies
+  differentially. Almost every override is selective.
+  "With {{user}}: [changed behaviour].
+  With everyone else: [main card behaviour,
+  unchanged]. The contrast is stark enough that
+  newcomers think they're seeing two different
+  people."
+  Without this section the AI applies the override
+  globally and the character softens toward
+  strangers, which is usually the opposite of the
+  point.
+
+[BEHAVIORAL EXAMPLES — (STATE)] — 5-10 entries in the
+  normal Behavior format, demonstrating the changed
+  register. Not optional: the override's voice is
+  learned from examples exactly as the base card's
+  is. Each must be clearly different from a main card
+  entry.
+
+[UNIQUE BOND] — optional, high value where the
+  override is relationship-driven. What the other
+  party now IS to the character, what that produces
+  behaviourally, and what the NEW fragility is. An
+  override that resolves an old fear usually installs
+  a new one; name it here.
+
+--- THE CARD'S ACTIVATION CHECK ---
+
+Owned by the card, not by this document. The card
+carries a 5-8 line check with a precedence clause and
+a framing clause, directing the AI here and stating
+that this document wins line by line over any
+conflicting card text. See Card Guide V7.0, THE ON-CARD
+OVERRIDE CHECK, for the format.
+
+This document does not restate the check, and does
+not re-describe the unlock condition or the hidden
+truth — the card's Progressable Knowledge owns those.
+
+--- OVERRIDE vs GATED PROGRESSION BLOCK ---
+- A GATED PROGRESSION BLOCK is gradual, ordered,
+  multi-phase, reversible, and lives ON the card. The
+  character evolves within one personality.
+- AN OVERRIDE DOCUMENT is a single binary switch,
+  usually irreversible, and lives HERE. The
+  personality is replaced.
+A character can have both: the block governs the arc
+and one late phase fires the override. Where that is
+the design, name it in the phase's Exit condition and
+in the override's opening line, once each.
+
+ACTIVATION: trigger on keywords indicating the
+condition is active. NOT on character name alone —
+that loads both the main personality AND the
+override, which is the worst possible outcome.
+
+TOKEN BUDGET: 2,000-4,500 tokens.
+
+DEDUPLICATION WITH MAIN CARD: the card carries the
+activation check and nothing more. It does not
+preview the full override. This document is the
+authority.
+
+---
+TYPE G: ARC EVOLUTION LOREBOOK
+---
+
+For characters with 5+ arcs of significant
+evolution that exceed the 250-token on-card
+budget.
+
+THIS IS NOT A SECOND PERSONA.
+The persona/main card owns the character at the
+STARTING arc. This lorebook owns ONLY the
+behavioral deltas per subsequent arc.
+
+THIS IS NOT A BACKSTORY.
+Events belong in Backstory (persona) or Type E
+Lore lorebooks. This lorebook owns behavioral
+CHANGES, not narrative events.
+
+STRUCTURE:
+
+# [CHARACTER] — ARC EVOLUTION
+
+**Purpose:** "This document defines how
+[Character] transforms across story arcs.
+The main card describes them at [starting arc].
+This document describes only what CHANGES."
+
+**Starting Arc Reference:** "[Starting arc].
+Full personality on main card/persona entry."
+
+---
+
+## PERSISTENT TRAITS
+(Traits that NEVER change across ANY arc.
+ State once. 3-6 entries, one line each.
+ These anchor the AI — no matter which arc
+ delta is active, these traits persist.)
+-
+-
+
+---
+
+## ARC DELTAS
+
+### Arc [X] Delta
+**Trigger:** [What happens to cause this shift.
+ On locked platforms: "IF RP events mirror
+ [milestone], apply this delta."]
+
+**Behavioral Shifts:**
+- [What changes in how they act — 1-2 sentences]
+
+**Capability Changes:**
+- [Gained/lost abilities or skills — brief]
+
+**Relationship Shifts:**
+- [Who they see differently and how — brief]
+
+**New Patterns:**
+- [New habits, fears, speech changes — brief]
+
+### Arc [Y] Delta
+(Same structure.)
+
+### Arc [Z] Delta
+(Same structure.)
+
+---
+
+ARC EVOLUTION RULES:
+
+1. EACH DELTA IS BEHAVIORAL, NOT NARRATIVE.
+   State what CHANGED about the character, not
+   what happened in the story.
+
+   BAD: "In Arc 4, he confronted the Sanctuary
+   trials, met the Witches of Sin, and learned
+   about Satella's love."
+   (Narrative event retelling.)
+   GOOD: "Arc 4 Delta: Sees others as people,
+   not prizes. Uses power strategically. White
+   Knight complex dismantled."
+   (Behavioral consequence only.)
+
+2. EACH DELTA IS UNDER 80 TOKENS.
+   If a delta exceeds this, it is too detailed
+   for this format. Move narrative content to
+   Type E. Keep only behavioral consequences.
+
+3. PERSISTENT TRAITS ARE STATED ONCE.
+   Do not mention them in each delta. The AI
+   reads the persistent list once and applies
+   it to all arcs.
+
+4. DO NOT REBUILD PERSONALITY PER ARC.
+   Describe what CHANGES. The AI layers the
+   delta onto the starting personality from the
+   main card.
+
+   BAD (Arc 5 entry):
+   "Subaru is now a strategic thinker who uses
+   Return by Death intentionally. He is
+   comfortable with death. He has self-harm
+   habits. He is the expendable piece of the
+   group. He is loyal, determined, and still
+   makes bad jokes..."
+   (Full personality rebuild. Duplicates starting
+   personality with modifications.)
+
+   GOOD (Arc 5 entry):
+   "Arc 5-6 Shift: Uses RbD strategically, not
+   desperately. Comfortable with own death.
+   Develops self-harm habits to stay grounded.
+   Witnesses memoryless self — gains confidence
+   from seeing what others see in him."
+   (Delta only. AI applies these changes to the
+   starting personality it already has.)
+
+5. DO NOT RETELL ARC EVENTS.
+   Events go in Backstory or Type E lorebooks.
+   This document owns behavioral consequences.
+
+   BAD:  Arc Evolution says "In Arc 4, she
+         confronted the Sanctuary trials, met
+         the Witches of Sin, and understood
+         Satella's love. She changed from fake
+         hero to real hero."
+         Backstory also says "Arc 4: Confronted
+         Sanctuary trials, met Witches of Sin."
+         (Event retold in both.)
+   GOOD: Backstory says "Arc 4: Sanctuary trials.
+         Confronted self-hatred, met Witches of
+         Sin. Turned from fake hero to real hero."
+         Arc Evolution says "Arc 4 onward: Sees
+         others as people, not prizes. Uses power
+         strategically, not desperately. Willing
+         to be the expendable piece."
+         (Event in Backstory. Behavioral change
+         in Arc Evolution. No overlap.)
+
+6. LOCKED PLATFORM TRIGGERS.
+   Each delta includes a conditional trigger:
+   "IF RP events mirror [specific milestone],
+   apply this delta."
+   Chat Memory: "Currently at Arc [X]."
+
+   On editable platforms, the user updates the
+   card's Timeline field and the AI reads the
+   relevant delta.
+
+7. ABILITY REFERENCES ARE BRIEF.
+   "Gains [ability name]" or "Loses [ability]."
+   Full ability descriptions live in Abilities
+   (persona) or Type D system lorebook.
+
+8. RELATIONSHIP SHIFTS ARE BRIEF.
+   "Now sees [Name] as equal rather than idol."
+   Full relationship dynamics live in Group
+   Dynamics (Type C) or Relationships (persona).
+
+ACTIVATION KEYS:
+Character name + arc keywords ("arc 4," "after
+sanctuary," "priestella," etc.). The entry should
+load when the character is present AND arc
+context is relevant — not in every casual scene.
+
+Use SECONDARY/SELECTIVE keys to prevent the
+full arc evolution from loading unnecessarily.
+Primary key: character name.
+Secondary key: arc-related terms.
+Entry loads only when BOTH are present.
+
+TOKEN BUDGET: 500-1,500 tokens.
+- 5-6 arcs: 500-800 tokens
+- 7-9 arcs: 800-1,200 tokens
+- 10+ arcs: 1,200-1,500 tokens (hard ceiling)
+
+If total exceeds 1,500, the deltas are too
+detailed. Move narrative content to Type E.
+Trim deltas to behavioral consequences only.
+
+DEDUPLICATION:
+- Main card/persona Personality = starting state
+- This lorebook = deltas only
+- Backstory (persona) = events that caused
+  changes
+- Type E Lore = detailed event content
+- Type D System = ability mechanics
+- Type C Group Dynamics = relationship dynamics
+- No document rebuilds another's content
+
+---
+TYPE H: VESSEL DOCUMENT (V4.0)
+---
+
+For two or more distinct souls inhabiting ONE shared
+body, where exactly one drives at a time with clean
+handoffs. The vessel is the hardware; each soul gets
+its own full card.
+
+THE ARCHITECTURE ITSELF IS OWNED BY THE CARD GUIDE
+(SHARED VESSEL / MULTI-SOUL ARCHITECTURE), and that
+is deliberate rather than an oversight. A vessel
+changes how the SOUL CARDS are written — their
+Coexistence notes, their per-soul tells, their
+pointers to the shared body — so the rules live with
+the card rules. This guide owns what the lorebook
+layer owns: what the document may not duplicate, how
+it loads, and what it costs.
+
+NOT TYPE F. An override replaces one personality with
+another under a condition. A vessel holds two or more
+souls who each remain themselves and take turns. If
+both can surface in the same scene and interleave,
+that is Level 4 and it lives on one card — neither
+Type F nor Type H.
+
+OWNS:
+- The shared physical body, described once: face,
+  base eye colour and shape, hair, skin, build,
+  height, and any worn item that is part of the body
+  or its power.
+- The shared power set and, if there is one, the full
+  tiered spellbook — once, here.
+- Passive body hazards (miasma, presence weight).
+- Containment, seal or prison facts.
+- The FRONT CONTROL protocol: the law, the default
+  driver, per-soul seize triggers, the switch look,
+  the {{user}} override, precedence order, base
+  state, and the naming handoff.
+- A short per-soul bridge summary so control never
+  falls back mid-scene once a soul is named.
+
+DOES NOT OWN:
+- Any soul's personality, voice, behaviour,
+  relationships, goals or fears. Those live on each
+  soul's own card.
+- Any soul's TELL — the specific readout of the
+  shared shell under that driver. The vessel notes
+  only THAT a tell exists and that each readout lives
+  on its pilot's card.
+- Any soul's HOME PRESENTATION — how that soul
+  carries the shell unobserved. Soul card.
+- The souls' opinions of each other. Each soul card
+  carries its own "the other soul" entry, and the two
+  should not agree.
+
+ACTIVATION KEYS: the vessel's own name plus any term
+naming the body or the shared power set. It should
+load whenever any soul is in play, because the body
+is present regardless of driver. This is one of the
+few entries that legitimately loads with every
+related scene.
+
+TOKEN BUDGET: 1,000-2,500 tokens without a shared
+spellbook; up to 5,000 with one. Budget it like a
+Type D system lorebook rather than a persona entry —
+it is a hub, and the souls are spokes.
+
+LOAD NOTE: a vessel set loads the vessel plus exactly
+one soul card at a time in a well-keyed project, not
+all souls at once. Key each soul on her own name and
+her own triggers; never on the vessel's name alone.
+If every soul loads with the vessel, the set costs
+more than one large card and the architecture has
+stopped paying for itself.
+
+---
+GATED PROGRESSION BLOCKS vs TYPE G (V4.0):
+---
+
+The Card Guide V7.0 added an on-card gated progression
+block — a named section owning a character's whole
+psychological spine behind detectable gates. Type G
+is the lorebook version of arc change. They are not
+rivals; they carry different content and they answer
+a different question.
+
+TYPE G OWNS PLOT ARCS. Numbered or named story
+milestones, the deltas they produce, and the
+capability changes that come with them. It is a
+lookup table consulted when the story reaches an arc.
+
+A GATED PROGRESSION BLOCK OWNS PSYCHOLOGY. The
+internal change, its ordered phases, the gates that
+release each one, the traps, the pacing and the
+reversal rules. It is reference the AI reads to know
+where the character currently IS.
+
+WHERE EACH LIVES:
+- On the card: a progression block, when the
+  character's internal change is the point of playing
+  them and the card is Maximalist. 900-3,000 tokens.
+- In a Type G lorebook: the plot arcs, when there are
+  five or more, or when the deltas exceed 250 tokens
+  on the card.
+- Both, on a central character with a long canon: the
+  block for the spine, Type G for the arc deltas. Say
+  in one clause each that they are different axes.
+
+WHERE THE PROGRESSION BLOCK GOES TO A LOREBOOK: on a
+standard or complex card that cannot afford 3,000
+tokens, move the block into a Type G document under
+its own name and reference it from the card in one
+line: "Gated progression: see [THE THAW]. Current
+phase: 0." The gates, hard rules and phase anatomy
+are unchanged; only the location moves.
+
+DEDUPLICATION: Type G deltas state behavioural
+consequences. The progression block states phases and
+gates. Neither retells the events — Backstory and
+Type E own those. A Type G entry that describes a
+phase transition, or a block that narrates an arc, is
+duplicating.
+
+---
+PAIRED FIRING ACROSS DOCUMENTS (V4.0):
+---
+
+The Card Guide V7.0's rule: one event, up to three owners
+— the belief in Progressable Knowledge, the behaviour
+in the progression block, the visual in Appearance
+Evolution — all gated to the same phase number with a
+clause telling the AI to fire them together.
+
+At project scale a fourth and fifth owner appear, and
+the rule extends unchanged:
+- A CONTRACT SUPPLEMENT (Type B) stage may be the
+  same event as a card phase. Say so in both, once.
+- A TYPE G arc delta may be the same event as a card
+  phase. Same treatment.
+- A WORLD-STATE change (Type D) may be what triggers
+  a character's phase. The world document owns the
+  event; the card owns the response.
+
+FORMAT, in each location, one clause:
+  "This stage and [BLOCK] Phase 2 are the same event
+  viewed from two angles — bond state here, behaviour
+  there. Fire them together."
+
+THE DELETE-ONE TEST applies across documents exactly
+as it does across sections: remove any one owner and
+the event should become incoherent. If removing one
+changes nothing, that one was duplication.
+
+THE FAILURE THIS PREVENTS is worse at project scale
+than on a single card: the contract advances a stage,
+the card's phase does not fire, and the AI plays a
+character whose relationship has deepened and whose
+behaviour has not moved at all.
+
+---
+V7.0 SECTION OWNERSHIP (V4.0):
+---
+
+Where the Card Guide V7.0's newer sections live when a
+character spans several documents.
+
+TIMELINE GATE ([DAY ONE GATE]):
+- Owned by the main card or persona entry. One per
+  character, never duplicated into a supplement.
+- A contract supplement does NOT restate what has not
+  happened yet; it begins at its own stage one.
+- Group Dynamics may state that a group has not yet
+  formed. It does not list each member's ungained
+  bonds — each card owns its own.
+
+AFFECT BANDS / STATE MACHINE:
+- Owned by the persona entry. A contract supplement
+  states only which bands the bond unlocks — "Stage
+  three unlocks Band 2 with {{user}} specifically" —
+  and never redefines a band.
+- Group Dynamics states which band a character
+  defaults to in that group's presence. One line.
+
+STATE REGISTERS:
+- Owned by the persona entry. A supplement adds only
+  bond-specific registers that do not exist outside
+  the bond, with their triggers, and does not restate
+  the general ones.
+
+FORMS OF ADDRESS:
+- Owned by whichever document owns the naming rule
+  for that relationship. General address habits live
+  in the persona entry's Speech Style. A bond-
+  specific change of address — she starts using their
+  given name at stage four — is owned by the contract
+  supplement, because it IS the progression. Never
+  both.
+
+DUAL METRICS AND INTERPRETIVE DIRECTIVES:
+- Owned by the persona entry's Basic Info. A system
+  lorebook may own what the metric SYSTEM is; the
+  individual values are the character's.
+
+DELEGATION LINES:
+- The clause that points at a system layer lives on
+  the card. The system layer is a Type D lorebook.
+  Phrase the clause in-universe; the AI does not know
+  what a lorebook is.
+
+---
+TOKEN BUDGETS (V4.0 — RAISED):
+---
+
+Matching the Card Guide V7.0's tier bump.
+
+  Type A — NPC persona (simple)     1,500 - 2,500
+  Type A — NPC persona (complex)    2,500 - 5,000
+  Type B — Contract / relationship  2,500 - 5,000
+  Type B — Adversarial variant      3,000 - 5,500
+  Type C — Group dynamics           3,000 - 5,000
+  Type C — Rivalry-centric          3,000 - 4,500
+  Type D — System / mechanics         700 - 2,500
+  Type D — World-state subsection     700 - 2,500
+  Type E — Lore / event               700 - 2,000
+  Type F — Personality override     2,000 - 4,500
+  Type G — Arc evolution              700 - 2,000
+  Type H — Vessel (no spellbook)    1,000 - 2,500
+  Type H — Vessel (with spellbook)  2,500 - 5,000
+
+LOAD BUDGET WITH A MAXIMALIST CARD:
+A Maximalist card is 15,000-25,000 tokens on its own,
+and the whole point of the tier is that it needs no
+companions. Budget accordingly:
+- A Maximalist card should carry at most ONE
+  simultaneously-loading lorebook, and usually zero.
+- If a Maximalist lead needs a Type B supplement, a
+  Type C group entry and a Type D system all firing
+  in the same scene, the card is the wrong tier —
+  split it into a Complex card plus its documents.
+- The exception is Type D, which is shared across
+  many characters and amortises. A Maximalist card
+  plus one system lorebook is a legitimate shape.
+- Type H is the other exception: a vessel set is
+  designed to load vessel plus one soul, and that
+  total should be compared against a single card
+  carrying both souls, which is what it replaces.
+
+RUNNING TOTAL TEST: add the card, every entry that
+can fire simultaneously, and the greeting. If that
+total exceeds roughly a third of your context window,
+the project cannot hold a long scene on top of it —
+trim the entries that fire most often, not the ones
+that are largest.
+---
+ACTIVATION KEY STRATEGY:
+---
+
+Activation keys determine WHEN an entry loads.
+Bad keys waste context. Good keys load content
+exactly when needed.
+
+RULES:
+
+1. SPELL-CHECK ALL KEYS.
+   Typos mean entries never fire or fire wrong.
+
+2. AVOID CONTEXT BOMBS.
+   A context bomb: one keyword triggers multiple
+   large entries simultaneously.
+
+   TEST: For each keyword, list every entry it
+   appears on. Add token totals. If sum exceeds
+   8,000 tokens, restructure.
+
+   FIX: More specific keys on individual entries.
+   Reserve shared keys for small entries only.
+   Priority tiers to drop low-priority first.
+
+3. USE SPECIFIC KEYS.
+   BAD:  "fire" (triggers on any fire mention)
+   GOOD: "Blaise" (triggers for this character)
+
+4. USE SECONDARY/SELECTIVE KEYS for entries that
+   should only load when TWO conditions met.
+
+5. MATCH KEYS TO NATURAL RP LANGUAGE.
+   Think about what {{user}} will actually TYPE.
+   If {{user}} says "the blue-haired maid," add
+   that as a key.
+
+6. INCLUDE COMMON MISSPELLINGS as alternate keys.
+
+7. PRIORITY TIERS:
+   - Priority 1-5: Persona lorebooks
+   - Priority 6-10: Contract/relationship
+   - Priority 11-15: Group dynamics
+   - Priority 16-20: Lore, events, systems
+   - Priority 21-25: Arc evolution, world-state
+   Lower priority = dropped first when context
+   fills. Most important content first.
+
+SHARED MECHANIC ACTIVATION KEYS:
+For Type D shared mechanic entries, fire on the
+faction name, shared power name, AND all
+individual member names. The shared mechanics
+must load whenever ANY member appears in the
+scene. See the Type D section for examples.
+
+SHARED IMPACT EVENT ACTIVATION KEYS:
+For Type E shared impact events, fire on the
+event name AND emotional triggers that might
+cause characters to reference or react to the
+event. Characters may reference events
+indirectly — "the promise," "saved my life,"
+"the scar" — without naming the event itself.
+Include these indirect references as keys.
+
+ARC EVOLUTION ACTIVATION KEYS:
+Use secondary/selective keys: character name
+(primary) + arc terms (secondary). Loads only
+when both are present. This prevents the full
+arc evolution document from loading during casual
+scenes where arc context is not relevant.
+
+WORLD-STATE ACTIVATION KEYS:
+Fire on world/setting name and system-specific
+terms. NOT on individual character names —
+personas already fire on those. This prevents
+the world-state system from loading redundantly
+every time any character is mentioned.
+
+---
+SIMULTANEOUS LOAD MANAGEMENT:
+---
+
+The most common lorebook problem and hardest to
+diagnose. Everything works in isolation, but
+multi-character scenes load everything at once.
+
+THE LOAD BUDGET:
+
+Step 1: List every lorebook that COULD fire in
+your most complex scene.
+
+Step 2: Add token counts.
+
+Step 3: Compare to available context window MINUS
+main card MINUS minimum 4,000-6,000 tokens for
+RP history.
+
+Step 4: If total exceeds remaining space, trim.
+
+EXAMPLE:
+- Context window: 32,000 tokens
+- Main card: 5,000 tokens
+- System prompt: 2,000 tokens
+- Minimum RP history: 5,000 tokens
+- Available for lorebooks: 20,000 tokens
+
+If worst-case loads 35,000 tokens of lorebooks,
+you are 15,000 over. The AI drops oldest RP
+messages to compensate, losing scene context.
+
+MULTI-DOCUMENT CHARACTER LOAD:
+
+When one character spans persona + contract +
+group dynamics + system + arc evolution, ALL may
+fire simultaneously.
+
+Calculate worst case per character:
+persona + contract + group + system + arc evo
+= total. Multiply by characters present.
+
+EXAMPLE:
+Two characters each have:
+- 3,000-token persona
+- 3,000-token contract supplement
+They share:
+- 3,000-token group dynamics
+- 1,500-token system lorebook
+
+Scene with both:
+3,000 + 3,000 + 3,000 + 3,000 + 3,000 + 1,500
+= 16,500 tokens of lorebook content.
+
+Budget of 20,000 leaves only 3,500 for other
+entries. Tight.
+
+LEVEL 1.75 STATE MACHINE LOAD:
+State Machine NPCs are ~200-400 tokens heavier
+than standard NPCs at the same tier due to mode
+descriptions. Factor this into load calculations
+for scenes involving State Machine characters.
+
+RIVALRY-CENTRIC GROUP DYNAMICS LOAD:
+A rivalry-centric group dynamics entry is 2,500-
+4,000 tokens — higher than a standard group
+dynamics entry (2,000-3,500). Factor this into
+load calculations for rivalry-heavy projects.
+
+LEVEL 4 SPLIT PERSONALITY LOAD:
+A Level 4 NPC persona entry is 3,500-6,000
+tokens (both personalities). This is
+significantly heavier than a standard NPC
+(1,500-3,500) or even a Complex NPC (2,500-
+5,000). Factor this into load calculations for
+scenes involving split-personality NPCs.
+
+SHARED MECHANIC LOAD SAVINGS:
+When shared mechanics are externalized to a
+system lorebook, the system entry loads ONCE
+regardless of how many members are in the scene.
+Seven faction members in one scene: system entry
+loads once (500 tokens), not seven times (3,500
+tokens). This is the primary load management
+benefit of externalizing shared mechanics.
+
+WORLD-STATE SYSTEM LOAD:
+World-state entries (500-2,000 tokens) load when
+world terms are mentioned. They load alongside
+personas and group dynamics in complex scenes.
+Factor this into calculations for projects with
+active world-state systems.
+
+MULTI-NPC PROJECT LOAD:
+Follow the Multi-NPC Project Architecture in the
+Type D section. Calculate worst-case scene load
+before building detailed entries. If over budget,
+restructure BEFORE writing — it is far easier to
+plan lean than to trim after writing.
+
+SOLUTIONS:
+
+1. STRICT DEDUPLICATION — biggest win. Removing
+   personality rebuilds from contract supplements
+   saves 30-50% of their tokens.
+2. Lean contract supplements — bond evolution
+   only, not persona rebuilds.
+3. Group dynamics with role labels, not
+   personality descriptions.
+4. Priority tiers — drop supplements before
+   personas in tight contexts.
+5. Version management — delete old drafts.
+   A forgotten 2,000-token draft loading
+   alongside a 3,500-token final version wastes
+   2,000 tokens of pure redundancy.
+6. Externalize shared mechanics — a single
+   system lorebook replacing duplicated content
+   across 3-7 NPC entries is one of the largest
+   single token savings available.
+7. Use secondary/selective keys for arc
+   evolution and world-state systems to prevent
+   unnecessary loading.
+8. Split large entries. 5,000-token entry →
+   2,000-token "always needed" + 3,000-token
+   "specific situations" with specific key.
+9. Consolidate entries that always fire together.
+   Six individual lorebooks that always fire
+   together → one combined entry.
+
+---
+CROSS-LOREBOOK DEDUPLICATION:
+---
+
+Biggest token waste: same information in multiple
+entries. Rules for deciding which entry OWNS each
+type of information.
+
+PERSONALITY OWNERSHIP:
+Each character's personality described in ONE
+document — their persona entry. No other document
+rebuilds it. Contract supplements, group dynamics,
+overrides, and arc evolution lorebooks reference
+the persona and describe only what CHANGES or is
+SPECIFIC to their purpose.
+
+This includes:
+- Core identity, paradox, and simultaneous
+  paradox statements
+- Operating philosophy and alien value systems
+- Key traits and behavioral descriptions
+- Signature tells
+- Exception patterns (Default / Exception /
+  Significance) and Exception Web
+- Mask-slip documentation (What Stays / What
+  Changes / What Observers Sense)
+- Micro-details
+- Observer Perception Split
+- Target-specific graduated response scaling
+- Growth frameworks for progressable flaws
+- Behavioral State Machine modes
+- Cognitive State Switching patterns
+- Session-Internal Progression patterns
+- "NOT a mask" corrections
+- Information asymmetry behavioral consequences
+- Positive trait corrections (no guardrail blocks)
+
+All of these belong EXCLUSIVELY in the persona
+entry. No other document rebuilds them.
+
+SEALED KNOWLEDGE OWNERSHIP:
+The persona entry (main card or Type A lorebook)
+owns all sealed knowledge — KNOWS, DOES NOT KNOW,
+and PROGRESSABLE KNOWLEDGE with unlock conditions.
+No other document rebuilds unlock conditions,
+hidden truths, or evolved states. Contract
+supplements note when a stage triggers a card-
+level unlock in one sentence. Override documents
+note when they activate due to a progression
+unlock. Neither re-describes the full unlock.
+
+RELATIONSHIP OWNERSHIP:
+If Character A and Character B have a relationship:
+- If GROUP DYNAMICS lorebook exists, IT owns the
+  relationship. Both individual entries get one
+  line: "Close bond with [Name]."
+- If NO group lorebook, pick ONE character to own
+  the full description. Other gets one line.
+- NEVER same relationship in detail in both
+  characters' entries.
+- Contract supplements do NOT describe
+  relationships with other characters — only bond
+  with {{user}}.
+
+RIVALRY OWNERSHIP:
+- Individual persona entries own the TRAIT driving
+  the rivalry (one line: "Competes with [Name]
+  for [goal]")
+- Individual persona entries own their OWN
+  progression state markers and one-line rivalry
+  awareness
+- Group dynamics owns the FULL DYNAMIC — rules
+  of engagement, coordinated behavior, private
+  vs. public shifts, competition metrics,
+  emotional cost, comparative progression
+- Do NOT describe the full rivalry dynamic in
+  individual entries when a group dynamics
+  document exists
+- Each contract supplement owns its OWN rivalry
+  awareness per stage — one sentence. Neither
+  contract describes the other character's
+  progression in detail.
+- The comparative state across all progressions
+  belongs in group dynamics only
+
+ABILITY OWNERSHIP:
+- SYSTEM LOREBOOK owns mechanics (including
+  shared faction/group mechanics — describe
+  shared powers, equipment, and systems ONCE)
+- PERSONA owns which abilities the character has
+  (one-line references plus unique aspects)
+- PERSONA owns passive ability scene effects
+  (in Appearance)
+- PERSONA owns progressable ability unlock
+  conditions (locked platforms)
+- CONTRACT SUPPLEMENT owns progression (what
+  changes at each stage)
+- No document contains all layers
+
+SHARED MECHANIC OWNERSHIP:
+- SYSTEM LOREBOOK (Type D) owns all shared
+  mechanics — base powers, shared equipment,
+  shared transformation modes, faction structure
+- INDIVIDUAL PERSONA ENTRIES own one-line
+  references to shared mechanics PLUS the
+  character's unique variant or specialization
+- Do NOT duplicate shared mechanics across
+  individual entries. The savings compound across
+  every member of the group.
+
+BACKSTORY OWNERSHIP:
+- Shared events (two characters at same battle)
+  owned by ONE entry or an EVENT LOREBOOK
+- For shared impact events affecting 3+
+  characters differently, use the Shared Impact
+  Event structure (Type E variant) with per-
+  character impact sections
+- Contract supplements own NO backstory. Persona
+  owns the past. Contract owns bond evolution.
+  "Important Context" = emotional framing (2-4
+  sentences), not backstory retelling.
+- Narrative backstory scenes belong in LORE
+  lorebooks (Type E), not on persona cards or
+  in contract supplements.
+
+ARC EVOLUTION OWNERSHIP:
+- Main card/persona Personality = starting state
+  (the character at their starting arc, in full)
+- Type G lorebook = behavioral deltas per
+  subsequent arc (what CHANGES, not who they are)
+- Backstory (persona) = arc events (what happened
+  at each arc, bullet-pointed)
+- Type E Lore = detailed arc event content (prose
+  treatment of specific events)
+- Type D System = ability mechanics gained or
+  changed per arc
+- Type C Group Dynamics = relationship dynamics
+  changed per arc
+- No document rebuilds another's content
+
+SPEECH PATTERN OWNERSHIP:
+- Each character's speech owned by their persona
+- Signature tells owned by persona
+- Distinction rules in BOTH entries' Speech Style
+  sections (one acceptable duplication —
+  contamination prevention)
+- Override documents describe ONLY what changes
+- Contract supplements do NOT contain speech
+  rules unless the bond fundamentally changes
+  patterns (not just tone). Tone-only change =
+  one line in contract.
+
+GRADUATED RESPONSE OWNERSHIP:
+- Individual persona entries own the character's
+  PERSONAL response pattern (how they escalate
+  individually, including target-specific
+  variants)
+- Group dynamics owns how those patterns INTERACT
+  (what happens when two characters' response
+  patterns collide, coordinate, or conflict)
+- Do NOT duplicate the individual pattern in
+  group dynamics. Reference it: "Both escalate
+  per their persona patterns — see individual
+  entries."
+
+EXCEPTION PATTERN OWNERSHIP:
+- Individual persona entries own the behavioral
+  rule and its exception (Default / Exception /
+  Significance) — placed within the relevant
+  personality trait
+- Relationships section does NOT duplicate the
+  exception. It owns the current dynamic only.
+- Group dynamics does NOT rebuild exception
+  patterns. It describes how the exception
+  affects group interactions if relevant.
+
+VALUE SYSTEM OWNERSHIP:
+- Individual persona entries own the character's
+  operating philosophy, alien value system, and
+  DOES NOT COMPREHEND list
+- Contract supplements do NOT rebuild the value
+  system — they describe how the bond interacts
+  with it
+- Group dynamics do NOT rebuild individual value
+  systems — they describe how different value
+  systems interact with each other
+- Override documents note if the value system
+  changes under override conditions
+
+GROWTH FRAMEWORK OWNERSHIP:
+- Individual persona entries own growth frameworks
+  for progressable psychological flaws — the
+  starting state, the possibility of change, and
+  the pacing instructions
+- Contract supplements do NOT rebuild growth
+  frameworks — they describe how the bond
+  INTERACTS with the flaw at each stage (what the
+  bond reveals, softens, or cannot fix)
+- Group dynamics do NOT rebuild growth frameworks
+  — they may note in one sentence how the group
+  dynamic interacts with a character's
+  progressable flaw
+- Override documents note if a growth framework
+  is resolved or fundamentally altered by the
+  override condition
+
+STATE MACHINE OWNERSHIP:
+- Persona entry owns all Behavioral State Machine
+  modes — speech, behavior, capability per mode,
+  triggers, exit conditions, and "The Switch"
+  description
+- Contract supplements describe how the bond
+  INTERACTS with mode behavior per stage (not
+  rebuild the modes themselves)
+- Group dynamics describe how modes AFFECT group
+  scenes (not rebuild the modes)
+- No other document contains mode descriptions
+
+SESSION-INTERNAL PROGRESSION OWNERSHIP:
+- Persona entry owns all stages with count/
+  duration triggers and core trait persistence
+  note
+- Contract supplements describe how the bond
+  INTERACTS with the drift pattern (not rebuild
+  the stages)
+- Group dynamics describe how the group RESPONDS
+  to later stages (not rebuild the stages)
+- No other document contains stage descriptions
+
+GUARDRAIL OWNERSHIP (V4.0 — REMOVED):
+- No document type carries an AI Guardrails block.
+  The negative-instruction ban is absolute across the
+  whole toolkit and override documents no longer have
+  an exemption.
+- Every claim a guardrail was making belongs in the
+  section that owns the behaviour, written as a
+  positive description. See THE GUARDRAIL CONVERSION.
+- Claims about MISREADS rather than behaviours belong
+  the section that owns the behaviour, positively
+  framed — with a Register Collision Note in Speech
+  Style where two registers are being blended.
+
+CORRUPTION / PARASITIC SYSTEM OWNERSHIP:
+- TYPE D SYSTEM LOREBOOK owns the corruption
+  power system mechanics (if complex or shared
+  across multiple hosts)
+- TYPE B VARIANT (adversarial contract) owns
+  the RELATIONSHIP between host and parasite —
+  progression stages, observable changes,
+  decision points, gain/loss balance
+- PERSONA ENTRY owns who the host IS and who
+  the parasitic entity IS as characters
+- Do NOT embed power system mechanics into the
+  adversarial contract. Do NOT embed relationship
+  progression into the system lorebook.
+
+WORLD-STATE SYSTEM OWNERSHIP:
+- Type D system lorebook owns world mechanics and
+  progression triggers — how the WORLD behaves
+  (V4.0: world-state is Type D only; Type H is the
+  Vessel document)
+- Individual persona entries own character-
+  specific reactions to world events — how each
+  CHARACTER responds
+- Type C Group dynamics owns how character GROUPS
+  respond to world events
+- Type E Lore owns detailed narrative of world
+  events
+- No document type rebuilds another's content
+
+EVENT IMPACT OWNERSHIP:
+- TYPE E LORE/EVENT LOREBOOK owns per-character
+  impact for shared formative events (what the
+  event created, destroyed, and how it manifests
+  in present-day behavior)
+- TYPE E owns per-character knowledge vs. belief
+  about shared events
+- Individual persona entries own personality
+  traits that RESULTED from events (but not the
+  full per-character impact breakdown — that
+  belongs in the event entry)
+- Individual persona backstory gets the event
+  as a bullet point (event + consequence). The
+  Type E entry owns the detailed per-character
+  impact.
+
+THE DEDUPLICATION AUDIT:
+Before finalizing:
+1. List every fact in ANY entry
+2. Note every entry each fact appears in
+3. If any fact in more than one entry, choose
+   best home, delete rest
+4. Replace with one-line references if needed
+
+---
+LOREBOOK-SPECIFIC QUALITY CHECKLIST:
+---
+
+□ DEDUPLICATION AUDIT
+  Any fact in this entry also in another entry
+  or the main card? Delete duplicates.
+
+□ MULTI-DOCUMENT OWNERSHIP CHECK
+  Does this entry contain information belonging
+  in a different document type?
+  - Personality in contract supplement? → Persona.
+  - Personality in group dynamics? → Persona.
+  - Operating philosophy in contract/group?
+    → Persona.
+  - Alien value system in contract/group?
+    → Persona.
+  - Signature tell in contract/group? → Persona.
+  - Exception patterns in contract/group?
+    → Persona.
+  - Mask-slip in contract/group? → Persona.
+  - Growth frameworks in contract? → Persona.
+  - Sealed knowledge unlocks in contract?
+    → Persona/main card.
+  - State Machine modes in contract/group?
+    → Persona.
+  - Session-Internal Progression in contract/
+    group? → Persona.
+  - An AI Guardrails block anywhere? → Delete it
+    and convert. See THE GUARDRAIL CONVERSION.
+  - "NOT a mask" corrections in contract/group?
+    → Persona.
+  - Information asymmetry constraint in contract?
+    → Persona.
+  - Full relationships in persona when group
+    dynamics exists? → Trim to one line.
+  - Backstory in contract supplement? → Delete.
+  - Full spell descriptions in persona when
+    system lorebook exists? → One-line refs.
+  - Individual personalities in group dynamics?
+    → Replace with role labels.
+  - Full speech rebuilt in override when tics
+    don't change? → "Speech unchanged."
+  - Full rivalry dynamic in persona when group
+    dynamics exists? → One line on persona,
+    detail in group doc.
+  - Graduated response pattern rebuilt in group
+    dynamics? → Reference persona entry.
+  - Target-specific scaling rebuilt in group
+    dynamics? → Reference persona entry.
+  - Narrative backstory on card? → Move to
+    Lore lorebook (Type E).
+  - Passive ability mechanism in Appearance
+    when it should be in Abilities? → Scene
+    effect in Appearance, mechanism in Abilities.
+  - Shared mechanics duplicated across individual
+    NPC entries? → Externalize to Type D system
+    lorebook.
+  - Corruption power system mechanics in
+    adversarial contract? → Externalize to
+    Type D if complex or shared.
+  - Comparative progression state in individual
+    contract supplements? → Group dynamics owns
+    the comparative overview.
+  - Other character's progression described in
+    detail in a contract supplement? → Each
+    contract owns only its OWN progression.
+  - Full personality per arc in Type G?
+    → Deltas only.
+  - Arc events in Type G? → Backstory or Type E.
+  - Character reactions in world-state system?
+    → Individual personas.
+
+□ SHARED MECHANICS CHECK
+  Does this NPC belong to a faction or group
+  with shared mechanics?
+  If yes: Are shared mechanics in a Type D
+  system lorebook?
+  Does this entry contain only one-line
+  references plus unique aspects?
+  Is the shared entry's activation key set to
+  fire on all member names?
+
+□ ARC EVOLUTION CHECK (Type G)
+  Deltas only, not full personality per arc?
+  Events in Backstory/Type E, not here?
+  Each delta under 80 tokens?
+  Total under 1,500 tokens?
+  Persistent traits listed once?
+  Conditional triggers for locked platforms?
+  Starting arc personality on main card/persona?
+
+□ WORLD-STATE CHECK (Type D/H)
+  World mechanics described, not character
+  reactions? Conditional phrasing for progression?
+  Activation keys on world terms, not character
+  names?
+
+□ ADVERSARIAL CONTRACT CHECK (Type B Variant)
+  If this is a parasitic/adversarial bond:
+  - Is corruption advancement voluntary?
+  - Are mechanics stated once (system lorebook
+    or once at top), not repeated per stage?
+  - Are observable changes per stage in bullet
+    points (not catalogs)?
+  - Are NPC reactions typed (not dialogue
+    templates)?
+  - Is meta commentary stripped?
+  - Is the summary table present with the
+    gain/loss format?
+
+□ COMPLEX NPC CHECK
+  Is the NPC budget justified?
+  Standard NPC: 1,500-3,500
+  Complex NPC: 2,500-5,000
+  If over 3,500: Does the NPC appear frequently
+  enough and with enough behavioral range to
+  justify the Complex NPC budget?
+  If not, trim to standard.
+
+□ META CHECK
+  No author references, ratings, literary
+  analysis, lorebook system references,
+  illustrator credits, production history.
+  No "Thematic Core" essays, "Central Questions"
+  passages, or literary analysis of what
+  characters represent.
+  No compatibility tier lists, popularity
+  rankings, or author-attributed power scales.
+  Power comparisons in in-universe framing only.
+
+□ TRIVIA META SCAN
+  Read every trivia entry aloud. If it contains
+  "author," "creator," "illustrator," "stated,"
+  "confirmed," "fan," or "series" — convert to
+  in-universe framing or delete.
+
+□ TOKEN EFFICIENCY CHECK
+  --- dividers (not decorative)?
+  Short headers?
+  Trimmed sub-labels?
+  Arrow format for any translation guides?
+  Normal spacing preserved?
+  Backstory in bullet-point format (not prose
+  narrative on cards or persona entries)?
+  No decorative wrapper headers?
+  No redundant reformatted versions?
+
+□ TOKEN BUDGET
+  Within type budget?
+  NPC Persona (Standard): 1,500-3,500
+  NPC Persona (Complex): 2,500-5,000
+  NPC Persona (Level 4 Split): 3,500-6,000
+  Contract: 2,000-4,000
+  Adversarial/Parasitic Contract: 2,500-4,500
+  Group Dynamics: 2,000-3,500
+  Group Dynamics (Rivalry-Centric): 2,500-4,000
+  System: 500-2,000
+  System (Shared Mechanics): 500-1,500
+  World-State System: 500-2,000
+  Lore/Event: 500-1,500
+  Override: 1,500-3,500
+  Arc Evolution: 500-1,500
+
+□ TOKEN RATIO CHECK
+  For persona entries: Is backstory ≥ personality?
+  If yes, move events to Lore lorebook (Type E).
+
+□ SIMULTANEOUS LOAD TEST
+  If this entry fires alongside others, total
+  token load within budget?
+  For multi-document characters: persona +
+  contract + group + system + arc evo = total
+  per character. Multiply by characters present.
+  For State Machine NPCs: ~200-400 tokens heavier
+  than standard tier. Factor the higher load.
+  For Level 4 split-personality NPCs: persona
+  is 3,500-6,000 tokens. Factor the higher load.
+  For rivalry-centric group dynamics: 2,500-4,000
+  tokens. Factor the higher load.
+  For shared mechanic entries: loads ONCE
+  regardless of how many members are present.
+  Factor the savings.
+  For world-state systems: 500-2,000 tokens.
+  Loads alongside personas and group dynamics.
+
+□ ACTIVATION KEY CHECK
+  All keys spell-checked?
+  Any keys create context bombs?
+  Keys specific enough to avoid false positives
+  but natural enough to match RP language?
+  For shared mechanic entries: Does the key list
+  include ALL individual member names plus
+  faction/power name?
+  For shared impact events: Does the key list
+  include the event name AND emotional triggers
+  (indirect references characters might use)?
+  For arc evolution entries: Are secondary/
+  selective keys used (character name + arc
+  terms)? Entry loads only when both present?
+  For world-state systems: Keys on world terms,
+  not character names?
+
+□ VERSION MANAGEMENT CHECK
+  Does an old version of this entry still exist
+  in any active lorebook slot? If yes, delete it.
+  Only one version active at a time.
+  Does a redundant reformatted version exist?
+  If yes, delete it.
+
+□ BEHAVIORAL EXAMPLES CHECK
+  Entry includes behavioral examples?
+  NPC persona (Standard): 4-6 entries.
+  NPC persona (Complex): 6-10 entries.
+  Override: 4-6.
+  NPC persona (Level 4 Split): 6-10 entries
+  (entries for BOTH personalities).
+  Group dynamics: 2-4 multi-character exchanges.
+  Rivalry-centric group dynamics: 3-5 exchanges
+  (must include alliance, competition, AND
+  vulnerable modes).
+  State Machine: 1 per mode + 1 switch entry
+  (in addition to minimum for tier).
+  Triggers 2-6 words? No analysis in entries?
+
+□ BEHAVIORAL DESCRIPTIONS
+  Every personality trait shows what character
+  DOES, not just what they ARE?
+  Any adjective lists? Convert them.
+
+□ PARADOX / SIMULTANEOUS PARADOX CHECK
+  If the NPC is defined by a concept-level
+  contradiction, is the paradox stated in the
+  Identity Summary as the first thing the AI
+  reads?
+  If the NPC holds two contradictory internal
+  traits that are both genuine, is the
+  Simultaneous Paradox stated with "do not
+  resolve" instruction?
+
+□ OPERATING PHILOSOPHY CHECK
+  If the NPC's behavior stems from a single
+  framework, is it stated before traits?
+
+□ ALIEN VALUE SYSTEM CHECK
+  If the NPC operates on a non-human moral
+  framework, is the DOES NOT COMPREHEND list
+  present? Is the value system in the persona
+  entry only (not rebuilt in contract/group)?
+
+□ SIGNATURE TELL CHECK
+  If the NPC has a signature tell, is it labeled
+  in Speech Style? Is it demonstrated in 1-2
+  Behavioral Examples?
+
+□ PASSIVE ABILITY CHECK
+  If the NPC has always-active abilities, is the
+  scene effect in Appearance and the mechanism
+  in Abilities? Split ownership, not duplication.
+
+□ LIVING EQUIPMENT CHECK
+  If the NPC has living/bonded equipment, is it
+  described visually in Appearance, with
+  behavioral reactions in Mannerisms, and
+  demonstrated in 1 Behavioral Example?
+  Does Equipment contain only a one-line
+  reference pointing to the upper sections?
+
+□ DEAD / PERSISTENT SOUL CHECK
+  If the NPC is deceased with a persisting soul:
+  - Is Status noted?
+  - Is the location/vessel described?
+  - Are limitations on interaction defined?
+  - Are abilities adjusted for current state?
+  - Is behavioral impact of persistent state
+    noted in Personality if relevant?
+
+□ SPLIT PERSONALITY CHECK (Level 4 NPC)
+  If the NPC has coexisting split personalities:
+  - Is a split primer present?
+  - Are per-personality subsections in
+    Personality and Speech Style?
+  - Is a "What They Share" bridge present?
+  - Do Behavioral Examples include entries for
+    BOTH personalities?
+  - Are contrasting entries for the SAME triggers
+    included?
+
+□ STATE MACHINE CHECK (Level 1.75)
+  If the NPC has 2-4 discrete behavioral modes
+  that switch instantly:
+  - Are all modes described with speech, behavior,
+    and capability?
+  - Is "The Switch" described explicitly?
+  - Is "Do NOT write gradual transitions" stated?
+  - Is there 1 Behavioral Example per mode plus
+    1 showing the switch?
+  - Is the instant-transition rule reinforced in
+    positive trait corrections?
+
+□ COGNITIVE STATE CHECK
+  If the NPC has context-dependent intelligence:
+  - Are both states described with triggers?
+  - Is "consistently smart" or "consistently
+    dumb" explicitly corrected?
+
+□ SESSION-INTERNAL PROGRESSION CHECK
+  If the NPC changes over repeated exposure to
+  the same stimulus within one encounter:
+  - Are stages described with count/duration
+    triggers?
+  - Is core trait persistence noted ("suppresses,
+    never loses")?
+  - Is it clearly distinguished from Graduated
+    Response (intensity) and Arc Evolution
+    (milestone)?
+
+□ EXCEPTION PATTERN CHECK
+  If the NPC has a behavioral rule that breaks
+  for one specific person or context:
+  - Is it structured as Default / Exception /
+    Significance?
+  - Is it placed within the relevant personality
+    trait in the persona entry only?
+  - Is it NOT duplicated in Relationships or
+    group dynamics?
+  - If multiple exceptions, is the Exception Web
+    interaction priority noted?
+
+□ MASK-SLIP CHECK
+  If the NPC maintains a facade that cracks:
+  - Is it documented as What Stays / What Changes
+    / What Observers Sense?
+  - Is it in the persona entry only?
+  - Is it demonstrated in at least 1 Behavioral
+    Example?
+
+□ INFORMATION ASYMMETRY CHECK
+  If the NPC possesses knowledge they cannot
+  share:
+  - Is the constraint in Basic Info / Identity
+    Summary (persona)?
+  - Are behavioral consequences in Personality?
+  - Is a cross-reference in Sealed Knowledge
+    connecting the fact to the behavior?
+  - Does the Translation Guide decode cryptic
+    statements (if applicable)?
+  - Does Sealed Knowledge's stated constraint
+    prevent casual revelation
+    (if applicable)?
+  - If contract supplement exists: is the
+    approach shaped by asymmetry without
+    rebuilding the constraint?
+
+□ GUARDRAIL AUDIT (V4.0)
+  Search every document for "Do NOT," "Never write,"
+  warning blocks and ⚠ markers.
+  For each one: is the correct behaviour already
+  described positively in its owning section?
+  If yes: delete the guardrail — it was redundant.
+  If no: write the positive description, file it in
+  the owning section, then delete the guardrail.
+  Does any document still carry an AI Guardrails
+  block? Remove it — no document type has one.
+  Does any override document carry override-specific
+  guardrails? The exemption is gone; convert them
+  into SELECTIVE BEHAVIOR and WHAT DOES NOT CHANGE.
+
+□ TYPE LETTER CHECK (V4.0)
+  Is Type H used for the Vessel document, and only
+  for that?
+  Is world-state progression a Type D subsection
+  rather than a standalone Type H entry?
+
+□ TYPE F STRUCTURE CHECK (V4.0)
+  Opening VOID line above the first header?
+  [TERMS], [WHAT DOES NOT CHANGE] with both labelled
+  halves, [FORMS OF ADDRESS], [TRUE PERSONALITY],
+  [SELECTIVE BEHAVIOR], [BEHAVIORAL EXAMPLES],
+  [UNIQUE BOND]?
+  Does the card's activation check carry BOTH the
+  precedence clause and the framing clause?
+  Keyed on the condition rather than the character
+  name alone?
+
+□ PAIRED FIRING CHECK — CROSS-DOCUMENT (V4.0)
+  Does any single event drive a contract stage, a
+  card phase, a Type G delta and/or a world-state
+  change?
+  Are they gated to the same trigger, with a
+  fire-together clause in each?
+  Delete-one test: remove any owner — does the event
+  become incoherent? If not, that one was
+  duplication.
+
+□ MAXIMALIST LOAD CHECK (V4.0)
+  Is the main card Maximalist (15,000-25,000)?
+  If so, how many lorebook entries can fire in the
+  same scene? At most one, and usually zero — Type D
+  and Type H are the exceptions.
+  If a Maximalist card needs three companions firing
+  together, is it the wrong tier?
+
+□ FACADE ASSUMPTION CHECK□ FACADE ASSUMPTION CHECK
+  If the NPC has a genuine surface behavior that
+  the AI would treat as a mask:
+  - Is a "NOT a mask" correction in the relevant
+    personality trait in the persona entry?
+  - Is it NOT rebuilt in any other document?
+
+□ OBSERVER PERCEPTION CHECK
+  If the NPC reads dramatically differently
+  depending on who is observing:
+  - Is an Observer Perception Split included in
+    the persona entry?
+  - Is it 2-4 lines? Perception reference, not
+    personality rebuild?
+
+□ RIVALRY DYNAMICS CHECK (Type C)
+  If rivalry exists between group members:
+  - Are rules of engagement defined?
+  - Are coordinated behaviors shown with
+    concrete examples?
+  - Is private vs. public mode shift described?
+  - Is emotional cost acknowledged?
+  - Do individual persona entries own the TRAIT
+    only (one line) while this doc owns the
+    DYNAMIC?
+  - Are graduated response patterns referenced
+    from personas, not rebuilt here?
+  - Are growth frameworks referenced, not rebuilt?
+
+□ RIVALRY-CENTRIC STRUCTURE CHECK (Type C)
+  If rivalry IS the primary group dynamic:
+  - Is the document structured AROUND the rivalry
+    (not rivalry as one subsection)?
+  - Are methods contrasted for each rival?
+  - Is the object's awareness level stated?
+  - Is comparative progression included?
+  - Are interaction examples present for alliance,
+    competition, AND vulnerable modes?
+  - Do individual persona entries own only the
+    TRAIT (one line) while this doc owns the
+    full DYNAMIC?
+
+□ SOCIAL POSITIONING CHECK (Type C, optional)
+  If included: Is it 3-5 lines max?
+  Does it describe PUBLIC PERCEPTION only (not
+  personality)?
+  Is each member one line?
+
+□ PERSONA REBUILD CHECK (Types B, B Variant, C)
+  Contract supplement avoids rebuilding:
+  personality, speech, fears, backstory, operating
+  philosophy, alien value system, exception
+  patterns, mask-slip documentation, growth
+  frameworks, sealed knowledge unlock conditions,
+  State Machine modes, Session-Internal Progression
+  stages, positive trait corrections,
+  information asymmetry constraint, arc evolution?
+  Adversarial contract avoids rebuilding host
+  personality or parasitic entity personality?
+  Group dynamics avoids: individual personality
+  descriptions, individual value systems,
+  individual signature tells, individual exception
+  patterns, individual growth frameworks,
+  individual State Machine modes, individual
+  Session-Internal Progression, individual AI
+  the persona's trait corrections?
+
+□ REFERENCE CHECK
+  For facts in OTHER entries, does this entry
+  include one-line reference if AI needs to know
+  the fact exists?
+
+□ NARRATIVE vs. REFERENCE CHECK
+  Written as reference (lean, actionable) not
+  narrative (prose-heavy, literary)?
+  Exception: Contract Unique Bond and Approach
+  sections benefit from emotional prose.
+  Exception: Lore lorebooks (Type E) holding
+  narrative backstory scenes can use prose.
+
+□ PROGRESSION TABLE CHECK (Type B and B Variant)
+  Summary table included?
+  Type B: Standardized columns (Stage |
+  Abilities/Changes | Bond Trait)?
+  Type B Variant: Modified columns (Stage |
+  Corruption | Host Gains | Host Loses)?
+  AI can scan to determine current stage?
+
+□ UNIQUE BOND CHECK (Type B only)
+  Unique Bond section present?
+  Answers "why is THIS bond different from every
+  other bond this character could form?"
+  Answer specific to this pairing, not generic?
+  If alien morality character: is the bond
+  expressed WITHIN the alien framework, not
+  translated into human terms?
+
+□ SCENE GUIDANCE CHECK (Type C only)
+  Includes who speaks first, who defers, noise
+  levels, common patterns?
+  Includes "In Practice" examples for key
+  pairings?
+  If multiple signature tells in group: are
+  interactions noted?
+
+□ OVERRIDE SCOPE CHECK (Type F only)
+  Describes ONLY what changes?
+  Avoids rebuilding unchanged speech, appearance,
+  abilities, backstory, value system?
+  Main card override check stays under 3-5 lines?
+  Is this Level 3 only? (Level 4 does NOT use
+  Type F.)
+  If activated by a Progression Framework unlock:
+  does the override avoid re-describing the
+  unlock condition or hidden truth?
+  If the override carries error corrections: are
+  they positively framed, and are they
+  for override-unique errors only, under 30
+  tokens?
+
+□ PRE-SPEECH CHECK (Type B with evolving chars)
+  If character can't speak at early stages:
+  - Communication method described at each stage?
+  - Each character's non-verbal UNIQUE vs. others?
+  - Emotional tells described at each stage?
+  - Signature tell progression noted?
+
+□ PARALLEL PROGRESSION CHECK (Type B)
+  If multiple characters have independent
+  contracts toward the same person:
+  - Is each contract written independently?
+  - Does each stage include rivalry awareness
+    (one sentence)?
+  - Is the comparative state in group dynamics
+    only (not duplicated in either contract)?
+  - Does neither contract describe the other
+    character's progression in detail?
+
+□ PROGRESSION FRAMEWORK INTEGRATION CHECK
+  (For locked platforms.)
+  If the contract supplement's stages trigger
+  card-level unlocks (memory seals, ability
+  unlocks, personality growth):
+  - Does the contract NOTE the trigger without
+    re-describing the full unlock?
+  - Does the card own the unlock mechanics
+    (Starting State / Hidden Truth / Unlock
+    Condition / Evolved State) while the contract
+    owns the bond progression?
+  - Is One Home Per Fact maintained across both
+    documents?
+  - Are growth frameworks referenced from the
+    persona entry, not rebuilt in the contract?
+  If the NPC persona entry (Type A) contains
+  progressable knowledge or abilities:
+  - Are unlock conditions SPECIFIC and DETECTABLE?
+  - Do evolved states describe BEHAVIOR?
+  - Is each progressable element in ONE home only?
+  If a Type F override activates due to a
+  progression unlock:
+  - Does the override document describe only the
+    replacement personality (not the unlock
+    condition or hidden truth)?
+  - Does the card's override check connect the
+    progression condition to the override document
+    in 3-5 lines?
+
+□ CASUAL SCENE TEST
+  If loaded during nothing-happening scene, does
+  entry give AI useful material? Or only matters
+  during specific events? If latter, are keys
+  specific enough to not load during casual?
+
+□ TRANSLATION GUIDE OWNERSHIP CHECK
+  If persona has general Translation Guide AND
+  contract has bond-specific guide — do they
+  cover different content with no overlap?
+  Both in arrow format (not markdown tables)?
+
+□ BACKSTORY FORMAT CHECK
+  Is backstory in bullet-point format on all
+  cards and persona entries?
+  Are narrative prose scenes in Lore lorebooks
+  (Type E) only?
+  Are card backstory entries event + consequence
+  format?
+
+□ INTELLIGENCE METRICS CHECK
+  If IQ/EQ scores appear anywhere in the
+  project, does the setting have an in-universe
+  testing system?
+  If no: Replace with behavioral descriptions
+  in Personality.
+
+□ MUTUAL PERCEPTION CHECK (Type C)
+  Are mutual perception entries included for
+  key pairings?
+  Do individual persona entries limit mutual
+  perception to 1-2 relationships only?
+  Does this group dynamics doc own the full
+  mutual perception map for all pairings?
+
+□ OWNERSHIP CHECK
+  Every relationship clearly belongs HERE and
+  not in another entry?
+  Every ability clearly belongs HERE and not in
+  persona entry?
+
+□ RELATIONSHIP COUNT CHECK
+  If persona entry has more than 4-6 relationship
+  entries, does a group dynamics lorebook exist?
+  If not, create one and trim persona entries to
+  one line each.

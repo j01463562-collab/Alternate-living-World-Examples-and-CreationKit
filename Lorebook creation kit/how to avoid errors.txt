@@ -1,0 +1,79 @@
+# Lorebook Safe-Authoring Rules (Janitor AI / SillyTavern)
+
+A short checklist for writing or generating lorebook entries so they don't crash
+the whole lorebook system. The crash happens when one entry contains a string
+that trips the server's text sanitizer or overflows its parser buffer — when that
+one entry fails, the backend stops building the prompt and **every** lorebook goes
+blank for that turn.
+
+The root cause is almost never file size or `{{user}}`. It's **long strings with
+no spaces.** Keep the rules below and you won't hit it.
+
+---
+
+## The 3 rules that actually matter
+
+**1. Never repeat the same character more than ~8 times in a row.**
+A scream like `AAAAAAAA...` (80+ letters) or `BOOOOOOMMMMM...` becomes one giant
+no-space token. That causes catastrophic regex backtracking / buffer overflow on
+the server.
+
+- Bad: `"AAAAAAAAAAAAAAAAAAAAAA...HHHHHHHHHHHHHHHHHH!"`
+- Good: `"AAAAAAAAHHHHHHHH!"` (still reads as a scream)
+- Also good: `[Subaru screams in agony]`
+
+**2. Never repeat the same word back-to-back with no spaces.**
+Petelgeuse-style ranting glued together makes the same kind of dangerous token.
+
+- Bad: `"Naive!Naive!Naive!Naive!Naive!Naive!Naive!Naive!"`
+- Good: `"Naive! Naive! Naive! Naive! Naive! ..."` (spaces between each)
+
+**3. Keep every "word" (run with no spaces) under ~45 characters.**
+This is the general version of rules 1 and 2. If any chunk of text has no space
+in it for 45+ characters — a long laugh (`hahahahaheheheh...`), a stutter, a
+mashed-together chant — break it up with spaces. Spaces are what let the parser
+chop the text safely.
+
+---
+
+## Things that are FINE (don't worry about these)
+
+- `{{user}}` anywhere, including inside `[brackets]`. It works as long as the rest
+  of the entry is clean.
+- Large entries. 70k–96k characters per entry imported fine; size was not the issue.
+- Normal punctuation, em dashes (—), ellipses (…), `[stage directions in brackets]`,
+  blockquotes, and `\n` line breaks.
+- Acronyms like `WHDAAA` — short runs of repeated letters are no problem.
+
+---
+
+## Things to avoid even though they didn't appear last time
+
+These are classic sanitizer-trippers worth keeping off your radar:
+
+- **Stray / double backslashes** before a quote, e.g. `\\\"`. A normal quote is
+  just `"`. Don't hand-escape quotes inside the visible text.
+- **Lone curly braces.** Use `{{user}}` (paired) or switch to `[brackets]` for
+  system notes. A single `{` or `}` floating in the text can break the parser.
+- **Hidden control characters** from copy-pasting between apps. If an entry acts
+  cursed for no visible reason, retype the suspect line by hand.
+
+---
+
+## If a lorebook is already broken
+
+Editing or emptying the bad entry often isn't enough — the server can keep a
+"poisoned" record tied to that lorebook's ID. To fully recover:
+
+1. Sanitize the text using the rules above.
+2. **Delete the entire lorebook** (don't just empty it) so the bad ID is gone.
+3. Create a **brand-new** lorebook and import the cleaned file into it.
+
+---
+
+## One-line version to paste into an LLM prompt
+
+> When writing lorebook entries: never repeat a character more than 8 times in a
+> row, never glue a word to itself without spaces, keep every no-space run under
+> 45 characters, use only paired `{{tags}}` or `[brackets]` (never a lone `{` or
+> `}`), and don't hand-escape quotes with backslashes.

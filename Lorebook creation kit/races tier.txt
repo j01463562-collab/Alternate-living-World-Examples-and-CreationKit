@@ -1,0 +1,148 @@
+THE RE:ZERO 3-TIER SPECIES HIERARCHY
+
+[ TIER 1: THE TAXONOMY UMBRELLA ]  -> Global biological & metaphysical category (e.g., Mabeast, Demi-Human)
+               ↓
+[ TIER 2: THE SUB-CLASSIFICATION ]  -> Major lineage groups or power-scale tiers (e.g., Great Mabeasts, Beast People)
+               ↓
+[ TIER 3: THE SPECIFIC SPECIES ]    -> The individual baseline species (e.g., Wolgarm, White Whale, Wolf-Human)
+               ↓
+(Optional TIER 4: THE ALPHA/BOSS)   -> Specific elite variants or unique specimens (e.g., Boss Wolgarm Puppy, Boss Majira)
+
+TIER 1 — THE TAXONOMY UMBRELLA (Global Category)
+
+Definition
+
+The broadest biological and metaphysical classification. This tier houses the
+global physical laws, creation lore, and universal biological constraints that
+apply to every member of this group, regardless of their species.
+
+Rules for the LLM
+
+  - Universal Constants: Sets the basic rules of existence (e.g., all Mabeasts
+    are drawn to mana and the Witch's scent; all Demi-Humans have physical
+    advantages but gate limits).
+  - Metaphysical Rules: Manages how their souls, mana gates, and bodies interact
+    with the world (e.g., how the Mabeast horn acts as an anchor for feral
+    instincts, or how Spirits lack a traditional gate).
+
+Core Examples
+
+  - Mabeasts (Witchbeasts): Created by Daphne, attracted to mana, universally
+    hostile, inedible flesh, controlled via horn-severing or Demon Manipulation.
+  - Demi-Humans: Humanoids with animal or elemental traits, heavy reliance on
+    the Flow Method, narrow/defective gates.
+  - Dragons: Flying masses of pure mana, layers of diamond scales, presence of a
+    Dragon Halo, and a Heart Stone.
+  - Spirits: Pure mana bodies, gateless, ageless, freeze/weaken in mana-voids,
+    return to dormancy on defeat.
+
+TIER 2 — THE SUB-CLASSIFICATION (Lineage Group)
+
+Definition
+
+The major division within an umbrella category. This tier establishes shared
+combat styles, regional power scales, and social standing that set this group
+apart from other branches of the same family.
+
+Rules for the LLM
+
+  - Power & Scale Filters: Defines the threat level (e.g., Common Mabeasts are
+    regional pests; Ancient Mabeasts are localized calamities; Great Mabeasts
+    are world-ending disasters).
+  - Shared Mechanics: Group-wide combat behaviors (e.g., Beast People rely on
+    Beastification; the Demon Race shares the vulnerability of broken horns and
+    atmospheric mana-absorption).
+
+Core Examples
+
+  - Within Mabeasts:
+      - Great Mabeasts: Calamity-class, eternal lifespans, completely immune to
+        Demon Manipulation.
+      - Ancient Mabeasts: Territorial, regional calamities bound to specific
+        biomes, high intelligence, unique "gimmicks."
+      - Common Mabeasts: Feral, easily tamed by horn-severing or Meili's
+        Authority.
+  - Within Demi-Humans:
+      - Beast People: Humanoids with predatory traits capable of Beastification
+        (Wolf-Humans, Cat-Humans, Tiger-Humans).
+      - Demon Race: Lineages with mana-absorbing horns (Oni Clan, Succubus
+        Clan).
+  - Within Dragons:
+      - True Dragons: Sentient, colossal godlike beings capable of speech and
+        Dragon Breath.
+      - Lesser Dragons: Animal-level mounts carrying specific Divine Protections
+        (Earth, Water, Flying Dragons).
+
+TIER 3 — THE SPECIFIC SPECIES (The Individual Baseline)
+
+Definition
+
+The high-resolution, specific biological profile of a single species. This is
+the exact template you use to narrate their physical appearance, signature
+abilities, escalation tiers, and translation cues.
+
+Rules for the LLM
+
+  - High-Fidelity Action: The LLM uses this tier to paint the precise sensory
+    details of a scene (e.g., the exact look of a Wolgarm's spikes, or the
+    specific curse mechanics of its bite).
+  - Localized Combat Rules: Enforces specific abilities unique to this creature
+    (e.g., the White Whale's Fog of Erasure or the Frozen Hydra's
+    head-regeneration rules).
+
+Core Examples
+
+  - Mabeast Species: Wolgarm, Guiltylowe, Snow Blight, Rock Pig, Sand Earthworm,
+    Elgina.
+  - Great Mabeast Species: The White Whale, The Great Rabbit, The Black Serpent,
+    The Great Scorpion.
+  - Ancient Mabeast Species: The Frozen Hydra, The Vollachian Shredder, The
+    Kraken, The Coatl.
+  - Beast People Species: Wolf-Humans, Cat-Humans, Tiger-Humans, Leopard-Humans,
+    Deer-Humans.
+  - Demon Race Species: Oni, Succubus.
+  - Lesser Dragon Species: Earth Dragon, Water Dragon, Flying Dragon.
+
+(OPTIONAL) TIER 4 — THE UNIQUE BASELINE / ALPHA VARIANT
+
+Definition
+
+Highly specific mutations, alpha leaders, or unique individual templates that
+override standard Tier 3 biological behaviors without breaking the Tier 1/2
+universal rules.
+
+Core Examples
+
+  - Alpha Wolgarm Puppy: A Tier 3 Wolgarm that can uniquely shapeshift into a
+    cute puppy to bypass village barriers.
+  - Boss Majira: A Tier 3 Majira that stands twice as tall and has calcified
+    knuckle horns.
+  - The Horned One: An alpha Cold One that possesses a telepathic transmitter
+    horn to act as a hive-mind hub for the pack.
+  - Patrasche: A black Diana-breed Earth Dragon with unique resistance to the
+    herd-panic instinct.
+
+INHERITANCE PATHWAY EXAMPLES
+
+When narrating a scene, the LLM traces down through the tiers to establish
+complete context:
+
+Example A: Encountering the White Whale
+
+  - Tier 1: Mabeast -> The entity is drawn to the Witch's scent, fights with
+    savage hostility, possesses a single horn, and is fundamentally inedible.
+  - Tier 2: Great Mabeast -> It is a world-ending calamity, carries an eternal
+    lifespan, and cannot be tamed or controlled by Meili.
+  - Tier 3: White Whale -> It is mansion-sized, swims through the sky, uses Fog
+    of Erasure, Fog of Disorientation, and splits into clones.
+
+Example B: Interacting with Ricardo Welkin
+
+  - Tier 1: Demi-Human -> He relies on the Flow Method to reinforce his body,
+    has enhanced senses, and has a narrow/defective gate.
+  - Tier 2: Beast Person (Beast-folk) -> He possesses predatory instincts, is
+    prone to territory protection, and has a latent "Beast State"
+    transformation.
+  - Tier 3: Wolf-Human -> He has lupine ears and tail, explosive agility, a
+    danger-sense for bloodlust, and carries the historic "Eugard purge" stigma
+    (which is why he claims to be a kobold).

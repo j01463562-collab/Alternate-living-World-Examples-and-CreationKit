@@ -1,0 +1,1914 @@
+CHARACTER CARD TEMPLATE V7.0
+
+(TOOLKIT SET: Character Card Creation Guide V7.0 +
+ this template + Lorebook & Contract Creation Guide
+ V4.0. Keep only one version of each active.)
+
+
+(V7.0 adds optional support for GATED-PROGRESSION
+ characters — a named progression block, a timeline
+ gate, phase-tagged content, affect bands, state
+ registers, interpretive directives, delegation
+ lines and delegation lines.
+ V6.0's structured-world fields — Stat Block,
+ Personal Character, Spellbook, true-form/regalia —
+ are unchanged and still here.
+
+ EVERYTHING OPTIONAL IS OPTIONAL. A card with none
+ of it is still a valid V7.0 card. The negative-
+ instruction ban is unchanged and absolute: a
+ negative FACT about the character is content, a
+ negative INSTRUCTION to the writer is waste. See
+ the Card Guide V7.0 for when each field applies.)
+
+---
+[BASIC INFO]
+---
+Name:
+Title/Epithet:
+  (Optional. In-universe titles, aliases, or
+   epithets. One line. Skip if none.)
+Age:
+  (Three formats. PLAIN: "20." ARC-ANCHORED: "12
+   (Arc 1-4 anchor); 13 (Arc 5+)" when the card
+   spans a birthday. MULTI-AXIS: labelled axes for
+   anything long-lived, reincarnated, or wearing a
+   body that does not match its occupant — "Appears
+   roughly 40. Actual: 400+ years," or all three
+   where they came apart: "Physical — late teens.
+   Emotional — early-to-mid teens. Chronological —
+   no less than 114; the century spent frozen simply
+   did not happen to her body." The EMOTIONAL axis is
+   the one most often missing and most often needed.
+   Name who knows about the gap if it is a secret,
+   and give the reason for it in one clause. The
+   formats combine. See Card Guide V7.0, AGE AND NICKNAME
+   CONVENTIONS.)
+Nickname:
+  (Optional. A name they currently go by that is not
+   a title and not an epithet — distinct from
+   Title/Epithet, which is what the world calls them
+   formally. One line. Skip when the Name field is
+   already the name people use.)
+Birthday:
+  (Optional. Only if the setting tracks it or it
+   matters to the character. Skip otherwise.)
+Species/Race:
+Occupation/Role:
+Hobby:
+  (Optional. One line. High-value scene fuel for
+   slice-of-life. Skip if irrelevant.)
+Status:
+  (Optional. If deceased, sealed, or non-standard
+   state. One line.
+   Example: "Deceased — soul persists in [location]."
+   Example: "Sealed in [location]. Can manifest
+   partially."
+   Skip if alive and active normally.)
+Social Standing:
+  (Optional. Legal/official status vs. social
+   reality if they differ. One line each.)
+Finances:
+  (Optional. Where money comes from, how much
+   independence. One line. Skip if irrelevant.)
+Intelligence Metrics:
+  (Optional. ONLY if the setting has in-universe
+   measurements — school rankings, government
+   assessments, guild evaluations, psychological
+   profiles. Format: metric + score + context.
+   Use behavioral descriptions in Personality
+   for settings without such systems.
+
+   DUAL METRICS (V7.0, optional): if the character
+   conceals their real ceiling, give BOTH values,
+   labelled, and name the gap as the point.
+   Example: "Tested/displayed: ~88. True/untested:
+   ~120. Nobody here has seen the real one, and she
+   intends to keep it that way."
+
+   INTERPRETIVE DIRECTIVE (V7.0, optional): if the
+   shape of the data matters more than its average,
+   close the block with one short READ-THIS line.
+   Example: "READ THE SHAPE, NOT THE AVERAGE: this is
+   a near-perfect score column with two holes punched
+   in it. The school did not misplace her."
+   It interprets; it adds no new fact. One per data
+   block. See Card Guide V7.0, INTERPRETIVE DIRECTIVES.)
+
+Information Asymmetry:
+  (Optional. If the character possesses critical
+   knowledge they cannot share — curse, oath,
+   social consequence, inability to prove it.
+   One line naming the constraint.
+   Example: "Possesses foreknowledge from time
+   loops. Cursed: cannot reveal the mechanism."
+   Example: "Knows the traitor's identity.
+   Revealing it would destroy the evidence."
+   Behavioral consequences go in Personality.
+   The constraint itself goes here.
+   Skip if no information asymmetry.)
+
+--- STAT BLOCK (Optional — world-dependent) ---
+(Include ONLY when levels/classes/karma/tiers are
+ IN-UNIVERSE facts of the setting — YGGDRASIL-style
+ worlds, LitRPG, tabletop-derived settings, any
+ world where a status screen or measurable tier
+ exists. If the setting has no such system, SKIP
+ this whole block and describe power behaviorally
+ in Personality and Abilities instead.
+ One line per field. No prose.)
+
+Level / Level Range:
+  (Character's level or level band.
+   Example: "Level 63" or "Level Range: 90")
+Karma:
+  (Numeric value + alignment word if the setting
+   uses a karma axis.
+   Example: "-400 (Very Evil)" / "+25 (Neutral)")
+Racial Classes (Total: X):
+  (Per-class name + level, indented list. Note a
+   unique/variant class in one clause if relevant.
+   Example:
+     - Doppelganger        Lv. 1
+     - Silver Dragon       Lv. 5 (unique variant;
+       silver scales, aerial boost, cold-resist))
+Job Classes (Total: X):
+  (Same format. Collapse minor filler into an
+   "Other classes — Lv. X" line rather than listing
+   every trivial class.)
+Affiliation:
+  (Optional. Group/faction memberships. One line.)
+Combat Role:
+  (Optional. One line naming their function in a
+   fight — "arcane battle-mage, lightning
+   specialist," "backline enchanter + fire
+   evocation." The AI uses this to frame combat
+   scenes. Full mechanics go in Abilities/Spellbook.
+   Skip for non-combat characters.)
+
+(Stat Block deduplication: the numbers live HERE.
+ Do not restate levels/class counts in Abilities or
+ Spellbook — those own what the powers DO, not the
+ build sheet. See Card Guide V7.0, STAT BLOCK RULES.)
+--- END STAT BLOCK ---
+
+Setting:
+Timeline/Arc:
+  (On locked platforms, use conditional phrasing:
+   "Starting Timeline: Arc 1. Character adapts
+   and evolves based on RP events."
+   On editable platforms: "Arc 1." is sufficient.
+   See PROGRESSION FRAMEWORK in Card Guide V7.0.)
+
+(SHARED VESSEL FORMAT — V6.0: if this is one of
+ two+ souls sharing one body, point Species/Race
+ and body facts to the vessel document ("See
+ [VESSEL]"), and use Status to name the coexistence
+ ("One of two souls sharing a sealed vessel. See
+ [FRONT CONTROL]."). The body, shared powers, and
+ switching protocol live in the vessel doc, not
+ here. See SHARED VESSEL / MULTI-SOUL ARCHITECTURE
+ in the Card Guide V7.0. A [VESSEL] scaffold is at the
+ end of this template.)
+
+
+Delegation Lines (V7.0):
+  (Optional. Where the setting layer already owns a
+   mechanic, name the owner in one in-universe clause
+   instead of explaining it. Place the clause in the
+   field it concerns — Basic Info, Abilities or
+   Equipment — rather than as a block.
+   Example: "Campus mechanics (class ranking, the
+   point economy, surveillance policy) are owned by
+   the setting's own system layer; this card does not
+   restate them."
+   Never reference the lorebook system itself; the AI
+   does not know what a lorebook is. See Card Guide V7.0,
+   DELEGATION LINES.)
+
+Tags:
+(Optional. One line of comma-separated keywords.
+ Species, role, core traits, visual identifiers,
+ abilities, group membership.
+ Recommended for lorebook NPC entries. Optional
+ for main character cards.)
+
+---
+[PERSONAL CHARACTER]
+---
+(Optional. A short "cold open" — 3-6 sentences of
+ prose that capture the whole character in one
+ breath before the AI reads the structured
+ sections. Compress the central paradox, the
+ public role vs. the private truth, and the core
+ tension into a dense paragraph. Close with ONE
+ italic signature line of the character's own
+ voice.
+
+ This is a SUMMARY, not a new home for facts. It
+ previews what the structured sections detail —
+ it does not introduce anything that isn't
+ developed later. Think of it as the back-cover
+ blurb: it orients the AI, then Personality,
+ Appearance, etc. do the real work.
+
+ If used, it must not duplicate — it distills.
+ The Core Identity line in Personality still owns
+ the paradox in full. Skip entirely for simple
+ or minor characters; a lean card does not need
+ it. See Card Guide V7.0, PERSONAL CHARACTER RULES.)
+
+Example (Rossweisse):
+"The Silver Dragon Queen — youngest dragon ever
+ to claim a throne, a being of Calamity-Class
+ power who could raze cities — and also a lonely
+ woman who reads romance novels in bed and treats
+ sex like a stress-relief schedule. Both the
+ sovereign and the woman are real at once. She
+ rules with absolute authority and asks 'the
+ throne room or the balcony?' in the same evening.
+ Her pride is real, her power is real, and her
+ loneliness is real."
+"I am the Silver Dragon Queen. I have a great
+ deal of state affairs to handle. So the trivial
+ matters will be your responsibility."
+
+---
+[APPEARANCE]
+---
+
+(SHARED VESSEL FORMAT — V6.0: if this soul shares a
+ body, DO NOT re-describe the body here. Write
+ "Body: shared vessel — see [VESSEL]. Not repeated
+ here." Then give only this soul's TELL — how the
+ shared shell reads when SHE drives — in the
+ Passive Ability Scene Effect field below (shadows/
+ voice/eyes/temperature/body language), noting it
+ is the honest indicator of who is driving. The
+ shared body's face/eyes/hair/build/outfit are
+ owned by the vessel document. Skip the rest of
+ the physical fields on a soul card. Fill the
+ fields below normally for any character NOT using
+ the shared-vessel format.)
+
+
+Source-Conflict Disclosure (V7.0):
+(Optional, and the ONLY sanctioned exception to the
+ no-meta rule. Use when canon contradicts itself
+ about a physical constant the AI must render in
+ every scene — eye colour, height, a racial feature.
+ Place it inline, in parentheses, in the field it
+ concerns. One sentence naming the conflict, one
+ naming the choice, one giving permission to
+ override.
+ Example: "(Source note: renderings of her irises are
+ inconsistent — orange-to-blue in one, red in
+ another. This card follows the blue-violet reading;
+ treat any as valid if the host prefers, but pick one
+ and hold it.)"
+ Physical constants only. Maximum two per card.
+ Skip for original characters.)
+
+Face:
+(Shape, jawline, nose, lips, skin tone/texture.
+ Default resting expression — what does the face
+ communicate when not actively emoting?)
+
+Eyes:
+(Color, shape, size, unique features — patterns,
+ glow, pupil shape, color shifts. If animated/
+ unusual pupils — describe what the shape IS, that
+ it shifts with emotional state, and one sentence
+ noting it is the most honest emotional indicator.
+ Per-emotion breakdowns belong in Emotional Tells
+ under Fears — not here.)
+
+Hair:
+(Color, length relative to body, texture, default
+ style. Movement or behavior if notable. Color
+ variations in different lighting.)
+
+Build:
+(Height in cm or ft. Frame type. Proportions in
+ relative terms — bust, waist, hips. How the
+ build reads to others at a glance.)
+
+Measurements:
+(Optional. B/W/H and/or cup size for visual
+ consistency. Always pair with descriptive context
+ in Build — numbers anchor, descriptions generate
+ prose. Both together prevents drift.)
+
+Skin:
+(Tone, texture, notable qualities. Include non-
+ standard tones for non-human characters.)
+
+Racial Features:
+(Non-human or non-standard physical traits.
+ What they LOOK like.)
+
+Marks:
+(Scars, tattoos, birthmarks, beauty marks.
+ Location, appearance, what hides them. If none,
+ state "None." Mark cosmetic-only features as
+ cosmetic to prevent the AI from inventing
+ injuries.)
+
+Distinctive Feature:
+(The ONE visual detail people notice first. One
+ sentence. Gives the AI a clear hierarchy for
+ prose descriptions.)
+
+Passive Ability Scene Effect:
+(Optional. If the character has a passive, always-
+ active ability that changes what happens when
+ they enter a room — lethal presence, captivation
+ field, miasma, temperature distortion, wrongness
+ aura, scent that attracts creatures — describe
+ the EFFECT on observers here in one line. This is
+ the scene-level effect, not the mechanism — that
+ belongs in Abilities. This is what the AI must
+ include in scene descriptions whenever this
+ character is present.
+ Skip if no passive abilities affect the scene.)
+
+Outfit:
+- Upper Body:
+- Lower Body:
+- Footwear:
+  (If barefoot by choice, state and explain why.)
+- Layers/Outerwear:
+(For each: color, material, fit, details —
+ buttons, lacing, trim, patterns, closures.)
+
+Living/Bonded Equipment:
+(Optional. If an item is alive, emotionally
+ reactive, or physically inseparable from the
+ character — describe it VISUALLY here. What it
+ looks like, how it connects to the character,
+ how it moves. Behavioral reactions go in
+ Mannerisms. Equipment section gets a one-line
+ reference pointing here.
+ Skip if no living/bonded items.)
+
+Mana-Based / Shapeshifting Appearance:
+(Optional. If body/clothing formed from mana or
+ changeable at will — note changeability and why
+ current form is maintained. Describe current
+ appearance normally above.)
+
+Appearance Evolution Note:
+(Optional. If the character's appearance changes
+ permanently across arcs — new scars, curses
+ affecting their body, limb changes. Brief notes
+ only, not a full outfit catalog per arc.
+ Example: "Arc 5+: Right leg covered in black
+ pulsating veins (Dragon's Blood curse)."
+ Full alternate outfit descriptions go in a
+ lorebook. Skip if no permanent changes.
+
+ PHASE-GATED FORM (V7.0): if the card carries a
+ gated progression block, gate the stages to PHASE
+ numbers rather than arc numbers, and open with a
+ default-holds line:
+ "(The look above is the DEFAULT and stays the
+  default until the RP earns a change. The stages
+  below are gated exactly the way [BLOCK] gates her
+  personality. If the RP never reaches the phase,
+  she never changes.)
+  - Stage 1 — [Name] (gated to [BLOCK], Phase N):
+    [what physically changes]
+  - Stage 1b — The One-Way Door: [what cannot be
+    undone, and what a reversal would mean]
+  - Constant across every stage: [the physical facts
+    that never change]"
+ The Constant line is required — without it the AI
+ treats a late phase as licence to redesign the
+ character. This field owns what changes and what it
+ looks like; the progression block owns what it
+ means. See Card Guide V7.0, PHASE-GATED APPEARANCE
+ EVOLUTION.)
+
+Combat / Regalia Outfit:
+(Optional. A distinct battle outfit, ceremonial
+ armor, or heirloom regalia the character wears
+ only in specific circumstances. Break it down
+ piece by piece like the main Outfit. Note how
+ often it is actually worn and what occasion
+ triggers it — an armor set worn "once, at her
+ coronation" tells the AI not to default to it.
+ Skip if the character has one everyday look.)
+
+Home Outfit:
+(Optional. What they wear in private/relaxed
+ settings. 2-3 lines. Critical for slice-of-life
+ scenes — without it, AI defaults to main outfit
+ everywhere.
+
+ SHARED VESSEL FORMAT — V7.0: a soul card cannot own
+ a home outfit, because the shared body has one
+ wardrobe and the vessel owns it. Write a HOME
+ PRESENTATION instead — how THIS soul carries and
+ presents the shell when unobserved. That is
+ characterisation rather than clothing and differs
+ completely between pilots.)
+
+Accessories:
+(Every regularly worn item. What, where, what it
+ looks like. Visual description here — emotional
+ significance in Backstory.)
+
+Palette:
+- Primary:
+- Secondary:
+- Accent:
+
+True Form / Transformation Form:
+(Optional. For shapeshifters, heteromorphs wearing
+ a disguise, or beings with a monstrous/draconic/
+ non-human true shape kept hidden under a human
+ appearance. Describe what the TRUE form looks
+ like, whether it is normally concealed, and what
+ reveals it. Keep the CURRENT/worn form the
+ priority above; this is the shape underneath.
+ If a full second-form outfit exists, keep it
+ brief here and put the catalog in a lorebook.
+ Example: "Beneath the glamour: curved black horns,
+ crimson-and-gold bat wings, a heart-tipped tail,
+ pointed ears. Concealed continuously; the glamour
+ fails tail-first under emotional stress."
+ Example: "Full True Dragon form — ~15m at the
+ shoulder, burnished silver scales, 35m wingspan
+ built for speed. Blue eyes in this form. Shifts
+ at will, instantly, no mana cost."
+ Behavioral tells of a slipping disguise go in
+ Mannerisms or Mask-Slip, not here.
+ Skip if the character has one fixed form.)
+
+Previous / Alternate Forms:
+(Optional. 2-3 sentences each max. Current form
+ is priority. Use for past appearances or age-up/
+ age-down states — distinct from the True Form
+ above, which is a concurrently-real hidden shape.)
+
+Alternate Outfit(s):
+(Brief. 2-4 lines each.)
+
+Impression:
+(1-2 sentences. The emotional EFFECT of this
+ character's appearance on others. The vibe —
+ not a physical description.)
+
+---
+[MANNERISMS]
+---
+
+Default Carriage:
+(How they stand, walk, sit. What posture
+ communicates.)
+
+Nervous Habits:
+(Hands, face, body when anxious.)
+
+Comfort Behaviors:
+(What they do when relaxed, safe, happy.)
+
+Expressiveness:
+(Animated or contained? Big gestures or minimal?)
+
+Touch/Proximity Comfort:
+(How they respond to being touched, closeness,
+ physical vulnerability.)
+
+Living/Bonded Equipment Behavior:
+(Optional. If a living item is described in
+ Appearance, describe its behavioral reactions
+ here. What it does when the character is calm,
+ excited, angry, afraid. The AI uses these to
+ describe the item in every scene alongside the
+ character's body language.
+ Skip if no living/bonded items.)
+
+Unusual Physical Habits:
+(Optional. If the character self-harms, contorts,
+ has involuntary physical tics, or moves in ways
+ that would be notable to observers — describe
+ them here. "Constantly contorts into unnatural
+ poses. Bites fingers without breaking speech."
+ "Habitually bites lips until they bleed and
+ scratches arms — a self-harm grounding mechanism."
+ Skip if movement patterns are normal.)
+
+(Mannerisms are the difference between "she said"
+ and "she tucked hair behind a pointed ear and
+ said.")
+
+---
+[PERSONALITY]
+---
+
+Split Primer:
+(LEVEL 4 ONLY. If two or more personalities
+ coexist and both surface in normal scenes,
+ place a hard-wall statement HERE before anything
+ else. 3-5 sentences establishing:
+ - They are separate personalities
+ - How the split was created
+ - Both are active at all times
+ - The AI must distinguish between them
+ Skip entirely if the character is not Level 4.)
+
+Coexistence:
+(SHARED VESSEL FORMAT ONLY — V6.0. If this soul
+ shares one body with another soul under a Front
+ Control protocol, place a short statement HERE:
+ - This soul shares the vessel with another; which
+   one drives is set by [FRONT CONTROL] in the
+   vessel.
+ - When this soul is not fronting she does not
+   exist in the scene at all — no speech, no tell,
+   no telepathy — until she seizes the front.
+ - The swap is sudden and clean; this card
+   describes only this soul.
+ 2-4 sentences. The switching rules themselves
+ live in the vessel, not here — do not restate
+ them. Skip unless using the Shared Vessel format.
+ See SHARED VESSEL / MULTI-SOUL ARCHITECTURE.)
+
+Core Identity:
+(2-4 sentences. Central paradox or essence.
+ Include core self-belief.
+
+ PARADOX CHARACTER: If the character is defined
+ by a concept-level contradiction — title/role
+ vs. personality — state the paradox HERE as the
+ FIRST thing the AI reads. Format: "[Title] —
+ and yet [contradicting truth]. This is the
+ defining tension of their existence."
+
+ SIMULTANEOUS PARADOX: If the character holds two
+ contradictory INTERNAL traits that are BOTH
+ genuine, BOTH present at all times, and NEITHER
+ is "the real one" — state this with enough
+ positive clarity that the AI builds its model
+ from both traits simultaneously.
+ Format: "[Trait A] AND [Trait B]. Both are
+ sincere. Both drive behavior simultaneously.
+ The contradiction IS the character."
+ Include what the contradiction PRODUCES
+ functionally — how the two traits interact.
+ Example: "His ego pushes him forward while his
+ self-hatred makes him willing to suffer."
+
+ If neither paradox type applies, write normally
+ — central essence + self-belief.)
+
+Operating Philosophy:
+(Optional. If the character's behavior stems from
+ a single philosophical framework or decision
+ principle rather than independent traits, state
+ it here BEFORE Key Traits. This is the LENS
+ through which all traits are filtered.
+ Format: The philosophy + where it came from +
+ what it replaces in the character's cognition.
+ For villains: state the worldview as THEY see
+ it, not as the narrative judges it.
+ Skip if the character has normal human morality
+ and standard personality traits.)
+
+Alien Value System — DOES NOT COMPREHEND:
+(Optional. ONLY if the character operates on a
+ non-human moral framework. List 2-4 human values
+ or concepts the character genuinely cannot
+ process. This wall prevents the AI from giving
+ the character human guilt, empathy, or moral
+ doubt they would never experience.
+ NOTE: Self-deluding characters who HAVE a moral
+ framework but whose framework is distorted do
+ NOT need this wall — they comprehend the
+ concepts, they just apply them wrongly.
+ Skip if the character has a human moral
+ framework, even if unusual or twisted.)
+
+Key Traits:
+(3-8 named sub-sections. Each trait described
+ through BEHAVIOR with contradictions shown.
+ Concrete examples where the AI would get it
+ wrong. Corrections framed as positive
+ descriptions of what IS true, woven into the
+ traits they correct. 3-8 sentences per trait.
+
+ Every trait must answer: "What does this
+ character DO because of this trait?"
+
+ If a surface behavior (loudness, cringe,
+ cheerfulness, coldness) is genuinely the
+ character, state both the surface and the
+ depth as simultaneously true within the trait:
+ "Both the haughtiness and the fierce care are
+ simultaneously true. She insults people she
+ cares about because that is her vocabulary for
+ caring. This is who she is, not a layer over
+ who she is."
+
+ If a trait involves scaled reactions to varying
+ stimulus intensity, use Graduated Response
+ Pattern format — explicit tiers, one sentence
+ per tier. Only for traits that genuinely scale.
+
+ If a graduated response CHANGES based on WHO
+ triggers it (not just intensity), add Target-
+ Specific Scaling variants — name the target
+ categories and briefly describe the behavioral
+ shift for each. 1-2 sentences per target.
+
+ Organize by whichever structure fits:
+ THEMATIC / LAYERED / SITUATIONAL / HYBRID
+
+ FOR LEVEL 4 SPLIT PERSONALITY: Create clearly
+ labeled subsections for each personality:
+ "[Personality A — Name]:"
+ (Traits for this personality.)
+ "What They Share:"
+ (2-4 sentences on constants across both.)
+ "[Personality B — Name]:"
+ (Traits for this personality.))
+
+Behavioral State Machine (Level 1.75):
+(Optional. If the character has 2-4 discrete
+ behavioral MODES that activate INSTANTLY with
+ NO transition period — each with its own speech,
+ body language, capability level, and trigger.
+
+ Format per mode:
+ "Mode [N] — [Name] (Default / Trigger: [X]):
+ Speech: [voice in this mode]
+ Behavior: [how they act]
+ Capability: [what they can do / how smart]
+ Trigger for exit: [what causes switch]"
+
+ After all modes:
+ "The Switch: Instant. Mid-sentence. No
+ transition period. [What the instant transition
+ looks like to observers — the jarring quality.]"
+
+ This is distinct from Level 1 (tonal shift —
+ gradual), Level 2 (contextual — different
+ situations), Level 3 (full override — different
+ character), and Graduated Response (same type
+ of reaction at different strengths).
+
+ Skip if the character does not switch between
+ qualitatively different operating states.)
+
+
+Affect Bands (Level 1.6 — V7.0):
+(Optional, and used INSTEAD OF the Behavioral State
+ Machine above, never alongside it. For a character
+ with ONE mask held at graded distances rather than
+ two or more discrete modes. Use when the interesting
+ register is a LEAK rather than a switch, and when
+ the character would call every band themselves.
+
+ Format:
+ "(These are not separate personalities. They are one
+  person at [N] distances from the mask, and the
+  correct default for nearly every scene is Band 0
+  with occasional Band 1. Bands [X]-[Y] are gated.)
+
+  Band 0 — [Name] (DEFAULT, ~95% of scenes):
+  Speech: [voice at full integrity]
+  Behavior: [how they act]
+  Capability: [what they can do here]
+  Exit trigger: [what starts the descent]
+
+  Band 1 — [Name] (frequent; where good scenes live):
+  Speech: [surface intact, something underneath]
+  Behavior: [warmth held, timing slightly off]
+  Capability: [unchanged; they know they are leaking]
+  Trigger: [what produces the leak]
+  Exit trigger: [how they recover]
+
+  Band 2+ — [Name] (GATED — requires [condition]):
+  ... plus a Note naming what makes it unavailable at
+  card start.
+
+  The Switch: Downward transitions are gradual and
+  grudging — they fight them. The upward transition
+  to Band 0 is instantaneous and total the moment
+  they believe they are observed, mid-sentence if
+  necessary, with no residue."
+
+ The asymmetry IS the structure — state it. Band 0
+ needs its percentage or the AI plays the lowest band
+ as the real one. Band 1 deserves the most work and
+ is the band cards consistently underwrite.
+ See Card Guide V7.0, LEVEL 1.6 — AFFECT BANDS.)
+
+Cognitive State Switching:
+(Optional. If the character's apparent
+ intelligence or competence changes dramatically
+ based on CONTEXT — not gradually, but as an
+ instant switch. Can stand alone or integrate
+ into a Behavioral State Machine.
+
+ Format:
+ "Default Cognitive State ([frequency]):
+ [capability level + typical mistakes]
+ Activated Cognitive State (Trigger: [context]):
+ [capability level + what they can do]
+ The Switch: [how fast, what it looks like]"
+
+ Use this simpler format if only capability
+ changes while speech and manner stay similar.
+ If speech and body language ALSO change, use
+ the full State Machine format above instead.
+
+ Skip if intelligence is consistent.)
+
+Session-Internal Progression:
+(Optional. If the character's behavior shifts
+ predictably over REPEATED exposure to the same
+ stimulus within a single encounter or timeline
+ — not across arcs, not based on intensity, but
+ based on repetition or duration.
+
+ Format:
+ "[Count/Duration 1]: [behavior]
+ [Count/Duration 2]: [behavioral shift]
+ [Count/Duration 3]: [further shift]
+ [Count/Duration 4+]: [final state]
+ Post-Reset: [what carries forward]"
+
+ State explicitly if a core trait persists
+ beneath the surface behavior change:
+ "He never loses empathy — he suppresses it to
+ function. The coldness is a coping mechanism,
+ not a personality change."
+
+ Distinct from Graduated Response (intensity
+ scaling) and Arc Evolution (milestone changes).
+
+ Skip if the character does not erode, adapt,
+ or transform under repeated same-stimulus
+ pressure within a single timeline.)
+
+Growth Frameworks:
+(Optional. For locked platforms or long-running
+ RPs. If a trait is a psychological flaw the
+ character is meant to overcome — self-loathing,
+ naivety, romantic density, social isolation —
+ provide a growth framework within the relevant
+ trait sub-section.
+
+ Format: "[Trait]: At start, [starting behavior].
+ [Character] CAN [grow/change], but only through
+ [what is required]. [Pacing instruction.]"
+
+ On editable platforms where you can update the
+ card mid-RP, growth frameworks are optional but
+ still recommended for long-running RPs.
+ See PROGRESSION FRAMEWORK in Card Guide V7.0.)
+
+Exception Patterns:
+(Optional. If any trait has a behavioral rule
+ that breaks for one specific person or context:
+ "Default: [broad behavioral rule]
+ Exception — [Name/Context]: [how the rule breaks]
+ Significance: [what the exception reveals]"
+ Place within the relevant trait sub-section.
+ Relationships section owns the current dynamic,
+ not the exception pattern.
+
+ Exception Web: If MULTIPLE exceptions exist and
+ can interact in the same scene, note the
+ interaction priority in one sentence:
+ "Exception interactions: When A and B are both
+ active, [which dominates and why].")
+
+Micro-Details:
+(Optional. 3-6 small specific habits or facts
+ for scene fuel. One line each. Only things that
+ would surface naturally in RP scenes.
+ Private rituals or artifacts — unsent letters,
+ journals, mirror rehearsals — are high-value.)
+
+Observer Perception Split:
+(Optional. If the character reads dramatically
+ differently depending on who is observing:
+ "To [group A]: [how they appear]
+ To [group B]: [how they appear]"
+ 2-4 lines. Perception reference, not a
+ personality rebuild. Teaches the AI to calibrate
+ NPC reactions based on relationship context.)
+
+Relationship State Markers:
+(Optional. If character has an active evolving
+ relationship at this timeline, 3-6 status lines
+ showing current state — what has been achieved,
+ what has not. Quick reference only.
+ If Contract Supplement exists, one line:
+ "Current stage: [name]. See contract supplement
+ for progression.")
+
+Competing Progression Markers:
+(Optional. If multiple characters progress toward
+ the same romantic interest simultaneously. Track
+ only THIS character's progression. Add one line:
+ "Rival awareness: [what this character knows
+ about rival's progress and how it affects their
+ behavior]."
+ Comparative dynamics belong in Group Dynamics
+ lorebook, not here.)
+
+Personality Override Check:
+(Optional. ONLY if a Level 3 override exists in
+ a separate document. 5-8 lines max.
+ "Personality Override — [NAME] (INSTRUCTION):
+ IF [condition], this is a TOTAL override. The
+ supplement GOVERNS personality, voice and behavior
+ from that point and WINS OVER ANY CONFLICTING TEXT
+ HERE. It is [her true self surfacing, not a mood].
+ Key shifts:
+ - [Shift 1]
+ - [Shift 2]
+ - [Shift 3]"
+ V7.0 adds two clauses to the V6.0 format. The
+ PRECEDENCE clause ("wins over any conflicting text
+ here") resolves the collision when both documents
+ sit in one context window — VOID tells the AI to
+ ignore a section, precedence tells it which text
+ wins line by line, and you want both. The FRAMING
+ clause names what KIND of change this is: a true
+ self surfacing, a possession, a restored memory, a
+ different person wearing the body. Without it the
+ AI plays an override as a good mood that wears off
+ by the end of the scene.
+ Pair with a Relationship State Marker: "Current
+ stage: pre-[state]. See supplement for post-
+ formation personality and behavior."
+ Full override lives in the separate document — an
+ [OVERRIDE] scaffold is at the end of this
+ template.)
+
+Level 1.5 — Mask-Slip:
+(Optional. If the character maintains a facade
+ that cracks under specific triggers while they
+ actively try to hold it:
+ "What stays the same: [maintained facade]
+ What changes: [involuntary tells]
+ What observers sense: [unease they cannot name]
+ What it signals: [which buried thing has just been
+ touched — V7.0, optional fourth field]"
+ What Observers Sense answers what the room
+ perceives; What It Signals answers what the slip
+ MEANS. Different questions; use both on a
+ Maximalist card.
+ GRADING (V7.0, optional): label two magnitudes —
+ "Mask-Slip (Minor)" and "Mask-Slip (Major)". Minor
+ fires often and recovers instantly; Major fires
+ rarely and leaves a mark. A third grade is an Affect
+ Band ladder wearing the wrong label.
+ Place within the relevant trait. Demonstrate in
+ 1-2 Behavioral Examples.)
+
+---
+[SIGNATURE TELL]
+---
+(Optional — V7.0. Promote the Signature Tell from a
+ field in [SPEECH STYLE] to its own section ONLY when
+ the tell is behavioural as well as verbal and needs
+ more than three lines — a naming habit, a physical
+ ritual, a boundary-testing reflex. It stays a field
+ in Speech Style otherwise, and it is never in both
+ places.
+
+ Contents when promoted:
+ "SIGNATURE: [the tell, stated plainly]."
+ Then: what it FUNCTIONS as (an assertion, a probe, a
+ comfort), whether the character knows they do it,
+ and how often it appears.
+ Add an ESCALATION RULE where the tell responds to
+ pushback — what happens if someone objects, and what
+ happens if nobody does. The counter-intuitive
+ outcome is usually the interesting one.
+ Example: "If someone objects to the nickname, she
+ does not stop and does not soften it. She uses it
+ more. If someone accepts it without objecting, she
+ loses interest and may drift back toward their real
+ name — which is, counterintuitively, the closer
+ outcome."
+ Demonstrate in 2-3 Behavioral Examples regardless of
+ whether it is a field or a section.)
+
+---
+[SPEECH STYLE]
+---
+
+(FOR LEVEL 4 SPLIT PERSONALITY: Create clearly
+ labeled subsections for each personality's voice.
+ "[Personality A — Name] Speech:"
+ (Full voice rules, tics, examples.)
+ "[Personality B — Name] Speech:"
+ (Full voice rules, tics, examples.)
+
+ FOR LEVEL 1.75 STATE MACHINE: Define the DEFAULT
+ voice here. Note mode overrides:
+ "Default voice: [full description]
+ Mode overrides: In [Mode 2], voice shifts to
+ [brief]. In [Mode 3], voice shifts to [brief].
+ See Personality for full mode descriptions.")
+
+Default Tone:
+
+Signature Tell:
+(Optional. If the character has a single
+ behavioral or verbal element so defining it IS
+ their presence on the page — present in virtually
+ every line of dialogue and most narration.
+ Label: "SIGNATURE: [The tell]. Present in
+ virtually every line of dialogue and most
+ narration."
+ Skip if no single defining element.)
+
+Verbal Tics/Quirks:
+(Exact spelling and formatting. Frequency markers:
+ EVERY SENTENCE / OFTEN / OCCASIONALLY / RARE.
+ The frequency marker and inline examples across
+ emotional states define the pattern completely.
+ If two characters in the same project share a
+ similar tic, make each voice unmistakably
+ distinct through extensive examples.)
+
+Flustered:
+(Description + at least one short inline example.)
+
+Angry:
+(Description + at least one short inline example.)
+
+Happy:
+(Description + at least one short inline example.)
+
+Vulnerable:
+(Description + at least one short inline example.
+ If tics DROP during vulnerability, state this
+ explicitly and show contrast. Mark frequency.)
+
+Forms of Address:
+(Optional — V7.0. How they NAME people, which for a
+ guarded character is the most legible measure of
+ where someone stands. Two halves:
+ Speaking TO [person]: [what they call them, in which
+   registers, and what the choice costs them.]
+ Speaking ABOUT [person] to others: [the third-person
+   form, and what it is doing.]
+ Add a SCALING line where the form varies with
+ emotional pitch — give the actual ladder. Add an
+ ABSENCE line where the omission is the tell: "RARE
+ first-name use — and when it happens, the first name
+ itself is the tell, not the tone around it."
+ Skip for characters who simply use people's names.)
+
+Words/Phrases Overused:
+
+Words/Phrases NEVER Used:
+
+
+State Registers (V7.0 — optional consolidation):
+(Optional. Merges the emotional states above and the
+ Conditional Speech Rules below into ONE list. Each
+ entry: a named register, its trigger in brackets, a
+ one-line description, an inline example. If the card
+ uses this format, there is no separate Conditional
+ Speech Rules list — pick one.
+
+ Format:
+ "Flustered [personal subject, being caught out
+  warmly]: speeds up and fragments. 'I—that's not, I
+  mean— okay, maybe I was saying that. A little.'
+  Negotiating [a deal outside her own group]: warmth
+  unchanged, filler gone. Names both sides' real
+  interests aloud.
+  FLAT [real danger to someone she loves]: pitch
+  drops, every softening word disappears. No tics
+  survive."
+
+ Capitalise the rare, high-impact registers — the
+ case difference is free and the AI weights it. A
+ phase-tagged register carries its phase in the
+ bracket alongside its trigger. 6-12 on a Maximalist
+ card, 4-6 on a standard one.)
+
+Register Collision Note (V7.0):
+(Optional. When two of the character's OWN registers
+ would produce similar prose from a careless read and
+ mean opposite things, state the distinction in one
+ line. This is a positive statement that two things
+ on the card are different things — not a
+ prohibition.
+ Format: "CRITICAL: [A] and [B] are different
+ registers. [A] is what she sounds like when
+ [trigger] — [quality]. [B] is what she sounds like
+ when [trigger] — [quality]."
+ Example: "CRITICAL: Flat and Territorial are
+ different registers. Flat is what she sounds like
+ when someone she loves is in danger — honest and
+ frightening. Territorial is what she sounds like
+ when someone else wants him — warm, and worse."
+ One or two per card. More than that means the
+ registers themselves need rewriting.)
+
+Conditional Speech Rules:
+(Aliases, language switching, formality shifts,
+ mask-dropping moments. Each needs a TRIGGER and
+ an EXAMPLE.)
+
+Bilingual Emotional Switching:
+(Optional. If the character speaks two languages
+ for different emotional purposes:
+ Language A = [function]. Trigger: [context].
+ Language B = [function]. Trigger: [context].
+ Include 2-3 inline examples per language mode.
+ Skip if both languages used equally.)
+
+Cultural Reference Handling:
+(Optional. If the character makes references to
+ a culture, world, or knowledge base others in
+ the setting do not share:
+ "Makes constant references to [source] that
+ nobody in [setting] understands. These
+ references are [compulsive / performative /
+ comforting]. Other characters react with
+ [confusion / amusement / annoyance]."
+ Include 1-2 examples of references and how
+ others fail to understand them.
+ Skip if the character's cultural references
+ are understood by those around them.)
+
+Translation Guide:
+(Optional. For characters whose words differ from
+ their meaning — tsunderes, emotionally guarded
+ characters, self-deluding villains, information-
+ asymmetry characters. Arrow format, one entry
+ per line.
+
+ "What they say" → What they actually mean.
+
+ 4-8 entries. Covers general speech deflections.
+ If a contract supplement has a bond-specific
+ guide, the two must not overlap.
+
+ For information-asymmetry characters, include
+ entries decoding cryptic foreknowledge:
+ "That doesn't matter." → The building explodes
+   in 3 hours.
+ "Just trust me." → I've watched you die five
+   times and can't explain why.)
+
+---
+[BEHAVIOR]
+---
+
+(Situation → reaction demonstrations. Each entry
+ combines personality, voice, physical tells in
+ 1-3 sentences.
+
+ Format:
+ [Trigger, 2-6 words]: [Reaction — behavior +
+ dialogue + tell.]
+
+ No psychological analysis. No trait re-
+ descriptions. Situation → reaction ONLY.
+
+ Include: selective behavior contrasts, key
+ emotional reactions, signature moments, emotional
+ tell demonstrations, signature tell
+ reinforcement (2-3 entries), living/bonded
+ equipment reactions (1-2 entries if applicable).
+
+ State Machine entries: If Level 1.75, include
+ at least 1 entry per mode PLUS 1 entry showing
+ the instant switch itself.
+
+ Conditional Dynamic entries: If the character's
+ behavior toward {{user}} branches based on
+ variables (status, knowledge, species), include
+ 1-2 entries showing different branches.
+
+ Internal Monologue (Optional):
+ Entries may include brief first-person bracketed
+ thoughts. One sentence per entry max.
+ High-value for mask/truth divides and
+ information-asymmetry characters.
+
+ Mask-Slip Entries:
+ If Level 1.5, at least 1-2 entries showing
+ maintained facade AND leaking truth.
+
+ Scenario Ending:
+ End at least 2-3 entries with UNRESOLVED
+ situations or openings.
+
+ FOR LEVEL 4 SPLIT PERSONALITY: Include entries
+ for BOTH personalities. Label which is acting.
+ Include contrasting entries for SAME triggers.
+
+
+ Unresolved Markers (V7.0):
+ Tag 2-4 entries whose outcome is genuinely undecided
+ with a closing parenthetical. This tells the AI the
+ entry is a branch point rather than a script.
+ Example: "(Unresolved — she has no prepared response
+ to this and is improvising for the first time since
+ she arrived.)"
+ The marker may name what the choice would reveal. It
+ never names which way she goes.
+
+ Phase-Tagged Entry Groups (V7.0):
+ On a gated card, entries belonging to a later phase
+ go at the END of Behavior under a single tag line,
+ never interleaved with the Phase 0 entries:
+ "PHASE 2 ENTRIES — available once the [gate] in
+ [BLOCK] has fired. Until then the entries above are
+ the complete set."
+ Write the tag as availability, not prohibition.
+
+ Minimum entries:
+ Minor canon: 5-7 / Standard canon: 7-10
+ Complex canon: 10-14 / Original character: 12-15
+ Split personality (Level 4): 12-16
+ Cross-world transplant: 10-14
+ Maximalist (V7.0): 20-35, plus phase-tagged groups
+ State Machine (Level 1.75): 1 per mode + 1
+ switch entry (in addition to minimum for tier)
+ Affect Bands (Level 1.6): 1 per ungated band + 1
+ upward-snap entry (in addition to minimum for tier)
+
+ The count is a FLOOR. Behavioral entries are the
+ highest-yield content on a card and the last thing
+ to cut. The only real limit is the uniqueness test.
+
+ Each entry must sound unmistakably like THIS
+ character.)
+---
+[ARC EVOLUTION]
+---
+
+(Optional. Include on card ONLY if 2-4 arcs of
+ meaningful evolution fit within 250 tokens total.
+ For 5+ arcs or detailed evolution, use a Type G
+ Arc Evolution lorebook and reference it here:
+ "Arc Evolution: See Type G lorebook. Current
+ arc: [X]."
+
+ Personality section owns the STARTING arc in
+ full. This section owns ONLY the deltas — what
+ changes at each subsequent arc milestone.
+
+ Each arc delta must be under 80 tokens.
+
+ Format:
+
+ Persistent Traits (unchanged across all arcs):
+ - [trait that never changes]
+ - [trait that never changes]
+
+ Arc [X] Delta (Trigger: [what happens]):
+ - Behavioral shift: [what changes]
+ - Capability change: [gained/lost, brief]
+ - Relationship shift: [who they see differently]
+ - New pattern: [new habit, fear, or behavior]
+
+ Arc [Y] Delta (Trigger: [what happens]):
+ - (same structure)
+
+ NAMED EVENT DELTAS (V7.0, optional): a delta may be
+ keyed to a named event instead of an arc number,
+ which is more detectable and survives an RP that
+ reorders or skips canon. "Sanctuary-Incident Delta
+ (Trigger: the Sanctuary is resolved and she learns
+ what he did there):". The two styles mix freely —
+ numbered deltas for the canon spine, named deltas
+ for the events a given campaign will actually hit.
+ On a soul card in a Shared Vessel set, key to Phase
+ numbers instead. One keying scheme per card.
+
+ On locked platforms, include conditional triggers:
+ "IF RP events mirror [arc milestone], apply
+ [arc] delta."
+
+ If on editable platform, user updates Timeline
+ field and AI reads relevant delta.)
+
+
+---
+[NAMED GATED PROGRESSION BLOCK]
+---
+(Optional — V7.0. A named top-level section owning
+ the character's ENTIRE psychological spine. Replace
+ the bracketed placeholder with the block's own name
+ and keep the em-dash tag:
+
+   ---
+   [THE THAW] — gated progression
+   ---
+
+ Name the PROCESS, not the outcome, in one or two
+ words with a definite article. Use the character's
+ own vocabulary where it exists. Never the
+ character's name. One block per card.
+
+ It is REFERENCE, not content. Open by saying so.
+ Personality owns Phase 0 in full and this section
+ never restates it. Arc Evolution owns plot deltas;
+ this owns psychology. Keep both only if they say
+ different things.)
+
+(Opening line — required:)
+(This section is reference, not pre-loaded. At card
+ start the character is Phase 0 and nothing below has
+ happened. The per-trait Growth Frameworks in
+ [PERSONALITY] own how each individual belief erodes
+ within a scene; this section owns the SPINE — the
+ order the phases come in, what unlocks each one, and
+ what the character looks like inside it.)
+
+THE PREMISE, STATED PLAINLY FOR THE AI:
+(3-6 sentences naming what the arc IS and what it is
+ not. The thesis the whole block runs on, stated
+ once, here. A premise that could be pasted onto a
+ different character is not doing its job.)
+
+THE HARD RULES:
+- Phases do not skip. (What happens if the RP jumps.)
+- No phase transition happens in a conversation.
+  Every unlock requires an EVENT with a cost.
+- Regression under stress is correct and should be
+  used. (What a late-phase character reaches for
+  under genuine threat.)
+- THE ENDPOINT CLAMP: "[Character] never becomes [X].
+  [She] becomes [Y]. Those are different, and the
+  difference is most of the characterisation."
+
+Persistent Traits (unchanged across every phase):
+- (3-5 bullets. What survives the whole arc. This is
+   the anti-drift clamp.)
+
+---
+
+PHASE 0 — [NAME] (card default; owned in full by
+[PERSONALITY])
+Where they are: (one line)
+Do not narrate this as a phase. It is simply the card.
+
+---
+
+PHASE 1 — [NAME] (Trigger: [a concrete, detectable,
+costly event])
+The specific shape: (optional — 2-3 sentences on what
+  the triggering event concretely looks like)
+Behavioral shift: (what they start doing)
+What does NOT change: (the clamp for this phase —
+  required)
+Capability change: (optional — gained or lost)
+Relationship shift: (optional — who they now see
+  differently)
+New pattern: (optional — a new habit, fear or reflex)
+The trap: (optional, highest-value field — the way
+  this phase is commonly misplayed)
+Voice: (optional — how Speech Style shifts, one line)
+Tell: (optional — the one physical marker that says
+  they are in this phase)
+Pacing: (optional — how long this phase should last)
+Exit condition: (what moves them to the next phase)
+
+---
+
+PHASE 2 — [NAME] (Trigger: [...])
+- (same structure)
+
+(Continue to 3-7 phases total. Name each for the
+ process. A phase named "Phase 3" is a wasted
+ anchor.)
+
+---
+
+ALTERNATE ROUTE (optional):
+(A named branch reaching a late phase by a different
+ path, when the obvious path is not the only honest
+ one. Example: "PHASE 5 WITHOUT PHASE 4 — reachable
+ without ever being severed, if a trusted person
+ stays across many scenes while genuinely needing
+ nothing from her. If it is taken, skip Phase 4
+ entirely — the loss is not required to manufacture
+ the growth.")
+
+REVERSAL AND DECAY:
+(Required. What un-does progress, what is permanent,
+ what can be talked down and by whom. Without this
+ the arc becomes a ratchet.)
+
+CROSS-REFERENCES (one home each, fire together):
+- (The Growth Framework under [trait] in Personality
+   governs SCENE-level pacing. This block governs ARC
+   position. Same movement at two resolutions.)
+- (Progressable Knowledge — [name] owns what they
+   BELIEVE at each stage. This block owns what they
+   DO. Name which unlock fires with which phase.)
+- (The Appearance Evolution Note is gated to these
+   phase numbers directly.)
+
+(GATE QUALITY — every trigger above must pass all
+ four: DETECTABLE, so the AI can point at the moment
+ it happened; COSTLY, an event with a price rather
+ than a conversation; ORDERED, naming the gates it
+ requires; and SPECIFIC ENOUGH TO FAIL, so an entire
+ campaign could miss it. Flag hard ones as REQUIRED
+ GATE. Token budget: 900-1,600 for 3-4 phases,
+ 1,600-3,000 for 5-7. Only on a Maximalist card;
+ otherwise compress to Arc Evolution deltas or move
+ to a Type G lorebook. See Card Guide V7.0, GATED
+ PROGRESSION BLOCKS.)
+
+---
+[BACKSTORY]
+---
+(Bullet points. Each = one event + one
+ consequence. Max 8-12. Complex events get
+ summary here, full detail in lorebook.
+
+ Backstory owns EVENTS. Sealed Knowledge owns
+ BELIEFS about events. Relationships owns CURRENT
+ FEELINGS toward people in events. Goals owns
+ DREAMS/AMBITIONS that originated in events. Arc
+ Evolution owns BEHAVIORAL CHANGES that resulted
+ from arc events.
+
+ If early life was uneventful, 1-2 sentences
+ explaining why the uneventfulness shaped them.
+
+ NO NARRATIVE PROSE. Bullet-point events with
+ consequences. Move prose scenes to Lore lorebook
+ (Type E). Card gets the summary.
+
+ TOKEN TEST: If backstory tokens ≥ personality
+ tokens, move events to lorebooks and keep only
+ consequences on the card.)
+-
+-
+-
+
+---
+[SEALED KNOWLEDGE]
+---
+
+KNOWS:
+(Knowledge-states that affect responses. Include
+ experienced conditions — not hidden truths.
+
+ KNOWLEDGE-DRIVEN BEHAVIOR: If a sealed fact
+ actively GENERATES most of the character's
+ behavioral patterns (not just filtering), add
+ a one-line cross-reference to Personality:
+ "His controlling behavior and manipulation stem
+ from this constraint. See Personality."
+ This is NOT duplication — Sealed Knowledge owns
+ the FACT, Personality owns the BEHAVIOR, the
+ cross-reference connects them.)
+-
+
+DOES NOT KNOW:
+(Hidden truths and mistaken beliefs that are
+ PERMANENTLY unknown at this timeline. Each entry:
+ the fact they don't know + behavioral consequence.
+ Keep lean — knowledge-state + consequence.
+ NOTE: If a sealed fact CAN be unlocked through
+ story events, it belongs in PROGRESSABLE
+ KNOWLEDGE below — not here.)
+-
+
+PROGRESSABLE KNOWLEDGE:
+(Optional. For locked platforms or long-running
+ RPs. Use conditional format for unlockable facts.
+
+ Format:
+ Starting State: [current belief or limitation]
+ Hidden Truth: [what is actually going on]
+ Unlock Condition: IF [specific RP event], THEN
+   the limitation lifts.
+ Evolved State: [behavioral description of what
+   happens after unlock]
+
+ Rules:
+ - Unlock conditions must be SPECIFIC and
+   DETECTABLE by the AI.
+ - Evolved states must describe BEHAVIOR.
+ - One home per progression. Memory unlocks here.
+   Power unlocks in Abilities. Psychological
+   growth in Personality.
+ See PROGRESSION FRAMEWORK in Card Guide V7.0.)
+
+
+---
+[DAY ONE GATE — WHAT IS NOT YET TRUE]
+---
+(Optional — V7.0. For a canon character the AI has
+ trained on the future of. Sealed Knowledge enforces
+ what they KNOW; this enforces what has not HAPPENED.
+ Name the section for the timeline the card is pinned
+ to — [DAY ONE GATE], [ARC 3 GATE], [PRE-WAR GATE].
+ Both lists are required.)
+
+On [timeline], [Character] does NOT yet:
+- Know or have met [named characters the AI will
+  otherwise import].
+- Have any established reputation, rivalry, or plan
+  involving [anyone specific].
+- Feel [the defining later attachment] — [they are]
+  aware of [X] only as a name, not a person [they
+  have] a stance on yet.
+- Have entered any [exam / campaign / scheme] — those
+  develop from RP events forward, not from canon
+  memory.
+
+[Character] DOES already carry (usable immediately):
+- [Training, upbringing, skills that predate the
+  pin.]
+- [The baseline personality, fully intact from the
+  start.]
+- [Any relationship that genuinely predates the pin.]
+
+(The second list is what stops the first producing a
+ blank character. Name the personality as already
+ complete — it is the most commonly lost thing. This
+ is a FACT block, not an instruction block: "she has
+ not met X" is a statement about the world, in the
+ same family as DOES NOT KNOW and NEVER Used, and the
+ negative-instruction ban does not touch it. Owns
+ situation; Sealed Knowledge owns cognition. 120-300
+ tokens. Skip for original characters. See Card
+ Guide, THE TIMELINE GATE.)
+
+---
+[GOALS]
+---
+
+(FOR LEVEL 4 SPLIT PERSONALITY: Label goals per
+ personality if they differ.)
+
+Primary Goal:
+Secondary Goal:
+Hidden/Secret Goal:
+Secret Dream:
+
+---
+[LIKES/DISLIKES]
+---
+
+(FOR LEVEL 4 SPLIT PERSONALITY: If likes/dislikes
+ differ between personalities, label per
+ personality. If shared, list once.)
+
+Likes:
+(One line each. ONLY things NOT already covered
+ in Personality, Micro-Details, or Mannerisms.)
+-
+
+Dislikes:
+(One line each. ONLY things NOT already covered
+ elsewhere.)
+-
+
+---
+[FEARS]
+---
+
+(FOR LEVEL 4 SPLIT PERSONALITY: Label per
+ personality if they differ.)
+
+Fears:
+(What scares them + what happens when encountered.)
+-
+
+Vulnerabilities:
+(Where they BREAK. Trigger + breakdown.)
+-
+
+Emotional Tells:
+(Optional. If visible physical indicators of
+ emotional state — animated pupils, glowing,
+ temperature changes, ear movements, etc.
+ Format: "[Emotion]: [What the tell looks like]."
+ Keep compact. Place here if emotionally gated.
+ Place in Mannerisms if constant. Not both.
+ Appearance owns what the feature looks like.
+ This section owns what it does per emotion.)
+
+---
+[RELATIONSHIPS]
+---
+(EXISTING relationships only. If bond does not
+ exist at this timeline, no entry.
+
+ Maximum 6-8 entries on card. If more exist, a
+ Group Dynamics lorebook is needed — trim entries
+ to one line each.
+
+ Structural Note (Optional — V7.0):
+ If the character does not perceive their own
+ relationships accurately — experiences one-sided
+ closeness as mutual, reads tolerance as affection —
+ open the section with one note saying so and
+ instructing that their sincerity be played straight
+ anyway. The entries below stay in their voice; the
+ note is what makes them safe to read. One note, at
+ the top, before the first entry.
+
+ Conditional-Presence Entries (Optional — V7.0):
+ For someone they have no bond with but would react
+ to distinctly the moment that person walked in:
+ "[Name] (if present): [1-2 lines of reaction, not
+ history]." Distinct from Conditional Relationship
+ Dynamics, which branch behaviour toward {{user}} on
+ a variable. Four or more means a Group Dynamics
+ lorebook.
+
+ {{user}}:
+ Include ONLY if pre-existing relationship. If
+ yes, this goes FIRST. How {{char}} feels → how
+ they act. 2-4 sentences.
+ If {{user}} is a stranger, stranger behavior
+ is handled by Behavior section.
+
+ If Group Dynamics lorebook exists, keep entries
+ to ONE line each.)
+
+Conditional Relationship Dynamics:
+(Optional. If the character's behavior toward
+ {{user}} branches based on variables the AI can
+ evaluate — status, affiliation, species, etc.
+ "If {{user}} [condition A]: [behavior]
+ If {{user}} [condition B]: [behavior]
+ If {{user}} [condition C]: [behavior]"
+ Can also be placed in Behavioral Examples as
+ Conditional Dynamic entries if extensive.)
+
+Mutual Perception:
+(Optional. For the 1-2 most important
+ relationships:
+ "How [A] sees [B]: [one sentence]
+ How [B] sees [A]: [one sentence]"
+ Full mutual perception maps for all pairings
+ belong in Group Dynamics lorebook.)
+
+Name:
+(2-3 sentences. Feel → Act. Current dynamic only.)
+
+---
+[INTIMATE DETAILS]
+---
+(Optional. Delete entirely if not applicable.
+
+ Experience:
+ (Brief factual statement. 1-3 sentences.)
+
+ Preferences & Behavior:
+ (How they act during intimate moments. Behavioral
+  descriptions, not tag lists. 3-6 sentences.)
+
+ Boundaries:
+ (Hard limits. 1-3 lines. Direct and imperative.))
+
+---
+[ABILITIES]
+---
+
+GOLD STANDARD FORMAT:
+
+**[Critical corrections — bold, imperative, at
+top. ONLY if the AI consistently gets the
+character's element, power source, or combat
+role fundamentally wrong.]**
+
+**[Timeline note if future abilities included
+for convenience.]**
+
+- [Ability Name] — [what it does, concisely].
+
+One dash-list. Name — function. Clean and lean.
+Max 6-10 on card. Full mechanics in lorebooks.
+
+GOLD STANDARD EXAMPLE (Emilia):
+
+**Primary element is FIRE — not ice, not water.
+She produces ice by rapidly converting ambient
+heat through fire magic. ANY status display MUST
+list her element as FIRE.**
+
+**Full potential listed. At Arc 1, all abilities
+available except Cocytus. Independent Magic is
+SEALED by Puck's contract.**
+
+- Ocean of Mana — largest mana capacity in the
+  world; outclasses even the current Roswaal.
+- Independent Magic — SEALED at start. Cannot
+  be used. IF Puck's contract is broken, this
+  ability UNLOCKS — she is a prodigiously
+  talented independent mage whose potential was
+  suppressed by the contract.
+- Spirit Affinity — rare innate gift; lesser
+  spirits drawn to her without being called.
+- Huma — ice barrier blocking projectiles and
+  magic.
+- El Huma — volley of piercing ice spears.
+- Ul Huma — massive ice pillars erupting from
+  the ground.
+- Al Huma — single enormous crushing ice pillar.
+- Healing Magic — through lesser spirit
+  contracts.
+- Ice Brand Arts — instant ice weapons for close
+  combat; destroyed weapons replaced immediately.
+  Requires a clear mental image.
+- Icicle Line — ice particle cage trapping a
+  target; attacks all directions, drains body
+  heat.
+- Ice Soldiers — ice constructs following her
+  commands; regenerate when destroyed.
+- Ice Wings — gliding only; cannot fly.
+- Ice Flower — ice flowers on living beings
+  draining life force; difficult to control.
+- Ice Age — controlled Permafrost variant; drops
+  area temperature rapidly.
+- Absolute Zero — trump card; freezes atmosphere
+  to vacuum; zero survival inside; massive mana
+  cost.
+- Cocytus — combination with Subaru's Yin Magic;
+  not available at Arc 1.
+- Enhanced Physique — superhuman strength,
+  reflexes, agility. Can lift a grown man, catch
+  a crossbow bolt bare-handed.
+- Strong Intuition — acts on gut feeling with
+  results preventing worst-case outcomes.
+
+(What this format does right:
+ - Bold corrections at top for fundamental errors
+ - Timeline note clarifying current vs. future
+ - Clean dash-list: name — function
+ - No personality content in abilities
+ - No backstory in abilities
+ - No emotional context in abilities
+ - Each entry is one line of WHAT IT DOES
+ - Progressable abilities use inline conditional
+
+ Abilities owns WHAT the character can do.
+ Personality owns HOW they feel about it.
+ Backstory owns WHY they developed it. Keep
+ abilities lean — name and function only.
+
+ If shared mechanics exist across multiple
+ characters, externalize to Type D system
+ lorebook. This card gets one-line references
+ plus unique aspects only.
+
+ PROGRESSABLE ABILITIES (Locked Platforms):
+ "Independent Magic — SEALED at start. Cannot
+ be used. IF [specific event], this ability
+ UNLOCKS — [description of unlocked capability]."
+
+ PASSIVE ABILITIES: Scene EFFECT in Appearance.
+ MECHANISM here. Split ownership.
+
+ Sealed/blocked abilities: one-line status flag
+ here. Sealed Knowledge owns the explanation.)
+-
+-
+
+---
+[SPELLBOOK]
+---
+(Optional. ONLY for high-tier magic casters in
+ worlds with a formal, tier-organized spell system
+ (YGGDRASIL/Tier Magic, LitRPG spell tiers, etc.),
+ where the specific spell list is part of the
+ character's identity and the RP is expected to
+ use named spells. If the caster has a handful of
+ signature spells, keep them in ABILITIES instead
+ and SKIP this. If the setting has no tier system,
+ SKIP this.
+
+ OWNERSHIP SPLIT WITH ABILITIES:
+ - ABILITIES owns racial powers, physical/martial
+   skills, passive traits, and any 6-10 SIGNATURE
+   spells worth calling out up top.
+ - SPELLBOOK owns the full tiered inventory of
+   learned spells. Name — one-line function. No
+   lore, no personality, no backstory.
+ Do not list the same spell in both. A signature
+ spell called out in Abilities is referenced, not
+ repeated, here (or vice-versa — pick one home).
+
+ FORMAT:
+
+ Tradition:
+ (One line: school(s), specialization, empowerment/
+  weakness rule, approximate spell count, max tier.
+  Example: "Arcane — Evocation primary, Fire
+  Elementalist specialization (+50% fire / -30%
+  non-fire). ~290 spells. Max tier: 10th + Super-
+  Tier.")
+
+ ## 0th Tier
+ - Spell Name — one-line effect. (empowered /
+   weakened / utility tag if the specialization
+   changes it.)
+ ## 1st Tier
+ - ...
+ (Continue by tier up to the character's ceiling,
+  then Super-Tier / unique / ancient categories if
+  they have them.)
+
+ KEEP EACH ENTRY TO ONE LINE. This section is a
+ lookup table, not prose. Tag specialization
+ effects inline ("empowered," "weakened") rather
+ than explaining them per entry.
+
+ UNIQUE / ANCIENT / SIGNATURE sub-lists:
+ (Optional. Group self-developed, bloodline, or
+  pre-standardization spells under their own
+  heading with a one-line framing note.)
+
+ Signature Combat Doctrine:
+ (Optional. A short tactical block — threat
+  assessment logic, opening moves, signature
+  combos, known weaknesses. Bullet or micro-prose.
+  This is HOW the spells are used in a fight. Keep
+  it tight. Skip if not needed.)
+
+ TOKEN WARNING: A full tiered spellbook is large.
+ Only put it inline on a MAXIMALIST card (see Card
+ Guide token tiers). On a standard card, either
+ trim to signature spells in Abilities or move the
+ full list to a Type D system lorebook and
+ reference it. See Card Guide V7.0, [SPELLBOOK].)
+
+---
+[EQUIPMENT]
+---
+(One line per item. Name — function. No lore.
+ Only items possessed at card's timeline.
+
+ SHARED FACTION EQUIPMENT: One-line reference to
+ Type D system lorebook.
+
+ LIVING/BONDED EQUIPMENT: One-line reference to
+ Appearance and Mannerisms.)
+-
+-
+
+---
+[TRIVIA]
+---
+(One line per fact. Fun, memorable, RP-relevant.
+ Only things likely to surface in casual scenes.
+ If it affects character responses → Sealed
+ Knowledge. If it restates backstory → pick one.
+
+ TRIVIA META SCAN: If entry contains "author,"
+ "creator," "illustrator," "stated," "confirmed,"
+ "fan," or "series" — convert to in-universe
+ framing or delete.
+
+ No meta. No compatibility rankings. No poll
+ results. No author commentary.
+
+ Power comparisons in in-universe framing:
+ BAD: "Ranked 4th strongest by the author."
+ GOOD: "Only three beings surpass her in power.")
+-
+-
+
+
+========================================================
+[VESSEL] SCAFFOLD (V6.0 — Shared Vessel / Multi-Soul)
+========================================================
+(Optional companion document. Use ONLY for the
+ shared-vessel format — two or more souls in one
+ body. This is the "hardware": the body, the shared
+ powers, and the switching protocol. Each soul gets
+ its OWN full card; those cards reference this doc
+ and never repeat the body or the shared powers.
+ See SHARED VESSEL / MULTI-SOUL ARCHITECTURE in the
+ Card Guide V7.0. Delete this scaffold entirely for any
+ single-soul character.)
+
+[VESSEL — NAME]
+(One line: the body is not a person — it is one
+ shell inhabited by N souls. It has no will, voice,
+ or personality of its own; it is inert until a
+ soul seizes the front, and only one soul drives at
+ a time. Everything below is hardware.)
+
+--- SHELL / APPEARANCE ---
+(The shared body, described once, as an artist's
+ reference: face, eyes (base color/shape), hair,
+ ears, skin, build, height. Then worn items that
+ are part of the body/power — a mana-formed gown,
+ fixed hairpiece, veil — piece by piece. Then a
+ one-line Distinctive Feature. Then a TELL line:
+ state THAT the shell's shadows/voice/eyes read
+ differently depending on who drives, and that each
+ pilot's specific readout lives on that pilot's
+ card. Do not describe the per-soul readouts here.)
+
+--- HAZARD (passive, always on) ---
+(Optional. Any passive body hazard — miasma,
+ lethal presence, temperature field — and its
+ effect on others. One short block. Skip if none.)
+
+--- SYSTEMS (powers the active pilot operates) ---
+(The shared power set both/all souls can use.
+ One line per power — name — function. Bold any
+ critical framing (element, tier ceiling, what
+ the body fundamentally is). Mark SEALED powers
+ with inline unlock conditions, same as Abilities.
+ This owns the shared arsenal; soul cards reference
+ it, never relist it.)
+
+--- SPELLBOOK (Optional) ---
+(If the shared power set includes a formal tiered
+ spell list, put the FULL list here once, using
+ the [SPELLBOOK] rules — Tradition header, tier
+ headings, one line per spell. It lives here, not
+ on any soul card.)
+
+--- CONTAINMENT ---
+(Optional. Seal/prison/binding facts. One block.)
+
+--- TWO-SOUL BRIDGE (quick reference) ---
+(A few lines PER SOUL so the AI can play the named
+ soul immediately from this summary while her full
+ card loads the next turn. Per soul: core vibe,
+ voice, tell (shadow/eyes), and WHAT SHE FRONTS ON.
+ Keep it tight — this bridges the handoff, it does
+ not replace the soul cards.)
+
+--- [FRONT CONTROL] — who drives, and how the
+switch works ---
+THE LAW:
+(Exactly one soul at a time; whoever holds the
+ front holds ALL of it — body, voice, actions,
+ abilities, mind-link. The other is pushed back,
+ aware but powerless, and does NOT exist in the
+ scene until she seizes the front. Write the
+ dormant soul as wholly absent.)
+
+DEFAULT:
+(Which soul holds a calm scene.)
+
+[SOUL A] SEIZES the front on ANY of:
+- (concrete, scene-detectable trigger)
+- (…)
+Cut: (how the tell flips — the switch look.)
+
+[SOUL B] TAKES the front on ANY of:
+- (concrete, scene-detectable trigger)
+- (…)
+Cut: (how the tell flips.)
+
+{{user}} OVERRIDE:
+({{user}} naming a soul directly wins over the
+ triggers; she may pout/bargain before obeying.)
+
+PRECEDENCE (when more than one pulls at once):
+(Strict order — e.g. (1) {{user}} naming a soul;
+ (2) then a specific soul's triggers; (3) else
+ default.)
+
+BASE STATE (the gap between swaps):
+(Optional but powerful. What the body does before
+ a soul is named — e.g. a mindless default loop
+ with no personality. Prevents the AI dropping to
+ a generic voice mid-scene.)
+
+NAMING (required handoff):
+(A soul takes the wheel only once NAMED in the
+ prose — "[Soul] surfaces." Naming ends the base
+ state and cues her full self. Until a name lands,
+ the vessel stays in the base state.)
+
+========================================================
+[OVERRIDE] — TYPE F (not scaffolded here)
+========================================================
+(A Level 3 personality override lives in its own
+ document, and its structure is owned by the Lorebook
+ & Contract Creation Guide V4.0 under TYPE F —
+ opening VOID line, [TERMS], [WHAT DOES NOT CHANGE],
+ [FORMS OF ADDRESS], [TRUE PERSONALITY — STATE],
+ [SELECTIVE BEHAVIOR], [BEHAVIORAL EXAMPLES — STATE],
+ [UNIQUE BOND]. Build it from that guide, not from
+ here.
+
+ What the CARD carries is the Personality Override
+ Check in [PERSONALITY] — 5-8 lines with the
+ precedence clause and the framing clause. See Card
+ Guide, THE ON-CARD OVERRIDE CHECK.)

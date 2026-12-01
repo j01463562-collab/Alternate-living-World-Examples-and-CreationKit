@@ -1,0 +1,486 @@
+THE RE:ZERO LOCATION HIERARCHY — SYSTEM GUIDE (v3)
+
+════════════════════════════════════════════════════════════
+PART 0 — THE CORE CONCEPT: TIERS vs. POINTS OF INTEREST
+════════════════════════════════════════════════════════════
+
+A TIER is a zoom level. It only tells you how broad or narrow a
+place is. Re:Zero uses four:
+
+  Tier 1 (The World) → Tier 2 (The Nations) → Tier 3 (The Locations)
+  → Tier 4 (The Exact Spot)
+
+A POINT OF INTEREST (POI) is any single, nameable place that could
+get its own entry — a world, a nation, a city, a building, a room,
+even a specific alcove inside a room. POIs exist at EVERY tier.
+The tier tells you how zoomed-in a POI is; it does not make one
+POI more important than another.
+
+── THE ROAD ANALOGY ──────────────────────────────────────────
+
+You enter a CITY. Inside it you walk into a BLACKSMITH'S HOUSE.
+Inside that house you walk into the BEDROOM. That's THREE points
+of interest passed through, even though only two tier numbers
+cover the whole trip (Tier 3 for the city, Tier 4 for everything
+inside it). Tier 3 and Tier 4 are elastic containers — they can
+each hold as many nested POIs as the road actually has. Nesting
+never invents a new tier number; it just goes deeper inside the
+one you're already in.
+
+════════════════════════════════════════════════════════════
+PART 1 — HOW TO TELL WHICH TIER A POI BELONGS TO
+════════════════════════════════════════════════════════════
+
+Classify by: does a character TRAVEL to reach it, or are they
+already inside something and just MOVING AROUND inside it?
+
+  ▸ TIER 3 (Location) = a destination — reached by route, travel
+    time, or a checkpoint. Cities, forests, rivers, whole estates.
+  ▸ TIER 4 (Exact Spot) = anything reached by moving room-to-room
+    or floor-to-floor once already inside a Tier 3 place. No depth
+    limit: building → wing → floor → room → corner of the room are
+    all still Tier 4, just nested deeper.
+
+════════════════════════════════════════════════════════════
+PART 2 — HOW MANY TIERS SHOULD A WORLD HAVE?
+════════════════════════════════════════════════════════════
+
+Four tiers is right for Re:Zero specifically, because the setting
+is ONE continent — "Nation" can sit directly under "World" with
+nothing lost. That is a property of this setting, not a law of the
+system.
+
+Rule of thumb for any world you build a hierarchy for: add a tier
+only where there's a real zoom-level jump a character would notice.
+A multi-continent setting (worlds with several landmasses, each
+holding multiple nations) needs a Continent tier between World and
+Nation, or "Nation" becomes ambiguous about which landmass it's on.
+Re:Zero doesn't need it because there's only one landmass to be on.
+If you ever build a hierarchy for a setting with several continents,
+insert the extra tier rather than cramming continent-level facts
+into the Nation entries — don't force Re:Zero's 4-tier count onto a
+setting that structurally needs 5.
+
+════════════════════════════════════════════════════════════
+PART 3 — THE ENTRY TEMPLATE
+════════════════════════════════════════════════════════════
+
+  ◆ TIER [N] — [TYPE] [STATUS TAG if relevant]
+  ◈ PATH: [Full breadcrumb, folding minor layers in (parentheses)
+    — see Part 6]
+
+  ## [POI NAME]
+
+  **Definition**
+  [1–3 sentences: what this place is, where it sits relative to
+  its parent POI]
+
+  **Rules for the LLM**
+  - [Hard facts and mechanics: what's physically/magically true
+    here]
+
+  **Narrator Directive**
+  - [Tone and GM calibration: how to portray it, default threat
+    level, what NOT to throw at a scene here without cause,
+    anything time- or state-sensitive]
+
+  **Core Examples / Nested POIs**
+  - [Child POIs one level down the road from here]
+
+  **Linked Entries** (optional)
+  - [Lateral ties that AREN'T parent-child — see Part 7]
+
+  **[DATA BLOCK NAME]** (optional, repeatable)
+  - [A recurring structured block, e.g. POPULATION & FAITH or
+    MONSTER ECOLOGY — see Part 3a]
+
+  **Scene Anchors** (optional — see Part 11 on naming)
+  - [Concrete sensory or interactive details a scene can use.
+    Tag anything invented as "(fan-extension)"]
+
+  **Inherits From**
+  - [The parent POI this pulls context from]
+
+── PART 3a: RECURRING DATA BLOCKS ──────────────────────────────
+
+Bracketed data blocks let you attach the same kind of mechanical
+snapshot to every entry at a given scale, so it travels WITH the
+place instead of living only in one master appendix elsewhere.
+Re:Zero already has the raw material for this — Section V of the
+main world doc (demographics, mounts, Mabeast density, spirit
+presence per nation). The lesson to take: that information doesn't
+have to live only in one giant standalone section. A Tier 2 nation
+entry can carry its own condensed [POPULATION & DEMI-HUMAN
+TREATMENT] and [MABEAST & SPIRIT DENSITY] blocks directly, so a
+scene triggered on "Vollachia" pulls its own social/danger snapshot
+without needing the whole appendix pulled in too.
+
+════════════════════════════════════════════════════════════
+PART 4 — INHERITANCE: WHAT FLOWS DOWN THE ROAD
+════════════════════════════════════════════════════════════
+
+Every POI inherits from the POI directly above it on the path, one
+link at a time — not a straight jump from Tier 1 to Tier 4.
+
+  Tier 1 → universal physics, Od Lagna soul mechanics, world
+           constants (Return by Death, Witch Factors).
+  Tier 2 → national law, ideological filters, racial treatment,
+           dominant demographics, state religion.
+  Tier 3 → the place's identity and function as a whole.
+  Tier 4 (any depth) → local rules cascade to whatever nests
+           inside them, unless a deeper entry overrides them.
+
+WHEN STAGING A SCENE: read every named ancestor on the path, left
+to right, and treat each one's own entry as live context AT THE
+SAME TIME — not "pick the nearest tier and ignore the rest." A
+scene in the Forbidden Library is simultaneously inside Roswaal
+Mansion, the Dragon Kingdom of Lugunica, and the World of Od Lagna,
+and obeys all three at once.
+
+════════════════════════════════════════════════════════════
+PART 5 — CANON-CONFIDENCE & STATUS TAGS
+════════════════════════════════════════════════════════════
+
+Not every place is equally solid. The bracket tag after the TYPE
+on the tier line tells the LLM how much liberty it has and what
+state the place is currently in. Use a small, consistent set:
+
+  [CANON]                → firmly established, don't contradict it
+  [SPARSE CANON]          → confirmed to exist, thin on detail;
+                            fill gaps freely but don't invent facts
+                            that could later collide with canon
+  [LATE-ARC CANON]        → only exists/unlocks from a certain
+                            point in the timeline onward — check
+                            the scene's current arc before using it
+  [DESTROYED] / [FALLEN]  → still relevant to reference or mourn,
+                            but not a live destination anymore
+                            (Magrizza is Re:Zero's existing example)
+  [VASSAL]                → politically subordinate to a named
+                            parent nation; inherits that nation's
+                            foreign policy even if culturally distinct
+  [ORIGINAL — REUSABLE TYPE] → invented, not canon, freely
+                            renameable — see Part 8
+
+A place with no tag is assumed solid canon. Tag anything else so
+the gap between "established" and "invented" never gets blurry
+mid-session.
+
+════════════════════════════════════════════════════════════
+PART 6 — PATH FOLDING: NOT EVERY STOP NEEDS ITS OWN ENTRY
+════════════════════════════════════════════════════════════
+
+A PATH line can fold a minor administrative or geographic layer
+into (parentheses) instead of giving it a full entry, when that
+layer is just connective tissue with nothing narratively distinct
+to say:
+
+  ◈ PATH: Od Lagna → Lugunica → (Eastern Provinces) → Priestella
+
+Here "(Eastern Provinces)" tells the LLM there's a regional layer
+between the nation and the city, without forcing a full write-up
+of a province that has no laws, factions, or hazards of its own
+worth tracking separately.
+
+Give a layer its own full entry once it earns one: it has its own
+laws, its own ruling house, its own recurring hazard, or the story
+needs to return to it by name. Until then, fold it. This keeps the
+lorebook from bloating with placeholder entries for layers nobody
+will ever query directly.
+
+════════════════════════════════════════════════════════════
+PART 7 — NON-GEOGRAPHIC POIs: SPECIAL LOCATIONS, EVENTS, ROUTES
+════════════════════════════════════════════════════════════
+
+Not everything worth an entry sits still on the map. Three TYPE
+values handle that:
+
+  ▸ SPECIAL — a place with no fixed parent below Tier 1, because
+    it moves or exists everywhere at once. Still roots to the
+    World, but the path folds a description instead of a fixed
+    chain of ancestors:
+      ◈ PATH: World of Od Lagna → (drifts with no fixed region) →
+        [Place Name]
+    Re:Zero candidate: a roaming Witch's Cult hideout, or the
+    Sanctuary's barrier before it's tied to a fixed cause, could
+    use this pattern instead of being forced under one nation.
+
+  ▸ ROUTE — a road, bridge, or corridor that connects two Tier 3
+    places rather than being a destination itself (e.g. the
+    Tigracy Bridge). Still gets a normal tier and template; its
+    "Rules for the LLM" cover transit time, checkpoints, and
+    hazards along the way rather than a static room description.
+
+  ▸ EVENT — a bounded happening tied to a place and a time (a
+    battle, an incident, an uprising) rather than a static room.
+    Gets its own entry, usually at Tier 3 or Tier 4 depth, tagged
+    with a timeline status like [LATE-ARC CANON] so the LLM knows
+    when it's live. Re:Zero candidate: something like the Sanctuary
+    trials, or a specific Witch Cult attack, as its own EVENT entry
+    separate from the location it happens in.
+
+Entries that don't have a normal parent-child relationship to
+another entry (SPECIAL ones especially) use a **Linked Entries**
+field instead of Navigation — lateral, associative ties rather than
+a strict "lives inside" relationship.
+
+════════════════════════════════════════════════════════════
+PART 8 — REUSABLE TYPE ENTRIES: WRITING "ANY BLACKSMITH'S HOUSE"
+════════════════════════════════════════════════════════════
+
+This is the direct fix for the blacksmith's-house problem from the
+road analogy. You will constantly need generic filler locations —
+a random inn, a random guard post, a random blacksmith — that don't
+deserve bespoke, one-off entries every time they come up. Write
+them ONCE as reusable templates:
+
+  ◆ TIER 4 — LOCATION [ORIGINAL — REUSABLE TYPE]
+  ◈ PATH: Od Lagna → (any nation) → (any settlement) → A Village
+    Blacksmith
+
+  ## A VILLAGE BLACKSMITH (GENERIC)
+
+  **Definition**
+  A drop-in smithy for any settlement that needs one — a forge,
+  a counter, and a modest stock of tools and simple weapons.
+
+  **Narrator Directive**
+  - Reskin freely per nation: a Kararagi smith is a pragmatic
+    tradesman; a Vollachian smith doubles as an arms supplier for
+    the local garrison; a Gusteko smith fights the cold as much as
+    the metal.
+  - Original fill-in, not canon — rename, relocate, or rewrite
+    freely.
+
+  **Core Examples / Nested POIs**
+  - The Back Room (Tier 4, nested — see below)
+
+  **Inherits From**
+  - Whatever settlement it's dropped into.
+
+  ───
+
+  ◆ TIER 4 — LOCATION [ORIGINAL — REUSABLE TYPE] (nested)
+  ◈ PATH: Od Lagna → (any nation) → (any settlement) → A Village
+    Blacksmith → The Back Room
+
+  ## THE BACK ROOM (GENERIC)
+
+  **Definition**
+  The blacksmith's private living space behind the forge — a cot,
+  a table, whatever the smith doesn't want customers seeing.
+
+  **Narrator Directive**
+  - Private space: conversations here aren't overheard by anyone
+    out front, unlike the forge itself.
+
+  **Inherits From**
+  - The Village Blacksmith (generic) it's nested inside.
+
+That's the full city → blacksmith's house → bedroom road, written
+once, reusable everywhere, and clearly flagged so it's never
+mistaken for established canon.
+
+════════════════════════════════════════════════════════════
+PART 9 — WORKED EXAMPLES ACROSS THE REAL HIERARCHY
+════════════════════════════════════════════════════════════
+
+── Tier 1 ──
+
+  ◆ TIER 1 — WORLD
+  ◈ PATH: World of Od Lagna [Universal Root]
+
+  ## THE WORLD OF OD LAGNA
+
+  **Definition**
+  A single flat continent that ends at sheer cliffs; the Great
+  Waterfall spills excess water and mana into an infinite void.
+
+  **Rules for the LLM**
+  - Flat-world geometry and Ptolemaic sky rotation, no exceptions.
+  - Od Lagna filters all dead souls regardless of where death
+    occurred.
+
+  **Narrator Directive**
+  - Return by Death, Witch Factors, and Witch's Miasma are
+    world-constant; don't re-establish them at lower tiers, just
+    apply them.
+
+  **Core Examples / Nested POIs**
+  - The four Great Nations + fallen Magrizza (Tier 2)
+
+  **Inherits From**
+  - Nothing — this is the root.
+
+── Tier 2 ──
+
+  ◆ TIER 2 — NATION
+  ◈ PATH: Od Lagna → Dragon Kingdom of Lugunica
+
+  ## THE DRAGON KINGDOM OF LUGUNICA
+
+  **Definition**
+  Green, fertile, magically advanced, protected by the Covenant
+  of the Divine Dragon Volcanica.
+
+  **Rules for the LLM**
+  - Human-supremacist social filter: demi-humans are legal
+    citizens, second-class in practice.
+
+  **Narrator Directive**
+  - Intensity of prejudice scales with formality of the setting:
+    harsher in noble districts, looser in the Capital slums.
+
+  **[POPULATION & DEMI-HUMAN TREATMENT]**
+  - Humans ~85%. Cat-Humans most visible; half-breeds highly
+    marginalized; Emilia is the kingdom's sole visible half-elf.
+
+  **Core Examples / Nested POIs**
+  - Royal Capital, Priestella, Roswaal Mansion, Arlam Village
+    (Tier 3)
+
+  **Inherits From**
+  - World of Od Lagna (Tier 1).
+
+── Tier 3 (single-stop) ──
+
+  ◆ TIER 3 — LOCATION [ESTATE]
+  ◈ PATH: Od Lagna → Lugunica → Roswaal Mansion
+
+  ## ROSWAAL MANSION
+
+  **Definition**
+  Margrave Roswaal's private estate, reached by carriage from the
+  Royal Capital; the party's early-game home base.
+
+  **Narrator Directive**
+  - Treat travel here as real transit time, not an in-scene walk.
+
+  **Core Examples / Nested POIs**
+  - Forbidden Library, Guest Room, Kitchen, Bathhouse (Tier 4)
+
+  **Inherits From**
+  - Dragon Kingdom of Lugunica (Tier 2).
+
+── Tier 3 (nested inside another Tier 3) ──
+
+  ◆ TIER 3 — LOCATION [DISTRICT — NESTED]
+  ◈ PATH: Od Lagna → Lugunica → Royal Capital → Market Square
+
+  ## THE MARKET SQUARE
+
+  **Definition**
+  A district within the Royal Capital — a place a character walks
+  TO within the city, not just a room they wander into.
+
+  **Narrator Directive**
+  - Looser social rules than the noble districts; demi-humans more
+    visibly present here.
+
+  **Core Examples / Nested POIs**
+  - Old Man Rom's Loot House (Tier 4)
+
+  **Inherits From**
+  - Royal Capital (Tier 3), which inherits from Lugunica.
+
+── Tier 4 (with nesting) ──
+
+  ◆ TIER 4 — LOCATION [SHOP]
+  ◈ PATH: Od Lagna → Lugunica → Royal Capital → Market Square →
+    Old Man Rom's Loot House
+
+  ## OLD MAN ROM'S LOOT HOUSE
+
+  **Definition**
+  A cluttered secondhand shop buying and selling adventuring gear
+  and dungeon finds.
+
+  **Rules for the LLM**
+  - The front room is public; anything said here is witnessed by
+    other customers.
+
+  **Core Examples / Nested POIs**
+  - The Back Storeroom (Tier 4, nested)
+
+  **Inherits From**
+  - Market Square (Tier 3).
+
+  ───
+
+  ◆ TIER 4 — LOCATION [PRIVATE ROOM — NESTED]
+  ◈ PATH: Od Lagna → Lugunica → Royal Capital → Market Square →
+    Old Man Rom's Loot House → Back Storeroom
+
+  ## THE BACK STOREROOM
+
+  **Definition**
+  Rom's private storeroom and sleeping quarters, off-limits to
+  ordinary customers.
+
+  **Rules for the LLM**
+  - Private: dialogue here is NOT witnessed by shop customers.
+
+  **Inherits From**
+  - Old Man Rom's Loot House (Tier 4).
+
+════════════════════════════════════════════════════════════
+PART 10 — FULL PATH WALKTHROUGH
+════════════════════════════════════════════════════════════
+
+  1. World of Od Lagna .............. Tier 1
+  2. Dragon Kingdom of Lugunica ...... Tier 2
+  3. Royal Capital ................... Tier 3
+  4. Market Square .................... Tier 3 (nested)
+  5. Old Man Rom's Loot House ......... Tier 4
+  6. The Back Storeroom ................ Tier 4 (nested)
+
+Six points of interest, four tier numbers. Tiers are the zoom
+level; POIs are the actual stops; the full scene context is the
+sum of everything inherited down the chain, applied all at once.
+
+════════════════════════════════════════════════════════════
+PART 11 — TERMINOLOGY NOTE: "POINT OF INTEREST" HAS TWO MEANINGS
+════════════════════════════════════════════════════════════
+
+Worth flagging directly: in this guide, POI = a hierarchy stop (a
+place with a tier and a path). Some lorebook writers use the same
+phrase, "points of interest," to mean something else entirely —
+concrete sensory or interactive details inside an entry (a
+memorable object, a landmark within a landmark, a specific thing
+a character could touch or notice).
+
+To avoid the two meanings colliding in your own lorebook, this
+guide calls the sensory-detail version SCENE ANCHORS instead (see
+the template in Part 3): short, concrete, "see & touch" details
+attached to an entry, distinct from the nested POIs that make up
+its actual hierarchy. Keep "POI" reserved for hierarchy stops only.
+
+════════════════════════════════════════════════════════════
+PART 12 — WHEN A STOP ON THE ROAD ISN'T WRITTEN YET
+════════════════════════════════════════════════════════════
+
+If a scene needs a POI with no entry, improvise it from the
+nearest parent's established tone, law, and demographics (Part 4),
+at the correct tier (Part 1). If it's a common, recurring type of
+place, write it once as a Reusable Type (Part 8) instead of
+improvising it fresh every time it comes up.
+
+════════════════════════════════════════════════════════════
+QUICK REFERENCE
+════════════════════════════════════════════════════════════
+
+  TIER    = zoom level. Re:Zero uses four; add a tier only where a
+            setting structurally needs it (Part 2).
+  POI     = an actual stop on the road. Nests indefinitely inside
+            Tier 3 or Tier 4.
+  PATH    = the breadcrumb chain to a POI. Fold minor layers in
+            (parentheses) instead of giving them full entries
+            (Part 6).
+  STATUS  = a bracket tag on the tier line marking canon confidence
+            or current state: [CANON] (default, no tag needed),
+            [SPARSE CANON], [LATE-ARC CANON], [DESTROYED],
+            [ORIGINAL — REUSABLE TYPE] (Part 5).
+  SPECIAL / ROUTE / EVENT = TYPE values for POIs that don't sit
+            still on the map, connect two places, or are bounded
+            in time rather than being a static room (Part 7).
+  SCENE ANCHORS = concrete sensory/interactive detail on an entry —
+            not the same thing as a POI (Part 11).

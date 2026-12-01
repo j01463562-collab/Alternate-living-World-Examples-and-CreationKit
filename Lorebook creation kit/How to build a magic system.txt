@@ -1,0 +1,167 @@
+# How to Build a Tiered Magic System Lorebook
+### A general guide for designing, writing, and organizing a magic system for a bot
+
+This guide covers the full method: designing the system itself, writing the lore, and organizing it into lorebook entries that trigger efficiently. It works for any setting — you just swap in your own tier names, schools, and spells.
+
+---
+
+## Part 1 — The Three-Layer Architecture
+
+A good magic system lorebook is **not one big spell list**. It's three layers of files, each doing a different job. This separation is the whole secret to a system that stays consistent and doesn't flood the context.
+
+### Layer 1: The Core File (the rulebook)
+Contains the *laws* of magic. Its entries:
+
+- **Framework entry** — What magic is in this world, where it came from, what the major systems/branches are, and the basic laws of casting. Fires on broad keys like `magic, magic system, how magic works, spellcasting`.
+- **Mechanics entries** — Mana/energy costs, casting requirements, enhancement techniques, special casting modes. Each mechanic is its **own entry with its own keys**, so the math only loads when a scene actually needs it.
+- **Tier Reference entries** — One entry per tier of power. Not spell lists — these describe what each tier *means*: who can reach it, how rare they are, and how the world reacts to it. This is your narrative power scale.
+- **Master index entry** — Every spell in the system compressed to one line each, keyed to `all spells, spell list, spell index` queries.
+- **World-context entries** — History of magic, regional differences, lost traditions, countermeasures (anti-scrying materials, resurrection costs, etc.).
+
+### Layer 2: The Traditions File (the schools)
+For every school or tradition of magic (fire, healing, illusion, summoning — whatever your setting uses):
+
+- **One Overview entry** — a paragraph of *identity*: the school's philosophy, what it looks like at low/middle/high tiers, and what other schools it combines with. Keyed to the school's name.
+- **One entry per tier per school** — keyed with a strict format like `Illusion LV 5`, each containing only that tier's spells for that school. A character sheet that says "Illusion LV 5" then maps automatically to exactly the spells that character can access — nothing more.
+
+### Layer 3: The Spell Dictionary (the details)
+Individual entries for spells that matter — each keyed to the spell's exact name, containing its tier, its school, what it does, and what outranks it. These fire only when the spell is actually named in chat.
+
+### Why this architecture works
+1. **Token efficiency.** The bot never loads thousands of spells at once — only the framework plus whatever the scene triggers.
+2. **Consistency.** The tier ladder is defined once, in the core. Everything else references it, so the bot can't contradict itself about what a given tier can do.
+3. **Character calibration.** The `School LV N` key format means power levels on a character sheet resolve to concrete spell lists automatically.
+4. **Scarcity is written into the lore.** The Tier Reference entries tell the bot how rare each tier is. This is what makes power feel earned instead of arbitrary.
+
+---
+
+## Part 2 — Designing the System Itself
+
+Before writing entries, make five design decisions. Write each one down — they become your core file.
+
+### 1. The tier ladder
+Pick a number of tiers (7–11 is the sweet spot) and give each one two definitions:
+
+- **Mechanical:** what effects are possible at this tier (single-target → group → battlefield → region → nation → reality itself).
+- **Social:** who can reach it and how the world treats them.
+
+A reliable escalation curve for any ladder:
+
+| Band | Capability | Rarity |
+|---|---|---|
+| Low tiers | Personal-scale effects, utility, single targets | Anyone with training |
+| Lower-middle | Professional grade; a career skill | Requires talent — 1 in thousands |
+| Middle | Can decide a battle; can kill things that threaten villages/towns | The brightest of a generation |
+| Upper-middle | Battlefield-scale; the pinnacle most mortals ever reach | A handful per nation |
+| High | Weather/terrain scale; the practical ceiling of the setting | A handful per *continent* — name them |
+| Legendary | Known only from history and myth | Achievable only via ritual, relics, or unique beings |
+| Apex | "Magic of the gods"; functions as events, not spells | Effectively nobody |
+
+**The single most important habit:** give every tier a concrete scarcity number and, at the high end, actual named individuals. "Only four casters alive can do this, and one of them is X" does more worldbuilding work than pages of description.
+
+### 2. The systems and schools
+Split magic into a small number of **systems** (broad categories — e.g., learned magic, faith magic, nature magic, mind magic), then **schools** under each (the fire school, the healing school, the illusion school…). Rules of thumb:
+
+- Every school needs a clear answer to "what does this school do that no other school can?"
+- Give each school a *philosophy*, not just a spell list. "Illusionists don't change the world — they change what others believe the world to be" tells the bot how to roleplay a practitioner, not just what they cast.
+- Define **cross-training**: which schools naturally combine. This is where hybrid effects live (two elements combining into a third, mind magic + illusion, etc.).
+
+### 3. The cost and casting rules
+Answer these in one mechanics entry each:
+
+- What is the resource (mana, stamina, lifespan, materials)? Do higher tiers cost linearly or exponentially more?
+- What does casting *require* (chants, gestures, circles, tools)? Can requirements be shortened or skipped, and how rare is that skill?
+- Does the same spell hit harder from a stronger caster? (Recommended: yes — it lets one spell list serve every power level.)
+- What happens when someone tries to cast **above their tier**? Failure, backlash, collapse? Write it down or the bot will improvise inconsistently.
+- Are there loopholes — rituals, group casting, relics — that let casters temporarily exceed their ceiling? Loopholes with steep prices are your best plot devices.
+
+### 4. The outlier mechanic
+Every good system has one sanctioned way to be exceptional: a rare casting technique, a childhood training window, a bloodline, a pact. Define exactly **one or two**, make them rare, and state the price. This is what separates protagonists from the demographic tables without breaking them.
+
+### 5. The history entry
+One entry on where magic came from, what was lost, and why some knowledge is legendary. History is your license to have myth-tier magic exist without being accessible.
+
+---
+
+## Part 3 — Build Order (Step by Step)
+
+### Step 1 — Write the Core Framework entry first
+One entry, broad keys. Contents: the systems list, the full tier ladder in one compact table, the casting rules in brief. **Keep it under ~600 words** — it's the entry that loads most often, so it must be cheap. Depth lives in the triggered entries.
+
+### Step 2 — Write one Tier Reference entry per tier
+Keys like `3rd tier magic`, `Saint rank`, whatever your ladder uses. Each answers: capability ceiling, rarity, social weight, one or two example feats. Concrete numbers and named examples beat adjectives every time.
+
+### Step 3 — Write one Overview entry per school
+Use this formula — it produces consistently strong school identities:
+
+> **Identity sentence** ("The school of X, Y, and Z.")
+> → **Contrast** ("Where [other school] does A, this school does B.")
+> → **Progression** ("At low tiers they…; at middle tiers they…; at high tiers they…")
+> → **Philosophy line** ("The purest practitioners understand that…")
+> → **Cross-training note** (which schools combine well and why).
+
+### Step 4 — Write the per-tier spell list entries
+Pick **one key format** — e.g., `Fire LV 4` — and never deviate, because character sheets will reference these exact strings. Each entry: 3–10 spells, one line each:
+
+```
+* Spell Name — what it does; one clause on its limits.
+```
+
+### Step 5 — Write individual spell dictionary entries
+Only for spells likely to be *named in chat*: signature spells, plot-relevant spells, anything a main character uses. Template:
+
+```
+## Spell Name
+**Tier:** 4th
+**School:** Fire
+
+[What it does. What it looks like. How a strong caster's version
+differs from a weak one's. What counters it or outranks it.]
+```
+
+That last line — *what outranks it* — is quietly the best habit you can build. Every spell entry that points upward at its stronger relatives ("weaker than X, far weaker than Y") reinforces the power hierarchy for free.
+
+### Step 6 — Write the Master Index last
+One compressed entry listing every spell, one line each, grouped by school and tier. Generate it *from* your finished per-tier entries so it can never drift out of sync with them.
+
+---
+
+## Part 4 — Entry Template (lorebook JSON)
+
+```json
+{
+  "category": "spells",
+  "constant": false,
+  "content": "## Fire — 4th Tier\n\n* Firestorm — Engulfs a wide area in flame; ...",
+  "enabled": true,
+  "insertion_order": 6100,
+  "key": ["Fire LV 4"],
+  "matchWholeWords": true,
+  "name": "[Fire] LV 4 — 4th Tier",
+  "priority": 61,
+  "probability": 100
+}
+```
+
+Organizational rules of thumb:
+
+- **`constant: true`** for at most the single core framework entry — usually not even that; key it instead. Everything else is triggered.
+- **`insertion_order` bands** — reserve number ranges per layer: 0–999 core rules, 1000–4999 tier references, 5000–14999 schools and their per-tier lists, 15000+ individual spells. Bands keep the load order logical and leave room to insert entries later.
+- **`matchWholeWords: true`** everywhere, or short tier names ("King", "Fire") will trigger on every casual mention.
+- **Overview entries get two keys**: the school name alone, and the school name + ` LV` — so the overview loads alongside any per-tier entry and the bot always has the school's identity in context with its spell list.
+- Keep entry **names** descriptive and bracketed (`[Fire] LV 4 — 4th Tier`) so the file is scannable when you edit it later.
+
+---
+
+## Part 5 — Quality Checklist
+
+Before you ship the lorebook, verify:
+
+1. Every tier entry answers *who can cast it, how rare they are, how people react*.
+2. Every school has an Overview plus one entry per tier it actually reaches — not every school needs apex-tier content.
+3. Key strings follow one exact format with zero variation — search the file for your pattern and check.
+4. The core framework entry is short; the depth lives in triggered entries.
+5. Named spells characters will actually say in chat each have a dictionary entry.
+6. The boundary cases are written down: casting above your tier, running out of mana mid-spell, two casters clashing at different tiers.
+7. The Master Index matches the per-tier lists exactly.
+8. At least one outlier mechanic exists, is rare, and has a stated price.
